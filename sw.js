@@ -6,14 +6,22 @@ const APP = 'scratch-map';
 const NOTES = `${APP}-notes`;   // which saved copy is in use ('live') and which is waiting ('next')
 const read = async key => (await (await caches.open(NOTES)).match(key))?.text() ?? '';
 const write = async (key, copy) => (await caches.open(NOTES)).put(key, new Response(copy));
-const there = async copy => !!copy && await caches.has(copy) && !!await (await caches.open(copy)).match('./');
 
-const stamp = file => (file?.headers.get('etag') || file?.headers.get('last-modified') || '').replace('W/', '');
-const date = file => Date.parse(file?.headers.get('last-modified')) || 0;
-const same = async (a, b) => !!a && !!b && await a.clone().text() === await b.clone().text();
+// Opens a saved copy, if it's really there
+async function open(copy) {
+  const cache = copy && await caches.has(copy) ? await caches.open(copy) : null;
+  return await cache?.match('./') ? cache : null;
+}
 
-async function get(name) {
-  const file = await fetch(name, { cache: 'no-cache' });
+// GitHub dates every file afresh each time it publishes. Its servers don't quite agree, so one file can be dated a
+// second or two apart depending on which of them answers. Anything within ten seconds counts as the same publish.
+const SLACK = 10000;
+const date = file => Date.parse(file.headers.get('last-modified')) || 0;
+const newest = files => Math.max(...files.map(date)), oldest = files => Math.min(...files.map(date));
+const same = async (a, b) => !!b && await a.clone().text() === await b.clone().text();
+
+async function get(name, how = { cache: 'no-cache' }) {
+  const file = await fetch(name, how);
   if (!file.ok) throw new Error(`${name}: ${file.status}`);
   return file;
 }
@@ -31,15 +39,23 @@ async function relabel(file) {
 // Saves a complete new copy beside the one in use. It's all or nothing, so losing signal part way can't leave
 // half an update behind, and old and new files never mix.
 async function refresh() {
-  const names = await (await get('files.json')).json(), got = await Promise.all(names.map(get));
-  const next = await read('next'), now = await there(next) ? next : await read('live');
-  const old = await there(now) ? await caches.open(now).then(cache => Promise.all(names.map(name => cache.match(name)))) : null;
-  let changed = false;
-  if (old) {
-    if (got.every((file, i) => stamp(file) && stamp(file) === stamp(old[i]))) return;
-    if (date(got[0]) < date(old[0])) return;   // GitHub's servers don't all update at once, so never go backwards
-    for (const [i, file] of got.entries()) changed ||= !await same(file, old[i]);
+  const names = await (await get('files.json')).json(), all = how => Promise.all(names.map(name => get(name, how)));
+  const kept = await open(await read('next')) ?? await open(await read('live'));
+  const old = kept ? await Promise.all(names.map(name => kept.match(name))) : [];
+
+  // Just ask for the dates first, which is next to nothing to download
+  if (kept && old.every(Boolean)) {
+    const latest = newest(await all({ method: 'HEAD', cache: 'no-store' }));
+    if (latest && latest < oldest(old) + SLACK) return;   // nothing has been published since
   }
+  let got = await all();
+  if (kept && newest(got) > oldest(got) + SLACK) {   // caught GitHub part way through publishing, so give it a moment
+    await new Promise(done => setTimeout(done, 3000));
+    got = await all();
+  }
+  let changed = false;
+  if (kept) for (const [i, file] of got.entries()) changed ||= !await same(file, old[i]);   // it could just be the README
+
   const copy = `${APP}-${Date.now()}`, cache = await caches.open(copy);
   try {
     await Promise.all(names.map(async (name, i) => cache.put(name, await relabel(got[i]))));
@@ -56,7 +72,7 @@ const check = () => busy ??= refresh().catch(() => {}).finally(() => { busy = nu
 // Swaps a waiting copy in, but only as the app opens, and only if it's really there
 async function current() {
   const next = await read('next');
-  if (!await there(next)) return read('live');
+  if (!await open(next)) return read('live');
   await write('live', next);
   await (await caches.open(NOTES)).delete('next');
   // Other apps on the same github.io address have caches of their own, so only clear out old copies of this one
