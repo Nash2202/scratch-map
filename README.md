@@ -9,6 +9,7 @@ A scratch-off map of the world. Rub the gold foil off the countries you've been 
 - Paste a list of places to add them all at once
 - Save a picture of the map, or a backup file you can restore on another phone
 - Works with no signal, once it's been opened once
+- Updates itself. It looks for a new version whenever it's opened and switches to it. If you're already in the middle of something, it asks first. The version date is at the bottom of the **More** menu
 
 ## Put it on your phone
 
@@ -38,7 +39,8 @@ Do it in that order. On an iPhone, Safari and the Home Screen app keep separate 
 | `map.js` | Drawing the map, scratching, zooming and tapping |
 | `app.js` | Saving, the lists, search and the panel |
 | `style.css` | How it looks |
-| `sw.js` | Offline support |
+| `sw.js`, `update.js` | Offline support and updates |
+| `files.json` | The files kept for offline use |
 | `data/places.csv` | Attractions, islands and main cities. The order within a country is the order they're suggested in |
 | `data/towns.csv` | Every other town, for search |
 | `data/units.json` | Countries: code, name, continent, whether it's one of the 195, position, capital, other names, area in km² |
@@ -49,7 +51,7 @@ Run the tests with `npm test`. They need Node 20 or later and nothing else.
 
 To add an attraction, add a line to `data/places.csv`.
 
-After changing any file, bump the number in `VERSION` at the top of `sw.js`, or phones will keep showing the old version.
+Phones pick up changes by themselves, so there's no version number to raise. If you add a file, put it in `files.json` too, or it won't be there when there's no signal.
 
 ## Credits
 

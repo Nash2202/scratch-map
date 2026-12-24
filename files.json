@@ -1,0 +1,10 @@
+[
+  "./", "style.css", "core.js", "map.js", "app.js", "update.js", "manifest.webmanifest", "data/units.json",
+  "data/lo.json", "data/hi.json", "data/lines.json", "data/places.csv", "data/towns.csv", "data/flags.webp",
+  "fonts/barlow-latin-400-normal.woff2", "fonts/barlow-latin-600-normal.woff2", "fonts/barlow-latin-700-normal.woff2",
+  "fonts/barlow-latin-ext-400-normal.woff2", "fonts/barlow-latin-ext-600-normal.woff2",
+  "fonts/barlow-latin-ext-700-normal.woff2", "fonts/barlow-condensed-latin-500-normal.woff2",
+  "fonts/barlow-condensed-latin-600-normal.woff2", "fonts/barlow-condensed-latin-ext-500-normal.woff2",
+  "fonts/barlow-condensed-latin-ext-600-normal.woff2", "icons/icon-192.png", "icons/icon-512.png",
+  "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"
+]

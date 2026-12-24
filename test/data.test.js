@@ -27,7 +27,7 @@ test('every place has a name, a real country and a real position', () => {
 });
 
 test('everything the app loads is kept for offline use', () => {
-  const sw = read('sw.js'), kept = new Set([...sw.slice(sw.indexOf('FILES'), sw.indexOf('];')).matchAll(/'([^']+)'/g)].map(m => m[1]));
+  const kept = new Set(JSON.parse(read('files.json')));
   const used = [
     ...[...read('index.html').matchAll(/(?:src|href)="([^"#]+)"/g)].map(m => m[1]),
     ...[...read('style.css').matchAll(/url\(([^)"]+)\)/g)].map(m => m[1]),
@@ -35,6 +35,6 @@ test('everything the app loads is kept for offline use', () => {
     ...JSON.parse(read('manifest.webmanifest')).icons.map(i => i.src),
   ];
   assert.ok(used.length > 20);
-  for (const file of used) assert.ok(kept.has(file), `${file} is not in sw.js`);
+  for (const file of used) assert.ok(kept.has(file), `${file} is not in files.json`);
   for (const file of kept) assert.ok(readFileSync(join(__dirname, '..', file === './' ? 'index.html' : file)).length, file);
 });
