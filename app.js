@@ -386,7 +386,8 @@ const mainMenu = () => openMenu(`${title('More')}<button class="big alt" data-do
   <button class="big alt" data-do="clear">Clear the whole map</button><input id="file" type="file" accept=".json,application/json" hidden>
   <p><b>Everything is saved on this device and nowhere else.</b> Save a backup now and then, in case you lose or change your phone.</p>
   <p class="sub">The 195 are the 193 United Nations members plus its two observer states, Vatican City and Palestine. Everywhere else on the map, such as Greenland, Hong Kong, Kosovo and Taiwan, can be scratched too and is counted separately. The four UK nations scratch separately but count once. A pin belongs to the country whose outline it falls in.</p>
-  <p class="sub">Borders: Natural Earth. Towns: GeoNames (CC BY 4.0). Country facts: mledoze/countries (ODbL). Flags: flag-icons (MIT).</p>`);
+  <p class="sub">Borders: Natural Earth. Towns: GeoNames (CC BY 4.0). Country facts: mledoze/countries (ODbL). Flags: flag-icons (MIT).</p>
+  <p class="sub">${esc($('#ver').textContent)}</p>`);
 
 function openPaste() {
   openMenu(`${title('Paste a list')}<p>One place per line, or separated by commas. Countries, cities and attractions all work.</p><label class="field">Places<textarea id="many" placeholder="Lisbon&#10;Eiffel Tower&#10;Japan"></textarea></label><button class="big" data-do="match">Find them</button><div id="hits"></div>`);
@@ -633,5 +634,3 @@ async function start() {
   later('lines.json', async r => map.addStates(await r.json()));
 }
 start();
-
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
