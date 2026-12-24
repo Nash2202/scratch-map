@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Nothing may be loaded from, or sent to, anywhere but this app's own folder -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>My scratch map</title>
+<meta name="description" content="A scratch-off world map of where you've been, where you want to go and what you have planned.">
+<meta name="theme-color" content="#11606d" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#092a31" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scratch Map">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg hidden>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15 12 20 12 20Z"/></symbol>
+  <symbol id="plane" viewBox="0 0 24 24"><path d="M3 13l18-9-6 17-3.500-7L3 13Z"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></symbol>
+  <symbol id="lines" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9s-.5 6-3.500 9c-3-3-3.500-6-3.500-9S9 6 12 3Z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21c-2.500-4-6.500-7-6.500-11.500a6.500 6.500 0 0 1 13 0C18.500 14 14.500 17 12 21Z"/><circle cx="12" cy="9.500" r="2"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 4l2.400 5.200 5.600.600-4.200 3.900 1.200 5.600L12 16.500l-5 2.800 1.200-5.600L4 9.800l5.600-.600Z"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="move" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></symbol>
+  <symbol id="bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.500 7l1 13h9l1-13"/></symbol>
+</svg>
+
+<div id="app" data-panel="peek">
+  <div id="inset"></div>
+  <canvas id="map" tabindex="0" aria-label="World map. Arrow keys move it, plus and minus zoom, Enter picks what is in the middle. Every country is also in the All list."></canvas>
+
+  <header id="bar">
+    <label id="box">
+      <svg class="i" aria-hidden="true"><use href="#find"/></svg>
+      <input id="q" type="search" placeholder="Search for a place" aria-label="Search for a country, city or attraction" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="search">
+      <button id="wipe" class="bare" aria-label="Clear search" hidden><svg class="i" aria-hidden="true"><use href="#cross"/></svg></button>
+    </label>
+    <button id="cancel" class="round" hidden>Done</button>
+    <button id="more" class="round" aria-label="More: paste a list, picture, backup"><svg class="i" aria-hidden="true"><use href="#lines"/></svg></button>
+  </header>
+
+  <div id="hint" hidden></div>
+  <svg id="aim" viewBox="0 0 30 38" style="display:none" aria-hidden="true"><path d="M15 36C11 28.500 3 23 3 14a12 12 0 0 1 24 0c0 9-8 14.500-12 22Z" fill="#e4bf66" stroke="#10282d" stroke-width="2"/><circle cx="15" cy="14" r="4.500" fill="#10282d"/></svg>
+
+  <div id="tools">
+    <button class="round wide" id="in" aria-label="Zoom in"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></button>
+    <button class="round wide" id="out" aria-label="Zoom out"><svg class="i" aria-hidden="true"><use href="#minus"/></svg></button>
+    <button class="round" id="world" aria-label="Show the whole world"><svg class="i" aria-hidden="true"><use href="#globe"/></svg></button>
+    <button class="round" id="drop" aria-label="Drop a pin by hand"><svg class="i" aria-hidden="true"><use href="#pin"/></svg></button>
+    <button id="coin" aria-pressed="false">Scratch</button>
+  </div>
+
+  <section id="results" aria-label="Search results" hidden></section>
+
+  <section id="panel" aria-label="My places">
+    <button id="grab" aria-label="Make the list bigger or smaller"></button>
+    <div id="body">
+      <div class="head"><h1>My scratch map</h1></div>
+      <p class="sub" id="wait">Unrolling the map…</p>
+    </div>
+  </section>
+
+  <div id="toast" role="status" hidden></div>
+</div>
+
+<dialog id="menu"></dialog>
+
+<script src="core.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

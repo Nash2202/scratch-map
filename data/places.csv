@@ -1,0 +1,3650 @@
+name,kind,area,country,lat,lng,population
+Andorra la Vella,capital,,AD,42.508,1.521,20430
+Pas de la Casa,city,,AD,42.543,1.734,2363
+Soldeu,city,,AD,42.577,1.667,
+Arinsal,city,,AD,42.572,1.485,1419
+Dubai,city,,AE,25.077,55.309,2956587
+Abu Dhabi,capital,,AE,24.451,54.397,603492
+Sharjah,city,,AE,25.337,55.412,1324473
+Ras al-Khaimah,city,,AE,25.79,55.943,351943
+Al Ain,city,,AE,24.192,55.761,55091
+Ajman City,city,,AE,25.402,55.479,490035
+Burj Khalifa,attraction,Dubai,AE,25.1972,55.2744,
+The Dubai Mall,attraction,Dubai,AE,25.1985,55.2796,
+Palm Jumeirah,attraction,Dubai,AE,25.1124,55.139,
+Burj Al Arab,attraction,Dubai,AE,25.1412,55.1853,
+"Atlantis, The Palm",attraction,Dubai,AE,25.1304,55.1171,
+Dubai Marina,attraction,Dubai,AE,25.0805,55.1403,
+Museum of the Future,attraction,Dubai,AE,25.2193,55.2819,
+Dubai Frame,attraction,Dubai,AE,25.2355,55.3004,
+Global Village,attraction,Dubai,AE,25.069,55.306,
+Dubai Miracle Garden,attraction,Dubai,AE,25.06,55.244,
+Ski Dubai,attraction,Dubai,AE,25.118,55.198,
+Gold Souk,attraction,Dubai,AE,25.2697,55.297,
+Sheikh Zayed Grand Mosque,attraction,Abu Dhabi,AE,24.4128,54.475,
+Ferrari World,attraction,Abu Dhabi,AE,24.4837,54.607,
+Yas Marina Circuit,attraction,Abu Dhabi,AE,24.4672,54.6031,
+Warner Bros. World,attraction,Abu Dhabi,AE,24.491,54.599,
+Louvre Abu Dhabi,attraction,Abu Dhabi,AE,24.5337,54.3983,
+Jebel Jais,attraction,Ras Al Khaimah,AE,25.953,56.17,
+Kabul,capital,,AF,34.528,69.172,3043532
+Band-e Amir,attraction,Bamyan,AF,34.84,67.23,
+Saint John’s,capital,,AG,17.121,-61.843,24226
+Nelson's Dockyard,attraction,Saint John's,AG,17.008,-61.764,
+Shirley Heights,attraction,Saint John's,AG,17.002,-61.752,
+The Valley,capital,,AI,18.217,-63.058,2035
+Tirana,capital,,AL,41.328,19.819,374801
+Sarandë,city,,AL,39.875,20.005,15147
+Ksamil,city,,AL,39.769,20,2994
+Berat,city,,AL,40.706,19.952,46866
+Gjirokastër,city,,AL,40.076,20.139,23437
+Durrës,city,,AL,41.324,19.455,122034
+Vlorë,city,,AL,40.469,19.483,89546
+Butrint,attraction,Sarandë,AL,39.7459,20.0205,
+The Blue Eye,attraction,Sarandë,AL,39.9237,20.1921,
+Berat Castle,attraction,Berat,AL,40.708,19.945,
+Gjirokastër Castle,attraction,Gjirokastër,AL,40.074,20.14,
+Yerevan,capital,,AM,40.181,44.514,1093485
+Garni Temple,attraction,Yerevan,AM,40.1124,44.7303,
+Khor Virap,attraction,Artashat,AM,39.8783,44.5761,
+Tatev Monastery,attraction,Goris,AM,39.3794,46.25,
+Luanda,capital,,AO,-8.837,13.234,2776168
+Deception Island,attraction,,AQ,-62.977,-60.65,
+Port Lockroy,attraction,,AQ,-64.825,-63.494,
+McMurdo Station,attraction,,AQ,-77.846,166.676,
+South Pole,attraction,,AQ,-89.9,0,
+Buenos Aires,capital,,AR,-34.613,-58.377,13076300
+Mendoza,city,,AR,-32.891,-68.827,876884
+Bariloche,city,,AR,-41.146,-71.308,95394
+Ushuaia,city,,AR,-54.811,-68.316,58028
+El Calafate,city,,AR,-50.341,-72.277,8000
+Salta,city,,AR,-24.786,-65.412,512686
+Puerto Iguazú,city,,AR,-25.599,-54.574,32038
+Córdoba,city,,AR,-31.413,-64.181,1428214
+El Chaltén,city,,AR,-49.331,-72.886,
+Rosario,city,,AR,-32.947,-60.639,1173533
+San Miguel de Tucumán,city,,AR,-26.824,-65.223,781023
+La Plata,city,,AR,-34.921,-57.955,694167
+Mar del Plata,city,,AR,-38,-57.556,553935
+Santa Fe,city,,AR,-31.649,-60.709,489505
+San Juan,city,,AR,-31.538,-68.536,447048
+Argentine Patagonia,region,,AR,-45,-69.5,
+Iguazú Falls (Argentina),attraction,Puerto Iguazú,AR,-25.6953,-54.4367,
+Perito Moreno Glacier,attraction,El Calafate,AR,-50.4967,-73.05,
+La Boca (Caminito),attraction,Buenos Aires,AR,-34.6393,-58.3629,
+La Bombonera,attraction,Buenos Aires,AR,-34.6356,-58.3648,
+Obelisco,attraction,Buenos Aires,AR,-34.6037,-58.3816,
+Casa Rosada,attraction,Buenos Aires,AR,-34.6081,-58.3703,
+Recoleta Cemetery,attraction,Buenos Aires,AR,-34.5881,-58.393,
+Teatro Colón,attraction,Buenos Aires,AR,-34.6011,-58.3831,
+Mount Fitz Roy,attraction,El Chaltén,AR,-49.2712,-73.0433,
+Aconcagua,attraction,,AR,-32.6532,-70.0109,
+Valdés Peninsula,attraction,,AR,-42.5,-63.933,
+Pago Pago,capital,,AS,-14.278,-170.702,11500
+Vienna,capital,,AT,48.208,16.372,1691468
+Salzburg,city,,AT,47.799,13.044,153377
+Innsbruck,city,,AT,47.263,11.395,132493
+Graz,city,,AT,47.067,15.45,222326
+Hallstatt,city,,AT,47.562,13.649,
+Kitzbühel,city,,AT,47.446,12.392,8272
+Zell am See,city,,AT,47.323,12.798,7619
+St Anton am Arlberg,city,,AT,47.127,10.264,1763
+Mayrhofen,city,,AT,47.167,11.867,3720
+Ischgl,city,,AT,47.013,10.292,1233
+Sölden,city,,AT,46.967,11,2205
+Lech,city,,AT,47.208,10.142,1568
+Obertauern,city,,AT,47.25,13.56,
+Tyrol,region,,AT,47.2537,11.35,
+Schönbrunn Palace,attraction,Vienna,AT,48.1845,16.3122,
+Hohensalzburg Fortress,attraction,Salzburg,AT,47.795,13.0477,
+St Stephen's Cathedral,attraction,Vienna,AT,48.2085,16.3731,
+Hofburg,attraction,Vienna,AT,48.2066,16.3653,
+Belvedere Palace,attraction,Vienna,AT,48.1915,16.3809,
+Prater,attraction,Vienna,AT,48.2166,16.396,
+Mirabell Palace,attraction,Salzburg,AT,47.8058,13.0419,
+Mozart's Birthplace,attraction,Salzburg,AT,47.8,13.0435,
+Eisriesenwelt Ice Cave,attraction,Werfen,AT,47.502,13.189,
+Grossglockner,attraction,,AT,47.0745,12.6939,
+Red Bull Ring,attraction,Knittelfeld,AT,47.2197,14.7647,
+Golden Roof,attraction,Innsbruck,AT,47.2687,11.3933,
+Swarovski Crystal Worlds,attraction,Wattens,AT,47.294,11.6,
+Krimml Waterfalls,attraction,Krimml,AT,47.2,12.17,
+Melk Abbey,attraction,Melk,AT,48.2281,15.3342,
+Sydney,city,New South Wales,AU,-33.868,151.207,4627345
+Melbourne,city,Victoria,AU,-37.814,144.963,4246375
+Brisbane,city,Queensland,AU,-27.468,153.028,2189878
+Perth,city,Western Australia,AU,-31.952,115.861,1896548
+Adelaide,city,South Australia,AU,-34.929,138.599,1225235
+Cairns,city,Queensland,AU,-16.924,145.766,153075
+Gold Coast,city,Queensland,AU,-28,153.431,591473
+Darwin,city,Northern Territory,AU,-12.461,130.842,129062
+Hobart,city,Tasmania,AU,-42.879,147.329,216656
+Canberra,capital,Australian Capital Territory,AU,-35.283,149.128,367752
+Byron Bay,city,New South Wales,AU,-28.65,153.612,6375
+Airlie Beach,city,Queensland,AU,-20.268,148.715,2599
+Alice Springs,city,Northern Territory,AU,-23.697,133.884,25186
+Port Douglas,city,Queensland,AU,-16.484,145.467,8237
+Noosa Heads,city,Queensland,AU,-26.394,153.09,7041
+Fremantle,city,Western Australia,AU,-32.056,115.746,8616
+Broome,city,Western Australia,AU,-17.955,122.239,5314
+Surfers Paradise,city,Queensland,AU,-28.003,153.43,31073
+Yulara,city,Northern Territory,AU,-25.241,130.989,2244
+Tasmania,island,,AU,-42,146.6,
+Whitsunday Islands,island,,AU,-20.283,148.95,
+K'gari (Fraser Island),island,,AU,-25.24,153.15,
+Rottnest Island,island,,AU,-32.006,115.512,
+Kangaroo Island,island,,AU,-35.775,137.214,
+Great Ocean Road,region,,AU,-38.68,143.55,
+Sydney Opera House,attraction,Sydney,AU,-33.8568,151.2153,
+Sydney Harbour Bridge,attraction,Sydney,AU,-33.8523,151.2108,
+Uluru,attraction,Yulara,AU,-25.3444,131.0369,
+Great Barrier Reef,attraction,Queensland,AU,-16.758,146.2,
+Bondi Beach,attraction,Sydney,AU,-33.8908,151.2743,
+Manly Beach,attraction,Sydney,AU,-33.797,151.288,
+Taronga Zoo,attraction,Sydney,AU,-33.843,151.2411,
+Blue Mountains (Three Sisters),attraction,Katoomba,AU,-33.732,150.312,
+Melbourne Cricket Ground,attraction,Melbourne,AU,-37.82,144.9834,
+Federation Square,attraction,Melbourne,AU,-37.818,144.9691,
+Rod Laver Arena,attraction,Melbourne,AU,-37.8216,144.9785,
+Albert Park Circuit,attraction,Melbourne,AU,-37.8497,144.968,
+Twelve Apostles (Great Ocean Road),attraction,Warrnambool,AU,-38.6621,143.1051,
+Phillip Island Penguin Parade,attraction,Cowes,AU,-38.507,145.15,
+Whitehaven Beach,attraction,Airlie Beach,AU,-20.282,149.04,
+Daintree Rainforest,attraction,Port Douglas,AU,-16.17,145.418,
+Australia Zoo,attraction,Caloundra,AU,-26.836,152.963,
+Lone Pine Koala Sanctuary,attraction,Brisbane,AU,-27.533,152.968,
+Dreamworld,attraction,Gold Coast,AU,-27.864,153.316,
+Warner Bros. Movie World,attraction,Gold Coast,AU,-27.907,153.313,
+Sea World,attraction,Gold Coast,AU,-27.955,153.425,
+Kata Tjuta,attraction,Yulara,AU,-25.3,130.7333,
+Kakadu National Park,attraction,Northern Territory,AU,-13.0923,132.3938,
+Kings Canyon,attraction,Northern Territory,AU,-24.25,131.57,
+The Pinnacles,attraction,Cervantes,AU,-30.606,115.158,
+Kings Park,attraction,Perth,AU,-31.961,115.832,
+Cottesloe Beach,attraction,Perth,AU,-31.994,115.751,
+Ningaloo Reef,attraction,Western Australia,AU,-22.697,113.674,
+Cable Beach,attraction,Broome,AU,-17.932,122.208,
+Adelaide Oval,attraction,Adelaide,AU,-34.9156,138.5961,
+Barossa Valley,attraction,Adelaide,AU,-34.533,138.95,
+Cradle Mountain,attraction,Tasmania,AU,-41.684,145.951,
+Port Arthur,attraction,Tasmania,AU,-43.148,147.851,
+MONA,attraction,Hobart,AU,-42.8126,147.261,
+Australian War Memorial,attraction,Canberra,AU,-35.2808,149.1493,
+Oranjestad,capital,,AW,12.524,-70.027,29998
+Eagle Beach,attraction,Oranjestad,AW,12.548,-70.058,
+Mariehamn,capital,,AX,60.097,19.935,10682
+Baku,capital,,AZ,40.378,49.892,1116513
+Flame Towers,attraction,Baku,AZ,40.3595,49.826,
+Baku City Circuit,attraction,Baku,AZ,40.3725,49.8533,
+Maiden Tower,attraction,Baku,AZ,40.3661,49.8373,
+Sarajevo,capital,,BA,43.849,18.356,696731
+Mostar,city,,BA,43.343,17.808,104518
+Stari Most (Old Bridge),attraction,Mostar,BA,43.3373,17.815,
+Baščaršija,attraction,Sarajevo,BA,43.8597,18.4311,
+Kravica Waterfall,attraction,Mostar,BA,43.156,17.609,
+Bridgetown,capital,,BB,13.107,-59.62,98511
+Harrison's Cave,attraction,Bridgetown,BB,13.185,-59.574,
+Carlisle Bay,attraction,Bridgetown,BB,13.08,-59.611,
+Kensington Oval,attraction,Bridgetown,BB,13.105,-59.622,
+Dhaka,capital,,BD,23.71,90.407,10356500
+Chittagong,city,,BD,22.338,91.832,3920222
+Khulna,city,,BD,22.81,89.564,1342339
+Rajshahi,city,,BD,24.374,88.601,700133
+Cox's Bazar Beach,attraction,Cox's Bazar,BD,21.4272,91.975,
+Lalbagh Fort,attraction,Dhaka,BD,23.7189,90.388,
+Brussels,capital,,BE,50.85,4.349,1019022
+Bruges,city,,BE,51.209,3.224,116709
+Ghent,city,,BE,51.05,3.717,231493
+Antwerp,city,,BE,51.22,4.4,459805
+Ypres,city,,BE,50.851,2.886,35089
+Leuven,city,,BE,50.88,4.701,92892
+Dinant,city,,BE,50.258,4.912,12875
+Liège,city,,BE,50.634,5.567,182597
+Ostend,city,,BE,51.216,2.927,69011
+Grand-Place,attraction,Brussels,BE,50.8467,4.3525,
+Atomium,attraction,Brussels,BE,50.8949,4.3415,
+Belfry of Bruges,attraction,Bruges,BE,51.2082,3.2249,
+Manneken Pis,attraction,Brussels,BE,50.845,4.35,
+Menin Gate,attraction,Ypres,BE,50.852,2.8917,
+Tyne Cot Cemetery,attraction,Ypres,BE,50.887,2.998,
+Gravensteen,attraction,Ghent,BE,51.0573,3.7207,
+Waterloo Battlefield,attraction,Waterloo,BE,50.6785,4.4047,
+Spa-Francorchamps,attraction,Stavelot,BE,50.4372,5.9714,
+Plopsaland,attraction,De Panne,BE,51.08,2.599,
+Cathedral of Our Lady,attraction,Antwerp,BE,51.2203,4.4015,
+Ouagadougou,capital,,BF,12.366,-1.534,1086505
+Sofia,capital,,BG,42.698,23.324,1152556
+Varna,city,,BG,43.217,27.917,312770
+Burgas,city,,BG,42.506,27.468,195966
+Bansko,city,,BG,41.838,23.489,9232
+Sunny Beach,city,,BG,42.695,27.71,
+Plovdiv,city,,BG,42.15,24.75,340494
+Nesebar,city,,BG,42.659,27.736,6302
+Golden Sands,city,,BG,43.285,28.042,9760
+Borovets,city,,BG,42.266,23.607,
+Pamporovo,city,,BG,41.656,24.695,
+Rila Monastery,attraction,Dupnitsa,BG,42.1334,23.3402,
+Alexander Nevsky Cathedral,attraction,Sofia,BG,42.6958,23.3329,
+Plovdiv Roman Theatre,attraction,Plovdiv,BG,42.1469,24.751,
+Buzludzha Monument,attraction,Kazanlak,BG,42.7358,25.3936,
+Manama,capital,,BH,26.228,50.586,147074
+Bahrain International Circuit,attraction,Manama,BH,26.0325,50.5106,
+Qal'at al-Bahrain,attraction,Manama,BH,26.2336,50.5206,
+Gitega,capital,,BI,-3.427,29.925,41000
+Cotonou,city,,BJ,6.365,2.418,780000
+Porto-Novo,capital,,BJ,6.496,2.604,234168
+Gustavia,capital,,BL,17.896,-62.85,5988
+Hamilton,capital,,BM,32.295,-64.783,902
+Bandar Seri Begawan,capital,,BN,4.89,114.94,64409
+Omar Ali Saifuddien Mosque,attraction,Bandar Seri Begawan,BN,4.8895,114.9394,
+La Paz,city,,BO,-16.5,-68.15,812799
+Sucre,capital,,BO,-19.033,-65.263,224838
+Uyuni,city,,BO,-20.46,-66.825,10293
+Santa Cruz de la Sierra,city,,BO,-17.786,-63.181,1364389
+Copacabana,city,,BO,-16.166,-69.086,
+Cochabamba,city,,BO,-17.39,-66.157,900414
+Salar de Uyuni,attraction,Uyuni,BO,-20.1338,-67.4891,
+Death Road,attraction,Coroico,BO,-16.221,-67.754,
+Tiwanaku,attraction,La Paz,BO,-16.5547,-68.6733,
+Kralendijk,capital,,BQ,12.15,-68.267,3081
+Rio de Janeiro,city,,BR,-22.906,-43.182,6023699
+São Paulo,city,,BR,-23.547,-46.636,10021295
+Salvador,city,,BR,-12.971,-38.511,2711840
+Brasília,capital,,BR,-15.78,-47.93,2207718
+Foz do Iguaçu,city,,BR,-25.548,-54.588,293523
+Recife,city,,BR,-8.054,-34.881,1478098
+Fortaleza,city,,BR,-3.717,-38.543,2400000
+Manaus,city,,BR,-3.102,-60.025,1598210
+Florianópolis,city,,BR,-27.597,-48.549,412724
+Paraty,city,,BR,-23.218,-44.713,15118
+Belo Horizonte,city,,BR,-19.921,-43.938,2373224
+Curitiba,city,,BR,-25.428,-49.273,1718421
+Belém,city,,BR,-1.456,-48.504,1407737
+Porto Alegre,city,,BR,-30.033,-51.23,1372741
+Goiânia,city,,BR,-16.679,-49.254,1171195
+Guarulhos,city,,BR,-23.463,-46.533,1169577
+Campinas,city,,BR,-22.906,-47.061,1031554
+Nova Iguaçu,city,,BR,-22.759,-43.451,1002118
+Maceió,city,,BR,-9.666,-35.735,954991
+São Luís,city,,BR,-2.53,-44.303,917237
+Duque de Caxias,city,,BR,-22.786,-43.312,818329
+Natal,city,,BR,-5.795,-35.209,763043
+Teresina,city,,BR,-5.089,-42.802,744512
+São Bernardo do Campo,city,,BR,-23.694,-46.565,743372
+Campo Grande,city,,BR,-20.443,-54.646,729151
+Jaboatão,city,,BR,-8.18,-35.001,702621
+Osasco,city,,BR,-23.532,-46.792,677856
+Santo André,city,,BR,-23.664,-46.538,662373
+João Pessoa,city,,BR,-7.115,-34.863,650883
+Jaboatão dos Guararapes,city,,BR,-8.113,-35.015,630008
+Contagem,city,,BR,-19.932,-44.054,627123
+Ribeirão Preto,city,,BR,-21.177,-47.81,619746
+São José dos Campos,city,,BR,-23.179,-45.887,613764
+Uberlândia,city,,BR,-18.919,-48.277,563536
+Sorocaba,city,,BR,-23.502,-47.458,558862
+Cuiabá,city,,BR,-15.596,-56.097,521934
+Aparecida de Goiânia,city,,BR,-16.823,-49.244,510770
+Aracaju,city,,BR,-10.911,-37.072,490175
+Feira de Santana,city,,BR,-12.267,-38.967,481911
+Londrina,city,,BR,-23.31,-51.163,471832
+Juiz de Fora,city,,BR,-21.764,-43.35,470193
+Belford Roxo,city,,BR,-22.764,-43.399,466096
+Joinville,city,,BR,-26.304,-48.846,461304
+Niterói,city,,BR,-22.883,-43.104,456456
+São João de Meriti,city,,BR,-22.804,-43.372,454849
+Ananindeua,city,,BR,-1.366,-48.372,433956
+Santos,city,,BR,-23.961,-46.334,411403
+Ribeirão das Neves,city,,BR,-19.767,-44.087,406802
+Búzios,city,,BR,-22.747,-41.882,23463
+Amazon Rainforest,region,,BR,-3.47,-62.22,
+Christ the Redeemer,attraction,Rio de Janeiro,BR,-22.9519,-43.2105,
+Sugarloaf Mountain,attraction,Rio de Janeiro,BR,-22.9486,-43.1566,
+Copacabana Beach,attraction,Rio de Janeiro,BR,-22.9711,-43.1822,
+Ipanema Beach,attraction,Rio de Janeiro,BR,-22.9868,-43.205,
+Maracanã Stadium,attraction,Rio de Janeiro,BR,-22.9121,-43.2302,
+Escadaria Selarón,attraction,Rio de Janeiro,BR,-22.9153,-43.179,
+Iguaçu Falls (Brazil),attraction,Foz do Iguaçu,BR,-25.688,-54.44,
+Interlagos,attraction,São Paulo,BR,-23.7036,-46.6997,
+Teatro Amazonas,attraction,Manaus,BR,-3.1303,-60.0232,
+Pelourinho,attraction,Salvador,BR,-12.973,-38.509,
+Lençóis Maranhenses,attraction,Barreirinhas,BR,-2.5333,-43.1167,
+Nassau,capital,,BS,25.058,-77.343,227940
+Freeport,city,,BS,26.533,-78.7,26910
+Atlantis Paradise Island,attraction,Nassau,BS,25.0837,-77.323,
+"Pig Beach, Exuma",attraction,,BS,24.183,-76.456,
+Thimphu,capital,,BT,27.466,89.642,98676
+Paro,city,,BT,27.43,89.413,2169
+Paro Taktsang (Tiger's Nest),attraction,Paro,BT,27.4919,89.3635,
+Punakha Dzong,attraction,Punākha,BT,27.582,89.863,
+Maun,city,,BW,-19.983,23.417,49945
+Gaborone,capital,,BW,-24.655,25.909,208411
+Okavango Delta,attraction,,BW,-19.283,22.9,
+Chobe National Park,attraction,Kasane,BW,-17.83,25.05,
+Minsk,capital,,BY,53.9,27.567,1742124
+Homyel',city,,BY,52.434,30.975,480951
+Mir Castle,attraction,Nyasvizh,BY,53.4513,26.4729,
+Belize City,city,,BZ,17.5,-88.198,61461
+San Pedro,city,,BZ,17.916,-87.966,8418
+Caye Caulker,city,,BZ,17.742,-88.025,
+San Ignacio,city,,BZ,17.159,-89.07,16812
+Belmopan,capital,,BZ,17.25,-88.767,13381
+Great Blue Hole,attraction,Belize City,BZ,17.3158,-87.5346,
+Hol Chan Marine Reserve,attraction,San Pedro,BZ,17.864,-87.972,
+Toronto,city,Ontario,CA,43.7,-79.416,2600000
+Montréal,city,Quebec,CA,45.509,-73.588,1600000
+Vancouver,city,British Columbia,CA,49.25,-123.119,600000
+Québec,city,Quebec,CA,46.812,-71.215,528595
+Ottawa,capital,Ontario,CA,45.411,-75.698,812129
+Calgary,city,Alberta,CA,51.05,-114.085,1019942
+Banff,city,Alberta,CA,51.176,-115.57,7502
+Whistler,city,British Columbia,CA,50.118,-122.954,8713
+Niagara Falls,city,Ontario,CA,43.1,-79.066,82000
+Victoria,city,British Columbia,CA,48.436,-123.352,289625
+Halifax,city,Nova Scotia,CA,44.646,-63.573,359111
+Edmonton,city,Alberta,CA,53.55,-113.469,712391
+Jasper,city,Alberta,CA,52.879,-118.08,3948
+Winnipeg,city,Manitoba,CA,49.884,-97.147,632063
+St. John's,city,Newfoundland and Labrador,CA,47.565,-52.709,99182
+Churchill,city,,CA,58.768,-94.165,
+Tofino,city,British Columbia,CA,49.153,-125.907,1655
+Mississauga,city,Ontario,CA,43.579,-79.658,668549
+North York,city,Ontario,CA,43.767,-79.416,636000
+Scarborough,city,Ontario,CA,43.772,-79.257,600000
+Hamilton,city,Ontario,CA,43.25,-79.85,519949
+Brampton,city,Ontario,CA,43.683,-79.766,433806
+Lake Louise,city,,CA,51.425,-116.177,
+Vancouver Island,island,,CA,49.65,-125.45,
+Prince Edward Island,island,,CA,46.4,-63.2,
+Niagara Falls (Horseshoe Falls),attraction,Niagara Falls,CA,43.0773,-79.0758,
+CN Tower,attraction,Toronto,CA,43.6426,-79.3871,
+Lake Louise,attraction,Lake Louise,CA,51.4167,-116.2167,
+Moraine Lake,attraction,Lake Louise,CA,51.3217,-116.186,
+Banff Gondola,attraction,Banff,CA,51.148,-115.556,
+Jasper National Park,attraction,Jasper,CA,52.8734,-118.0814,
+Columbia Icefield,attraction,Jasper,CA,52.22,-117.224,
+Stanley Park,attraction,Vancouver,CA,49.3017,-123.1417,
+Capilano Suspension Bridge,attraction,Vancouver,CA,49.3429,-123.1149,
+Granville Island,attraction,Vancouver,CA,49.2712,-123.134,
+Grouse Mountain,attraction,Vancouver,CA,49.38,-123.082,
+Butchart Gardens,attraction,Victoria,CA,48.5636,-123.4707,
+Calgary Stampede,attraction,Calgary,CA,51.0376,-114.053,
+Royal Tyrrell Museum,attraction,Drumheller,CA,51.479,-112.79,
+West Edmonton Mall,attraction,Edmonton,CA,53.5225,-113.6242,
+Canada's Wonderland,attraction,Vaughan,CA,43.843,-79.539,
+Royal Ontario Museum,attraction,Toronto,CA,43.6677,-79.3948,
+Parliament Hill,attraction,Ottawa,CA,45.4236,-75.7009,
+Notre-Dame Basilica,attraction,Montréal,CA,45.5045,-73.5562,
+Circuit Gilles Villeneuve,attraction,Montréal,CA,45.5006,-73.5228,
+Mont-Tremblant,attraction,Mont-Tremblant,CA,46.2097,-74.585,
+Château Frontenac,attraction,Québec,CA,46.8119,-71.2051,
+Montmorency Falls,attraction,Québec,CA,46.8906,-71.1474,
+Halifax Citadel,attraction,Halifax,CA,44.6475,-63.5804,
+Peggy's Cove,attraction,Halifax,CA,44.492,-63.918,
+Hopewell Rocks,attraction,New Brunswick,CA,45.818,-64.577,
+Signal Hill,attraction,St. John's,CA,47.5703,-52.6819,
+West Island,capital,,CC,-12.157,96.823,120
+Kinshasa,capital,,CD,-4.328,15.314,7785965
+Lubumbashi,city,,CD,-11.661,27.479,1373770
+Mbuji-Mayi,city,,CD,-6.136,23.59,874761
+Kisangani,city,,CD,0.515,25.191,539158
+Masina,city,,CD,-4.384,15.391,485167
+Kananga,city,,CD,-5.896,22.417,463546
+Likasi,city,,CD,-10.983,26.738,422414
+Kolwezi,city,,CD,-10.715,25.467,418000
+Mount Nyiragongo,attraction,Goma,CD,-1.52,29.25,
+Bangui,capital,,CF,4.361,18.555,542393
+Brazzaville,capital,,CG,-4.266,15.283,1284609
+Pointe-Noire,city,,CG,-4.776,11.864,659084
+Zürich,city,,CH,47.367,8.55,341730
+Geneva,city,,CH,46.202,6.146,183981
+Basel,city,,CH,47.558,7.573,164488
+Bern,capital,,CH,46.948,7.447,121631
+Lucerne,city,,CH,47.05,8.306,57066
+Interlaken,city,,CH,46.684,7.866,5067
+Zermatt,city,,CH,46.02,7.749,6629
+Lausanne,city,,CH,46.516,6.633,116751
+Montreux,city,,CH,46.433,6.911,22897
+Lugano,city,,CH,46.01,8.96,63000
+Grindelwald,city,,CH,46.624,8.036,3730
+St. Moritz,city,,CH,46.499,9.843,4952
+Verbier,city,,CH,46.1,7.227,2000
+Davos,city,,CH,46.804,9.837,11024
+Wengen,city,,CH,46.605,7.922,
+Lauterbrunnen,city,,CH,46.593,7.909,2646
+Saas-Fee,city,,CH,46.108,7.927,1611
+Mürren,city,,CH,46.559,7.892,
+Matterhorn,attraction,Zermatt,CH,45.9763,7.6586,
+Jungfraujoch,attraction,Grindelwald,CH,46.5475,7.9853,
+Chapel Bridge,attraction,Lucerne,CH,47.0517,8.3076,
+Mount Pilatus,attraction,Lucerne,CH,46.979,8.255,
+Mount Titlis,attraction,Engelberg,CH,46.772,8.437,
+Rhine Falls,attraction,Schaffhausen,CH,47.6779,8.6155,
+Château de Chillon,attraction,Montreux,CH,46.4142,6.9275,
+Jet d'Eau,attraction,Geneva,CH,46.2074,6.156,
+CERN,attraction,Geneva,CH,46.233,6.055,
+Oeschinen Lake,attraction,Frutigen,CH,46.498,7.727,
+Harder Kulm,attraction,Interlaken,CH,46.697,7.853,
+Schilthorn,attraction,Lauterbrunnen,CH,46.557,7.835,
+Aletsch Glacier,attraction,Naters,CH,46.442,8.077,
+Landwasser Viaduct,attraction,Davos,CH,46.6808,9.6758,
+Abidjan,city,,CI,5.354,-4.002,3677115
+Abobo,city,,CI,5.416,-4.016,900000
+Bouaké,city,,CI,7.694,-5.03,567481
+Yamoussoukro,capital,,CI,6.821,-5.277,194530
+Basilica of Our Lady of Peace,attraction,Yamoussoukro,CI,6.811,-5.297,
+Avarua,capital,,CK,-21.207,-159.775,13373
+Aitutaki Lagoon,attraction,,CK,-18.895,-159.785,
+Santiago,capital,,CL,-33.457,-70.648,4837295
+Valparaíso,city,,CL,-33.036,-71.63,282448
+Punta Arenas,city,,CL,-53.155,-70.911,117430
+San Pedro de Atacama,city,,CL,-22.911,-68.201,2000
+Puerto Natales,city,,CL,-51.73,-72.506,20000
+Pucón,city,,CL,-39.282,-71.954,26953
+Puente Alto,city,,CL,-33.612,-70.576,510417
+Easter Island,island,,CL,-27.1127,-109.3497,
+Chilean Patagonia,region,,CL,-49,-73.6,
+Torres del Paine,attraction,Patagonia,CL,-50.9423,-72.9876,
+Easter Island Moai (Ahu Tongariki),attraction,Hanga Roa,CL,-27.1258,-109.2769,
+Valle de la Luna,attraction,San Pedro de Atacama,CL,-22.925,-68.288,
+El Tatio Geysers,attraction,San Pedro de Atacama,CL,-22.335,-68.013,
+San Cristóbal Hill,attraction,Santiago,CL,-33.425,-70.633,
+Marble Caves,attraction,Patagonia,CL,-46.647,-72.627,
+Douala,city,,CM,4.048,9.704,1338082
+Yaoundé,capital,,CM,3.867,11.517,1299369
+Garoua,city,,CM,9.301,13.398,436899
+Kousséri,city,,CM,12.077,15.031,435547
+Beijing,capital,,CN,39.907,116.397,11716620
+Shanghai,city,,CN,31.222,121.458,22315474
+Xi’an,city,,CN,34.258,108.929,6501190
+Guangzhou,city,,CN,23.117,113.25,11071424
+Shenzhen,city,,CN,22.546,114.068,10358381
+Chengdu,city,,CN,30.667,104.067,7415590
+Guilin,city,,CN,25.282,110.286,649352
+Hangzhou,city,,CN,30.294,120.161,6241971
+Suzhou,city,,CN,31.304,120.595,5345961
+Chongqing,city,,CN,29.563,106.553,7457600
+Lhasa,city,,CN,29.65,91.1,118721
+Harbin,city,,CN,45.75,126.65,5878939
+Zhangjiajie,city,,CN,29.129,110.478,86083
+Nanjing,city,,CN,32.062,118.778,7165292
+Lijiang,city,,CN,26.869,100.221,1137600
+Yangshuo,city,,CN,24.781,110.49,300000
+Wuhan,city,,CN,30.583,114.267,9785388
+Kunming,city,,CN,25.039,102.718,3855346
+Sanya,city,,CN,18.243,109.505,144753
+Tianjin,city,,CN,39.142,117.177,11090314
+Dongguan,city,,CN,23.018,113.749,8000000
+Nanchong,city,,CN,30.795,106.085,7150000
+Shenyang,city,,CN,41.792,123.433,6255921
+Tai’an,city,,CN,36.185,117.12,5499000
+Shantou,city,,CN,23.368,116.715,5329024
+Jinan,city,,CN,36.668,116.997,4335989
+Zhengzhou,city,,CN,34.758,113.649,4253913
+Changchun,city,,CN,43.88,125.323,4193073
+Dalian,city,,CN,38.912,121.602,4087733
+Qingdao,city,,CN,36.065,120.38,3718835
+Foshan,city,,CN,23.027,113.131,3600000
+Puyang,city,,CN,29.457,119.889,3590000
+Wuxi,city,,CN,31.569,120.289,3543719
+Xiamen,city,,CN,24.48,118.082,3531347
+Tianshui,city,,CN,34.58,105.742,3500000
+Ningbo,city,,CN,29.878,121.549,3491597
+Shiyan,city,,CN,32.648,110.778,3460000
+Taiyuan,city,,CN,37.869,112.56,3426519
+Tangshan,city,,CN,39.633,118.183,3372102
+Hefei,city,,CN,31.864,117.281,3310268
+Zibo,city,,CN,36.791,118.063,3129228
+Zhongshan,city,,CN,21.32,110.572,3121275
+Changsha,city,,CN,28.199,112.971,3093980
+Ürümqi,city,,CN,43.801,87.6,3029372
+Shijiazhuang,city,,CN,38.041,114.479,2834942
+Lanzhou,city,,CN,36.057,103.84,2628426
+Yunfu,city,,CN,22.928,112.04,2612800
+Nanchang,city,,CN,28.684,115.853,2357839
+Dadonghai,city,,CN,18.221,109.51,2000000
+Ordos,city,,CN,39.609,109.782,1940653
+Jilin,city,,CN,43.851,126.56,1881977
+Bayan Nur,city,,CN,40.741,107.386,1760000
+Kunshan,city,,CN,31.378,120.954,1600000
+Xinyang,city,,CN,32.123,114.066,1590668
+Fushun,city,,CN,41.887,123.944,1400646
+Luoyang,city,,CN,34.684,112.454,1390581
+Guankou,city,,CN,28.159,113.627,1380000
+Handan,city,,CN,36.601,114.468,1358318
+Baotou,city,,CN,40.583,110.017,1301768
+Xuchang,city,,CN,34.032,113.863,1265536
+Yueyang,city,,CN,29.375,113.095,1200000
+Anshan,city,,CN,41.124,122.99,1199275
+Tongshan,city,,CN,34.18,117.157,1199193
+Fuzhou,city,,CN,26.061,119.306,1179720
+Guiyang,city,,CN,26.583,106.717,1171633
+Datong,city,,CN,40.094,113.291,1052678
+Changshu City,city,,CN,31.646,120.742,1047700
+Xianyang,city,,CN,34.338,108.703,1034081
+Huainan,city,,CN,32.626,116.997,1027655
+Jieyang,city,,CN,23.542,116.366,1001985
+Zhu Cheng City,city,,CN,35.995,119.403,1000000
+Baoding,city,,CN,38.851,115.49,995652
+Benxi,city,,CN,41.289,123.765,987717
+Changzhou,city,,CN,31.774,119.954,949018
+Huaibei,city,,CN,33.974,116.792,903039
+Kaifeng,city,,CN,34.799,114.307,900000
+Pingdingshan,city,,CN,33.738,113.301,889675
+Qiqihar,city,,CN,47.341,123.96,882364
+Wenzhou,city,,CN,27.999,120.667,865672
+Zhabei,city,,CN,31.259,121.46,840000
+Nanning,city,,CN,22.817,108.317,803788
+Anyang,city,,CN,36.096,114.383,781129
+Hohhot,city,,CN,40.811,111.652,774477
+Shangyu,city,,CN,30.016,120.871,770000
+Xining,city,,CN,36.626,101.757,767531
+Qinhuangdao,city,,CN,39.932,119.588,759718
+Hengyang,city,,CN,26.889,112.619,759602
+Xinxiang,city,,CN,35.19,113.802,743601
+Hegang,city,,CN,47.351,130.3,743307
+Langfang,city,,CN,39.51,116.695,720119
+Zhumadian,city,,CN,32.979,114.029,720000
+Yantai,city,,CN,37.476,121.441,719332
+Zhuzhou,city,,CN,27.833,113.15,709358
+Changzhi,city,,CN,35.209,111.739,699514
+Zhangjiakou,city,,CN,40.81,114.879,692602
+Zigong,city,,CN,29.342,104.777,689961
+Fuxin,city,,CN,42.016,121.659,689050
+Huangshi,city,,CN,30.247,115.048,688090
+Liaoyang,city,,CN,41.272,123.173,687890
+Xiangtan,city,,CN,27.85,112.9,674189
+Puyang Chengguanzhen,city,,CN,35.705,115.014,666322
+Nantong,city,,CN,32.03,120.875,666251
+Mudanjiang,city,,CN,44.583,129.6,665915
+Zhanjiang,city,,CN,21.281,110.343,637790
+Zhenjiang,city,,CN,32.211,119.455,632552
+Dandong,city,,CN,40.129,124.395,631973
+Shaoguan,city,,CN,24.8,113.583,628749
+Yancheng,city,,CN,33.358,120.157,628441
+Panshan,city,,CN,41.188,122.049,625040
+Haikou,city,,CN,20.046,110.342,615835
+Taizhou,city,,CN,32.491,119.908,612356
+Xingtai,city,,CN,37.063,114.494,611739
+Jinzhou,city,,CN,41.108,121.142,604269
+Shuangyashan,city,,CN,46.636,131.154,600000
+Luancheng,city,,CN,37.879,114.652,597130
+Yingkou,city,,CN,40.665,122.228,591159
+Zhangzhou,city,,CN,24.513,117.656,589831
+Bengbu,city,,CN,32.941,117.361,576648
+Shihezi,city,,CN,44.302,86.037,572772
+Siping,city,,CN,43.161,124.378,555609
+Huai'an,city,,CN,33.589,119.019,555230
+Jiamusi,city,,CN,46.799,130.316,549549
+Neijiang,city,,CN,29.584,105.062,546854
+Yangzhou,city,,CN,32.397,119.436,539715
+Guli,city,,CN,28.882,120.033,536000
+Tanggu,city,,CN,39.021,117.647,535298
+Jiangmen,city,,CN,22.583,113.083,532419
+Cangzhou,city,,CN,38.317,116.867,527681
+Changde,city,,CN,29.032,111.698,517780
+Jiaozuo,city,,CN,35.24,113.233,517540
+Tonghua,city,,CN,41.72,125.926,510000
+Wuhu,city,,CN,31.337,118.374,507524
+Zhuhai,city,,CN,22.277,113.568,501199
+Shashi,city,,CN,30.307,112.245,498780
+Wuwei,city,,CN,37.927,102.632,493092
+Jianshui,city,,CN,24.277,101.224,490000
+Qionghai,city,,CN,19.242,110.464,480000
+Yichang,city,,CN,30.714,111.285,476725
+Yinchuan,city,,CN,38.468,106.273,475101
+Jiaojiang,city,,CN,28.698,121.473,470804
+Zunyi,city,,CN,27.687,106.907,466292
+Jiaxing,city,,CN,30.752,120.75,466101
+Liaoyuan,city,,CN,42.904,125.136,465249
+Xiangyang,city,,CN,32.042,112.145,462956
+Dadukou,city,,CN,26.548,101.705,461513
+Hengshui,city,,CN,37.732,115.701,456356
+Jining,city,,CN,35.405,116.581,450327
+Wenshan City,city,,CN,23.363,104.25,450000
+Chengde,city,,CN,40.952,117.959,449325
+Bei’an,city,,CN,48.267,126.6,436444
+Luqiao,city,,CN,28.58,121.375,427890
+Chaozhou,city,,CN,23.654,116.623,424787
+Shaoxing,city,,CN,30.002,120.579,421283
+Luohe,city,,CN,33.564,114.043,417356
+Yangquan,city,,CN,37.858,113.563,413394
+Chaoyang,city,,CN,41.57,120.459,410005
+Jixi,city,,CN,45.301,130.957,403759
+Great Wall (Mutianyu),attraction,Beijing,CN,40.4319,116.5704,
+Forbidden City,attraction,Beijing,CN,39.9163,116.3972,
+Terracotta Army,attraction,Xi'an,CN,34.3853,109.2783,
+Great Wall (Badaling),attraction,Beijing,CN,40.3592,116.02,
+Tiananmen Square,attraction,Beijing,CN,39.9055,116.3976,
+Temple of Heaven,attraction,Beijing,CN,39.8822,116.4066,
+Summer Palace,attraction,Beijing,CN,40,116.2755,
+The Bund,attraction,Shanghai,CN,31.24,121.49,
+Shanghai Tower,attraction,Shanghai,CN,31.2335,121.5055,
+Oriental Pearl Tower,attraction,Shanghai,CN,31.2397,121.4998,
+Shanghai Disneyland,attraction,Shanghai,CN,31.144,121.657,
+Yu Garden,attraction,Shanghai,CN,31.2272,121.4921,
+Shanghai International Circuit,attraction,Shanghai,CN,31.3389,121.2197,
+Chengdu Panda Base,attraction,Chengdu,CN,30.738,104.143,
+Leshan Giant Buddha,attraction,Leshan,CN,29.547,103.769,
+Zhangjiajie National Forest Park,attraction,Zhangjiajie,CN,29.315,110.434,
+Li River,attraction,Yangshuo,CN,24.95,110.45,
+West Lake,attraction,Hangzhou,CN,30.246,120.144,
+Yellow Mountain (Huangshan),attraction,Huangshan,CN,30.133,118.167,
+Potala Palace,attraction,Lhasa,CN,29.6577,91.1172,
+Mogao Caves,attraction,Dunhuang,CN,40.037,94.804,
+Jiuzhaigou Valley,attraction,Songpan,CN,33.26,103.918,
+Three Gorges Dam,attraction,Yichang,CN,30.823,111.003,
+Canton Tower,attraction,Guangzhou,CN,23.1066,113.3245,
+Bogotá,capital,,CO,4.61,-74.082,7674366
+Cartagena,city,,CO,10.4,-75.514,952024
+Medellín,city,,CO,6.252,-75.564,1999979
+Santa Marta,city,,CO,11.241,-74.199,431781
+Cali,city,,CO,3.437,-76.522,2392877
+Salento,city,,CO,4.638,-75.57,4135
+Barranquilla,city,,CO,10.969,-74.781,1380425
+Cúcuta,city,,CO,7.894,-72.508,721398
+Bucaramanga,city,,CO,7.125,-73.12,571820
+Pereira,city,,CO,4.813,-75.696,440118
+Ibagué,city,,CO,4.439,-75.232,421685
+Walled City of Cartagena,attraction,Cartagena,CO,10.4236,-75.551,
+Guatapé (El Peñol Rock),attraction,Guatapé,CO,6.2206,-75.1785,
+Comuna 13,attraction,Medellín,CO,6.248,-75.62,
+Monserrate,attraction,Bogotá,CO,4.6058,-74.0553,
+Gold Museum,attraction,Bogotá,CO,4.6018,-74.0721,
+Tayrona National Park,attraction,Santa Marta,CO,11.306,-74.066,
+Lost City (Ciudad Perdida),attraction,Santa Marta,CO,11.0379,-73.9252,
+Cocora Valley,attraction,Salento,CO,4.638,-75.487,
+San José,capital,,CR,9.933,-84.083,335007
+La Fortuna,city,,CR,10.471,-84.645,3010
+Tamarindo,city,,CR,10.299,-85.837,
+Quepos,city,,CR,9.431,-84.162,7810
+Monteverde,city,,CR,10.315,-84.826,
+Jacó,city,,CR,9.615,-84.63,4085
+Puerto Viejo,city,,CR,9.656,-82.753,
+Manuel Antonio,city,,CR,9.392,-84.137,
+Arenal Volcano,attraction,La Fortuna,CR,10.463,-84.703,
+Manuel Antonio National Park,attraction,Quepos,CR,9.3923,-84.137,
+Monteverde Cloud Forest,attraction,Monteverde,CR,10.301,-84.793,
+Havana,capital,,CU,23.133,-82.383,2163824
+Varadero,city,,CU,23.157,-81.244,20000
+Trinidad,city,,CU,21.802,-79.985,60206
+Santiago de Cuba,city,,CU,20.021,-75.827,555865
+Viñales,city,,CU,22.619,-83.707,27129
+Cienfuegos,city,,CU,22.15,-80.447,186644
+Old Havana,attraction,Havana,CU,23.1367,-82.352,
+El Capitolio,attraction,Havana,CU,23.1352,-82.3594,
+Viñales Valley,attraction,Viñales,CU,22.617,-83.717,
+Che Guevara Mausoleum,attraction,Santa Clara,CU,22.402,-79.979,
+Santa Maria,city,,CV,16.598,-22.905,17231
+Praia,capital,,CV,14.932,-23.513,113364
+Sal Rei,city,,CV,16.176,-22.917,2122
+Sal,island,,CV,16.7266,-22.9297,
+Boa Vista,island,,CV,16.095,-22.807,
+Buracona (Blue Eye),attraction,Espargos,CV,16.802,-22.999,
+Pedra de Lume,attraction,Espargos,CV,16.763,-22.892,
+Willemstad,capital,,CW,12.108,-68.934,125000
+Handelskade,attraction,Willemstad,CW,12.1067,-68.935,
+Flying Fish Cove,capital,,CX,-10.422,105.679,500
+Nicosia,capital,,CY,35.175,33.364,200452
+Limassol,city,,CY,34.684,33.038,154000
+Larnaca,city,,CY,34.923,33.623,72000
+Paphos,city,,CY,34.777,32.425,35961
+Ayia Napa,city,,CY,34.982,34.002,2798
+Protaras,city,,CY,35.013,34.058,20230
+Kyrenia,city,,CY,35.336,33.317,26701
+Famagusta,city,,CY,35.125,33.941,42526
+Coral Bay,city,,CY,34.853,32.368,
+Tombs of the Kings,attraction,Paphos,CY,34.775,32.407,
+Nissi Beach,attraction,Ayia Napa,CY,34.988,33.97,
+Paphos Archaeological Park,attraction,Paphos,CY,34.756,32.407,
+Aphrodite's Rock,attraction,Paphos,CY,34.6639,32.6272,
+Kourion,attraction,Limassol,CY,34.6642,32.8877,
+Cape Greco,attraction,Ayia Napa,CY,34.96,34.08,
+Fig Tree Bay,attraction,Protaras,CY,35.012,34.058,
+Troodos Mountains,attraction,Limassol,CY,34.936,32.863,
+Kyrenia Castle,attraction,Kyrenia,CY,35.3413,33.3222,
+Salamis,attraction,Famagusta,CY,35.183,33.9,
+Prague,capital,,CZ,50.088,14.421,1165581
+Brno,city,,CZ,49.195,16.608,369559
+Český Krumlov,city,,CZ,48.811,14.315,14146
+Karlovy Vary,city,,CZ,50.233,12.871,51807
+Kutná Hora,city,,CZ,49.948,15.268,21280
+Pilsen,city,,CZ,49.747,13.378,164180
+Charles Bridge,attraction,Prague,CZ,50.0865,14.4114,
+Prague Castle,attraction,Prague,CZ,50.0911,14.4016,
+Astronomical Clock,attraction,Prague,CZ,50.087,14.4207,
+John Lennon Wall,attraction,Prague,CZ,50.0863,14.4069,
+Wenceslas Square,attraction,Prague,CZ,50.0814,14.428,
+Sedlec Ossuary (Bone Church),attraction,Kutná Hora,CZ,49.962,15.2883,
+Český Krumlov Castle,attraction,Český Krumlov,CZ,48.813,14.315,
+Karlštejn Castle,attraction,Beroun,CZ,49.9394,14.1883,
+Pilsner Urquell Brewery,attraction,Pilsen,CZ,49.747,13.387,
+Berlin,capital,,DE,52.524,13.411,3426354
+Munich,city,,DE,48.137,11.575,1260391
+Hamburg,city,,DE,53.551,9.993,1739117
+Cologne,city,,DE,50.933,6.95,963395
+Frankfurt,city,,DE,50.116,8.684,650000
+Düsseldorf,city,,DE,51.222,6.776,573057
+Dresden,city,,DE,51.051,13.738,486854
+Leipzig,city,,DE,51.34,12.371,504971
+Nuremberg,city,,DE,49.454,11.078,499237
+Heidelberg,city,,DE,49.408,8.691,143345
+Stuttgart,city,,DE,48.782,9.177,589793
+Hanover,city,,DE,52.371,9.733,515140
+Bremen,city,,DE,53.076,8.807,546501
+Rothenburg ob der Tauber,city,,DE,49.379,10.187,11106
+Füssen,city,,DE,47.571,10.702,13893
+Garmisch-Partenkirchen,city,,DE,47.492,11.096,26022
+Lübeck,city,,DE,53.869,10.687,212207
+Freiburg,city,,DE,47.996,7.852,215966
+Trier,city,,DE,49.756,6.639,100129
+Bonn,city,,DE,50.734,7.095,313125
+Potsdam,city,,DE,52.399,13.066,145292
+Berchtesgaden,city,,DE,47.632,13.002,7655
+Bamberg,city,,DE,49.899,10.901,70047
+Essen,city,,DE,51.457,7.012,593085
+Dortmund,city,,DE,51.515,7.466,588462
+Duisburg,city,,DE,51.432,6.765,504358
+Wandsbek,city,,DE,53.583,10.083,411422
+Bavaria,region,,DE,48.7904,11.4979,
+Black Forest,region,,DE,48.2776,8.186,
+Brandenburg Gate,attraction,Berlin,DE,52.5163,13.3777,
+Neuschwanstein Castle,attraction,Füssen,DE,47.5576,10.7498,
+Cologne Cathedral,attraction,Cologne,DE,50.9413,6.9583,
+Reichstag,attraction,Berlin,DE,52.5186,13.3762,
+Oktoberfest (Theresienwiese),attraction,Munich,DE,48.1315,11.5497,
+East Side Gallery,attraction,Berlin,DE,52.505,13.4397,
+Berlin Wall Memorial,attraction,Berlin,DE,52.5351,13.3903,
+Checkpoint Charlie,attraction,Berlin,DE,52.5075,13.3904,
+Museum Island,attraction,Berlin,DE,52.5169,13.4019,
+Berlin TV Tower,attraction,Berlin,DE,52.5208,13.4094,
+Holocaust Memorial,attraction,Berlin,DE,52.5139,13.3787,
+Olympiastadion,attraction,Berlin,DE,52.5147,13.2395,
+Sanssouci Palace,attraction,Potsdam,DE,52.4042,13.0385,
+Miniatur Wunderland,attraction,Hamburg,DE,53.5438,9.989,
+Elbphilharmonie,attraction,Hamburg,DE,53.5413,9.9841,
+Reeperbahn,attraction,Hamburg,DE,53.5496,9.962,
+Phantasialand,attraction,Brühl,DE,50.798,6.88,
+Europa-Park,attraction,Lahr,DE,48.266,7.722,
+Marienplatz,attraction,Munich,DE,48.1374,11.5755,
+Allianz Arena,attraction,Munich,DE,48.2188,11.6247,
+English Garden,attraction,Munich,DE,48.1642,11.6056,
+BMW Welt,attraction,Munich,DE,48.1773,11.5562,
+Dachau Memorial,attraction,Dachau,DE,48.27,11.468,
+Zugspitze,attraction,Garmisch-Partenkirchen,DE,47.4211,10.9853,
+Eagle's Nest,attraction,Berchtesgaden,DE,47.6111,13.0416,
+Königssee,attraction,Berchtesgaden,DE,47.59,12.987,
+Heidelberg Castle,attraction,Heidelberg,DE,49.4106,8.7153,
+Nürburgring,attraction,Adenau,DE,50.3356,6.9475,
+Hockenheimring,attraction,Hockenheim,DE,49.3278,8.5658,
+Mercedes-Benz Museum,attraction,Stuttgart,DE,48.7883,9.234,
+Porsche Museum,attraction,Stuttgart,DE,48.8342,9.1524,
+Hohenzollern Castle,attraction,Hechingen,DE,48.3231,8.9675,
+Legoland Deutschland,attraction,Günzburg,DE,48.424,10.3,
+Heide Park,attraction,Soltau,DE,53.024,9.877,
+Frauenkirche,attraction,Dresden,DE,51.0519,13.7416,
+Zwinger,attraction,Dresden,DE,51.053,13.7337,
+Signal Iduna Park,attraction,Dortmund,DE,51.4926,7.4518,
+Nuremberg Castle,attraction,Nuremberg,DE,49.4578,11.0758,
+Holstentor,attraction,Lübeck,DE,53.8662,10.6797,
+Eltz Castle,attraction,Mayen,DE,50.2053,7.3367,
+Djibouti,capital,,DJ,11.589,43.145,623891
+Copenhagen,capital,,DK,55.676,12.566,1153615
+Aarhus,city,,DK,56.157,10.211,237551
+Odense,city,,DK,55.396,10.388,145931
+Billund,city,,DK,55.733,9.108,6160
+Aalborg,city,,DK,57.048,9.919,122219
+Helsingør,city,,DK,56.036,12.614,35048
+Bornholm,island,,DK,55.127,14.9,
+Tivoli Gardens,attraction,Copenhagen,DK,55.6737,12.5681,
+Legoland Billund,attraction,Billund,DK,55.7355,9.1262,
+The Little Mermaid,attraction,Copenhagen,DK,55.6929,12.5993,
+Nyhavn,attraction,Copenhagen,DK,55.6798,12.5914,
+LEGO House,attraction,Billund,DK,55.731,9.115,
+Kronborg Castle,attraction,Helsingør,DK,56.0391,12.6215,
+Rosenborg Castle,attraction,Copenhagen,DK,55.6858,12.5772,
+Frederiksborg Castle,attraction,Hillerød,DK,55.935,12.301,
+Grenen,attraction,Skagen,DK,57.743,10.647,
+Roseau,capital,,DM,15.302,-61.388,16571
+Boiling Lake,attraction,Roseau,DM,15.3186,-61.2936,
+Punta Cana,city,,DO,18.582,-68.404,100023
+Santo Domingo,capital,,DO,18.472,-69.892,2201941
+Puerto Plata,city,,DO,19.793,-70.688,146000
+La Romana,city,,DO,18.427,-68.973,208437
+Bávaro,city,,DO,18.687,-68.445,
+Santiago de los Caballeros,city,,DO,19.452,-70.697,1200000
+Santo Domingo Oeste,city,,DO,18.5,-70,701269
+Santo Domingo Este,city,,DO,18.488,-69.857,700000
+Bayahibe,city,,DO,18.372,-68.838,
+Saona Island,attraction,,DO,18.15,-68.7,
+Algiers,capital,,DZ,36.732,3.087,1977663
+Boumerdas,city,,DZ,36.766,3.477,786499
+Oran,city,,DZ,35.699,-0.636,645984
+Tébessa,city,,DZ,35.404,8.124,634332
+Constantine,city,,DZ,36.365,6.615,450097
+Timgad,attraction,Batna,DZ,35.4842,6.4686,
+Casbah of Algiers,attraction,Algiers,DZ,36.785,3.06,
+Quito,capital,,EC,-0.23,-78.525,1399814
+Guayaquil,city,,EC,-2.196,-79.886,1952029
+Cuenca,city,,EC,-2.901,-79.005,276964
+Baños,city,,EC,-1.397,-78.423,9501
+Puerto Ayora,city,,EC,-0.74,-90.314,8996
+Galápagos Islands,island,,EC,-0.7,-90.4,
+Mitad del Mundo,attraction,Quito,EC,-0.0022,-78.4558,
+Cotopaxi,attraction,Latacunga,EC,-0.6806,-78.4378,
+Charles Darwin Research Station,attraction,Puerto Ayora,EC,-0.743,-90.304,
+Tallinn,capital,,EE,59.437,24.754,394024
+Tartu,city,,EE,58.381,26.725,101092
+Tallinn Old Town,attraction,Tallinn,EE,59.437,24.7454,
+Alexander Nevsky Cathedral,attraction,Tallinn,EE,59.4358,24.7394,
+Cairo,capital,,EG,30.063,31.25,7734614
+Alexandria,city,,EG,31.202,29.916,3811516
+Luxor,city,,EG,25.699,32.642,422407
+Aswan,city,,EG,24.091,32.899,241261
+Hurghada,city,,EG,27.257,33.813,95622
+Sharm el-Sheikh,city,,EG,27.916,34.33,12000
+Dahab,city,,EG,28.482,34.495,8000
+Giza,city,,EG,30.009,31.209,2443203
+Marsa Alam,city,,EG,25.063,34.89,10000
+Port Said,city,,EG,31.265,32.302,538378
+Suez,city,,EG,29.974,32.526,488125
+Al Mahallah al Kubra,city,,EG,30.971,31.167,431052
+Asyut,city,,EG,27.181,31.184,420585
+Al Mansurah,city,,EG,31.036,31.381,420195
+Tanda,city,,EG,30.788,31.002,404901
+El Gouna,city,,EG,27.394,33.678,15000
+Pyramids of Giza,attraction,Giza,EG,29.9792,31.1342,
+Great Sphinx,attraction,Giza,EG,29.9753,31.1376,
+Valley of the Kings,attraction,Luxor,EG,25.7402,32.6014,
+Grand Egyptian Museum,attraction,Giza,EG,29.994,31.119,
+Karnak,attraction,Luxor,EG,25.7188,32.6573,
+Luxor Temple,attraction,Luxor,EG,25.6995,32.6391,
+Temple of Hatshepsut,attraction,Luxor,EG,25.7382,32.6066,
+Abu Simbel,attraction,Abu Simbel,EG,22.3372,31.6258,
+Philae Temple,attraction,Aswan,EG,24.025,32.884,
+Egyptian Museum,attraction,Cairo,EG,30.0478,31.2336,
+Khan el-Khalili,attraction,Cairo,EG,30.0477,31.2623,
+Ras Mohammed National Park,attraction,Sharm el-Sheikh,EG,27.729,34.254,
+Blue Hole,attraction,Dahab,EG,28.5722,34.5369,
+Mount Sinai,attraction,Dahab,EG,28.5394,33.975,
+Saint Catherine's Monastery,attraction,Dahab,EG,28.556,33.976,
+Asmara,capital,,ER,15.338,38.932,563930
+Seville,city,,ES,37.383,-5.973,703206
+Barcelona,city,,ES,41.389,2.159,1621537
+Madrid,capital,,ES,40.416,-3.703,3255944
+Valencia,city,,ES,39.47,-0.377,814208
+Málaga,city,,ES,36.72,-4.42,568305
+Granada,city,,ES,37.188,-3.607,234325
+Córdoba,city,,ES,37.892,-4.773,328428
+Bilbao,city,,ES,43.263,-2.925,354860
+San Sebastián,city,,ES,43.313,-1.975,185357
+Palma,city,,ES,39.569,2.65,401270
+Ibiza,city,,ES,38.909,1.433,48684
+Las Palmas de Gran Canaria,city,,ES,28.1,-15.413,381847
+Santa Cruz de Tenerife,city,,ES,28.468,-16.255,222417
+Puerto de la Cruz,city,,ES,28.414,-16.549,32219
+Los Cristianos,city,,ES,28.052,-16.717,
+Playa Blanca,city,,ES,28.864,-13.828,10000
+Puerto del Carmen,city,,ES,28.923,-13.666,30000
+Corralejo,city,,ES,28.731,-13.867,13618
+Marbella,city,,ES,36.515,-4.886,134623
+Benidorm,city,,ES,38.538,-0.131,71034
+Alicante,city,,ES,38.345,-0.481,334757
+Salou,city,,ES,41.077,1.142,26649
+Toledo,city,,ES,39.858,-4.023,82291
+Segovia,city,,ES,40.948,-4.118,56660
+Salamanca,city,,ES,40.969,-5.664,155619
+Santiago de Compostela,city,,ES,42.881,-8.546,95092
+Pamplona,city,,ES,42.817,-1.643,198491
+Zaragoza,city,,ES,41.656,-0.877,674317
+Cadiz,city,,ES,36.527,-6.289,126766
+Ronda,city,,ES,36.742,-5.167,36827
+Nerja,city,,ES,36.753,-3.874,21811
+Torremolinos,city,,ES,36.62,-4.5,65448
+Alcúdia,city,,ES,39.853,3.121,19071
+Magaluf,city,,ES,39.511,2.535,4346
+Sóller,city,,ES,39.766,2.715,13942
+Mahón,city,,ES,39.889,4.266,29125
+Ciutadella,city,,ES,40.001,3.841,29160
+Lloret de Mar,city,,ES,41.7,2.846,39363
+Sitges,city,,ES,41.235,1.812,27668
+Girona,city,,ES,41.983,2.825,96188
+Maspalomas,city,,ES,27.761,-15.586,33000
+Playa del Ingles,city,,ES,27.757,-15.579,17158
+Puerto Rico,city,,ES,27.789,-15.71,11000
+Adeje,city,,ES,28.123,-16.726,43204
+Arona,city,,ES,28.1,-16.681,78614
+Costa Adeje,city,,ES,28.09,-16.735,
+Torrevieja,city,,ES,37.979,-0.682,101792
+Javea,city,,ES,38.783,0.167,31593
+Denia,city,,ES,38.841,0.106,44464
+Murcia,city,,ES,37.987,-1.13,436870
+San Antonio (Ibiza),city,,ES,38.981,1.304,21852
+Santa Ponsa,city,,ES,39.509,2.477,10736
+Palma Nova,city,,ES,39.525,2.539,7040
+Puerto Pollensa,city,,ES,39.907,3.081,5900
+Cala d'Or,city,,ES,39.378,3.235,3823
+Playa de las Américas,city,,ES,28.064,-16.73,3000
+Cala Millor,city,,ES,39.596,3.383,
+Caleta de Fuste,city,,ES,28.396,-13.863,
+Puerto de Mogán,city,,ES,27.817,-15.764,
+Puerto Banús,city,,ES,36.487,-4.953,
+Tenerife,island,,ES,28.2916,-16.6291,
+Majorca,island,,ES,39.6953,3.0176,
+Lanzarote,island,,ES,29.0469,-13.59,
+Gran Canaria,island,,ES,27.9202,-15.5474,
+Fuerteventura,island,,ES,28.3587,-14.0537,
+Menorca,island,,ES,39.9496,4.1104,
+La Palma,island,,ES,28.713,-17.906,
+La Gomera,island,,ES,28.103,-17.219,
+Formentera,island,,ES,38.705,1.456,
+Costa del Sol,region,,ES,36.55,-4.7,
+Costa Blanca,region,,ES,38.55,-0.25,
+Costa Brava,region,,ES,41.85,3.05,
+Sagrada Família,attraction,Barcelona,ES,41.4036,2.1744,
+Alhambra,attraction,Granada,ES,37.1761,-3.5881,
+Park Güell,attraction,Barcelona,ES,41.4145,2.1527,
+Camp Nou,attraction,Barcelona,ES,41.3809,2.1228,
+La Rambla,attraction,Barcelona,ES,41.3809,2.173,
+Prado Museum,attraction,Madrid,ES,40.4138,-3.6921,
+Mount Teide,attraction,Tenerife,ES,28.2724,-16.6425,
+Siam Park,attraction,Tenerife,ES,28.0724,-16.7258,
+Royal Alcázar of Seville,attraction,Seville,ES,37.383,-5.9902,
+Casa Batlló,attraction,Barcelona,ES,41.3917,2.1649,
+Casa Milà (La Pedrera),attraction,Barcelona,ES,41.3954,2.1619,
+Gothic Quarter,attraction,Barcelona,ES,41.3833,2.1766,
+Barceloneta Beach,attraction,Barcelona,ES,41.3784,2.1925,
+Montjuïc,attraction,Barcelona,ES,41.3636,2.158,
+Tibidabo,attraction,Barcelona,ES,41.4225,2.1187,
+PortAventura World,attraction,Salou,ES,41.087,1.157,
+Montserrat,attraction,Manresa,ES,41.593,1.837,
+Dalí Theatre-Museum,attraction,Figueres,ES,42.268,2.9597,
+Circuit de Barcelona-Catalunya,attraction,Montmeló,ES,41.57,2.2611,
+Royal Palace of Madrid,attraction,Madrid,ES,40.418,-3.7143,
+Santiago Bernabéu Stadium,attraction,Madrid,ES,40.4531,-3.6883,
+Metropolitano Stadium,attraction,Madrid,ES,40.4362,-3.5995,
+El Retiro Park,attraction,Madrid,ES,40.4153,-3.6845,
+Plaza Mayor,attraction,Madrid,ES,40.4154,-3.7074,
+Reina Sofía Museum,attraction,Madrid,ES,40.4086,-3.6943,
+Warner Bros. Park Madrid,attraction,Pinto,ES,40.232,-3.593,
+El Escorial,attraction,San Lorenzo de El Escorial,ES,40.5892,-4.1477,
+Toledo Cathedral,attraction,Toledo,ES,39.8571,-4.0238,
+Aqueduct of Segovia,attraction,Segovia,ES,40.948,-4.1178,
+Mosque-Cathedral of Córdoba,attraction,Córdoba,ES,37.8789,-4.7794,
+Seville Cathedral,attraction,Seville,ES,37.3861,-5.9926,
+Plaza de España,attraction,Seville,ES,37.3772,-5.9869,
+Caminito del Rey,attraction,Álora,ES,36.916,-4.772,
+Puente Nuevo,attraction,Ronda,ES,36.7408,-5.1659,
+Guggenheim Museum Bilbao,attraction,Bilbao,ES,43.2687,-2.934,
+La Concha Beach,attraction,San Sebastián,ES,43.318,-1.988,
+Santiago de Compostela Cathedral,attraction,Santiago de Compostela,ES,42.8806,-8.5446,
+City of Arts and Sciences,attraction,Valencia,ES,39.454,-0.35,
+Mestalla Stadium,attraction,Valencia,ES,39.4747,-0.3583,
+Terra Mítica,attraction,Benidorm,ES,38.561,-0.157,
+Loro Parque,attraction,Tenerife,ES,28.4083,-16.5643,
+Los Gigantes Cliffs,attraction,Tenerife,ES,28.243,-16.841,
+Masca,attraction,Tenerife,ES,28.304,-16.84,
+Timanfaya National Park,attraction,Lanzarote,ES,29.0167,-13.75,
+Jameos del Agua,attraction,Lanzarote,ES,29.157,-13.431,
+Papagayo Beach,attraction,Lanzarote,ES,28.843,-13.787,
+Maspalomas Dunes,attraction,Gran Canaria,ES,27.74,-15.586,
+Roque Nublo,attraction,Gran Canaria,ES,27.9705,-15.6127,
+Corralejo Dunes,attraction,Fuerteventura,ES,28.696,-13.84,
+Palma Cathedral,attraction,Palma,ES,39.5674,2.6483,
+Caves of Drach,attraction,Majorca,ES,39.536,3.33,
+Cap de Formentor,attraction,Majorca,ES,39.961,3.212,
+Sa Calobra,attraction,Majorca,ES,39.85,2.8,
+Dalt Vila,attraction,Ibiza,ES,38.9067,1.4366,
+Es Vedrà,attraction,Ibiza,ES,38.869,1.198,
+Addis Ababa,capital,,ET,9.025,38.747,2757729
+Lalībela,city,,ET,12.032,39.048,11152
+Rock-Hewn Churches of Lalibela,attraction,Lalibela,ET,12.032,39.041,
+Danakil Depression,attraction,,ET,14.2417,40.3,
+Simien Mountains,attraction,Debark,ET,13.183,38.067,
+Helsinki,capital,,FI,60.17,24.935,558457
+Rovaniemi,city,,FI,66.5,25.717,34781
+Turku,city,,FI,60.451,22.269,175945
+Tampere,city,,FI,61.499,23.787,202687
+Saariselkä,city,,FI,68.421,27.414,
+Levi,city,,FI,67.805,24.808,
+Ivalo,city,,FI,68.66,27.539,3998
+Ylläs,city,,FI,67.55,24.24,
+Ruka,city,,FI,66.165,29.15,
+Lapland,region,,FI,67.922,26.5046,
+Santa Claus Village,attraction,Rovaniemi,FI,66.5436,25.8473,
+Suomenlinna,attraction,Helsinki,FI,60.1454,24.9881,
+Helsinki Cathedral,attraction,Helsinki,FI,60.1704,24.9521,
+Temppeliaukio Church,attraction,Helsinki,FI,60.173,24.9252,
+Linnanmäki,attraction,Helsinki,FI,60.188,24.94,
+Moomin World,attraction,Naantali,FI,60.472,22.005,
+Suva,capital,,FJ,-18.142,178.441,77366
+Nadi,city,,FJ,-17.803,177.416,42284
+Mamanuca Islands,attraction,Nadi,FJ,-17.67,177.1,
+Stanley,capital,,FK,-51.694,-57.857,2213
+Volunteer Point,attraction,Stanley,FK,-51.47,-57.84,
+Palikir - National Government Center,capital,,FM,6.925,158.161,
+Tórshavn,capital,,FO,62.01,-6.772,13200
+Múlafossur Waterfall,attraction,Tórshavn,FO,62.108,-7.435,
+Paris,capital,,FR,48.853,2.349,2138551
+Nice,city,,FR,43.703,7.266,338620
+Cannes,city,,FR,43.551,7.013,70011
+Marseille,city,,FR,43.297,5.381,794811
+Lyon,city,,FR,45.748,4.847,472317
+Bordeaux,city,,FR,44.84,-0.581,231844
+Toulouse,city,,FR,43.604,1.444,433055
+Strasbourg,city,,FR,48.584,7.746,274845
+Lille,city,,FR,50.633,3.059,228328
+Nantes,city,,FR,47.217,-1.553,277269
+Montpellier,city,,FR,43.611,3.877,248252
+Avignon,city,,FR,43.948,4.809,89769
+Biarritz,city,,FR,43.481,-1.557,33188
+Saint-Tropez,city,,FR,43.268,6.64,5939
+Annecy,city,,FR,45.909,6.126,49232
+Chamonix,city,,FR,45.924,6.869,10614
+Calais,city,,FR,50.952,1.856,74433
+Dunkirk,city,,FR,51.033,2.377,71287
+Rouen,city,,FR,49.443,1.099,112787
+Reims,city,,FR,49.265,4.029,196565
+Dijon,city,,FR,47.317,5.017,149782
+Colmar,city,,FR,48.081,7.356,65405
+Carcassonne,city,,FR,43.214,2.352,49600
+Saint-Malo,city,,FR,48.647,-2.009,50676
+Bayeux,city,,FR,49.277,-0.704,15963
+Caen,city,,FR,49.186,-0.359,110624
+Ajaccio,city,,FR,41.919,8.738,54364
+Versailles,city,,FR,48.804,2.134,85416
+Morzine,city,,FR,46.181,6.707,3281
+Val-d'Isère,city,,FR,45.451,6.975,1632
+Tignes,city,,FR,45.496,6.925,2385
+Courchevel,city,,FR,45.415,6.636,1700
+Les Gets,city,,FR,46.155,6.665,1331
+La Rochelle,city,,FR,46.163,-1.152,76810
+Lourdes,city,,FR,43.1,-0.05,15786
+Menton,city,,FR,43.776,7.504,29649
+Antibes,city,,FR,43.586,7.108,76393
+Méribel,city,,FR,45.415,6.565,2626
+Val Thorens,city,,FR,45.298,6.584,2500
+Alpe d'Huez,city,,FR,45.082,6.059,1795
+Les Deux Alpes,city,,FR,45.012,6.125,1520
+Avoriaz,city,,FR,46.192,6.775,
+Corsica,island,,FR,42.0396,9.0129,
+Île de Ré,island,,FR,46.2,-1.42,
+French Riviera,region,,FR,43.55,6.95,
+Provence,region,,FR,43.9352,5.4,
+Normandy,region,,FR,48.8799,0.1713,
+Brittany,region,,FR,48.202,-2.9326,
+Dordogne,region,,FR,45.1429,0.6322,
+Loire Valley,region,,FR,47.4,0.7,
+Alsace,region,,FR,48.3182,7.4416,
+Eiffel Tower,attraction,Paris,FR,48.8584,2.2945,
+Louvre Museum,attraction,Paris,FR,48.8606,2.3376,
+Notre-Dame de Paris,attraction,Paris,FR,48.853,2.3499,
+Arc de Triomphe,attraction,Paris,FR,48.8738,2.295,
+Disneyland Paris,attraction,Marne-la-Vallée,FR,48.8722,2.7758,
+Palace of Versailles,attraction,Versailles,FR,48.8049,2.1204,
+Sacré-Cœur,attraction,Paris,FR,48.8867,2.3431,
+Mont-Saint-Michel,attraction,Normandy,FR,48.6361,-1.5115,
+Champs-Élysées,attraction,Paris,FR,48.8698,2.3075,
+Musée d'Orsay,attraction,Paris,FR,48.86,2.3266,
+Moulin Rouge,attraction,Paris,FR,48.8841,2.3322,
+Catacombs of Paris,attraction,Paris,FR,48.8338,2.3324,
+Panthéon,attraction,Paris,FR,48.8462,2.3464,
+Sainte-Chapelle,attraction,Paris,FR,48.8554,2.345,
+Père Lachaise Cemetery,attraction,Paris,FR,48.8614,2.3933,
+Stade de France,attraction,Saint-Denis,FR,48.9245,2.3602,
+Roland Garros,attraction,Paris,FR,48.847,2.249,
+Parc des Princes,attraction,Paris,FR,48.8414,2.253,
+Disney Adventure World (Walt Disney Studios Park),attraction,Marne-la-Vallée,FR,48.868,2.7805,
+Parc Astérix,attraction,Plailly,FR,49.1342,2.5712,
+"Monet's Garden, Giverny",attraction,Vernon,FR,49.0754,1.5336,
+Omaha Beach,attraction,Normandy,FR,49.37,-0.87,
+Arromanches (Gold Beach),attraction,Normandy,FR,49.34,-0.622,
+Pegasus Bridge,attraction,Caen,FR,49.242,-0.274,
+Bayeux Tapestry,attraction,Bayeux,FR,49.2743,-0.7,
+Étretat Cliffs,attraction,Le Havre,FR,49.707,0.193,
+Rouen Cathedral,attraction,Rouen,FR,49.4402,1.095,
+Reims Cathedral,attraction,Reims,FR,49.2538,4.0341,
+Thiepval Memorial,attraction,Albert,FR,50.0505,2.6858,
+Vimy Ridge Memorial,attraction,Arras,FR,50.3795,2.7737,
+Château de Chambord,attraction,Blois,FR,47.6161,1.517,
+Château de Chenonceau,attraction,Amboise,FR,47.3249,1.0703,
+Puy du Fou,attraction,Les Epesses,FR,46.89,-0.93,
+Futuroscope,attraction,Poitiers,FR,46.669,0.369,
+Le Mans Circuit,attraction,Le Mans,FR,47.95,0.224,
+Dune du Pilat,attraction,Arcachon,FR,44.589,-1.213,
+Cité de Carcassonne,attraction,Carcassonne,FR,43.2061,2.3637,
+Pont du Gard,attraction,Nîmes,FR,43.9475,4.535,
+Arena of Nîmes,attraction,Nîmes,FR,43.8349,4.3596,
+Palais des Papes,attraction,Avignon,FR,43.9507,4.8075,
+Verdon Gorge,attraction,Provence,FR,43.75,6.33,
+Promenade des Anglais,attraction,Nice,FR,43.6947,7.265,
+Calanques National Park,attraction,Marseille,FR,43.21,5.45,
+Château d'If,attraction,Marseille,FR,43.2798,5.3257,
+Mont Blanc,attraction,Chamonix,FR,45.8326,6.8652,
+Aiguille du Midi,attraction,Chamonix,FR,45.879,6.887,
+Lake Annecy,attraction,Annecy,FR,45.86,6.17,
+Basilica of Notre-Dame de Fourvière,attraction,Lyon,FR,45.7623,4.8226,
+Millau Viaduct,attraction,Millau,FR,44.0775,3.0228,
+Rocamadour,attraction,Brive-la-Gaillarde,FR,44.7994,1.6176,
+Lascaux Caves,attraction,Montignac,FR,45.054,1.168,
+Strasbourg Cathedral,attraction,Strasbourg,FR,48.5818,7.7511,
+Sanctuary of Our Lady of Lourdes,attraction,Lourdes,FR,43.0975,-0.0583,
+Libreville,capital,,GA,0.392,9.454,578156
+London,capital,,GB-ENG,51.509,-0.126,7556900
+Bath,city,,GB-ENG,51.375,-2.362,94782
+York,city,,GB-ENG,53.958,-1.083,153717
+Oxford,city,,GB-ENG,51.752,-1.256,171380
+Cambridge,city,,GB-ENG,52.2,0.117,158434
+Brighton,city,,GB-ENG,50.828,-0.139,139001
+Bournemouth,city,,GB-ENG,50.72,-1.879,163600
+Portsmouth,city,,GB-ENG,50.799,-1.091,194150
+Southampton,city,,GB-ENG,50.904,-1.404,246201
+Winchester,city,,GB-ENG,51.065,-1.319,46074
+Newquay,city,,GB-ENG,50.416,-5.073,20189
+St Ives,city,,GB-ENG,50.209,-5.487,9966
+Padstow,city,,GB-ENG,50.539,-4.937,2296
+Whitby,city,,GB-ENG,54.488,-0.615,13213
+Scarborough,city,,GB-ENG,54.28,-0.404,61749
+Blackpool,city,,GB-ENG,53.817,-3.05,239409
+Liverpool,city,,GB-ENG,53.411,-2.978,864122
+Manchester,city,,GB-ENG,53.481,-2.237,395515
+Leeds,city,,GB-ENG,53.796,-1.548,455123
+Newcastle upon Tyne,city,,GB-ENG,54.973,-1.614,192382
+Durham,city,,GB-ENG,54.777,-1.576,47785
+Keswick,city,,GB-ENG,54.599,-3.133,4281
+Windermere,city,,GB-ENG,54.381,-2.907,7765
+Ambleside,city,,GB-ENG,54.433,-2.962,2529
+Bowness-on-Windermere,city,,GB-ENG,54.364,-2.921,
+Cowes,city,,GB-ENG,50.763,-1.298,21226
+Ryde,city,,GB-ENG,50.73,-1.162,26082
+Shanklin,city,,GB-ENG,50.626,-1.179,8055
+Ventnor,city,,GB-ENG,50.594,-1.207,5976
+Weymouth,city,,GB-ENG,50.614,-2.46,57691
+Lyme Regis,city,,GB-ENG,50.727,-2.935,4712
+Swanage,city,,GB-ENG,50.608,-1.957,10454
+Torquay,city,,GB-ENG,50.462,-3.525,65388
+Salcombe,city,,GB-ENG,50.237,-3.769,1909
+Dartmouth,city,,GB-ENG,50.352,-3.579,5610
+Plymouth,city,,GB-ENG,50.372,-4.143,260203
+Exeter,city,,GB-ENG,50.724,-3.528,117763
+Bristol,city,,GB-ENG,51.455,-2.597,617280
+Stratford-upon-Avon,city,,GB-ENG,52.192,-1.707,27830
+Bourton on the Water,city,,GB-ENG,51.886,-1.755,3296
+Burford,city,,GB-ENG,51.809,-1.636,1184
+Rye,city,,GB-ENG,50.951,0.734,4773
+Whitstable,city,,GB-ENG,51.361,1.026,30195
+Margate,city,,GB-ENG,51.381,1.386,60134
+Canterbury,city,,GB-ENG,51.279,1.08,55240
+Dover,city,,GB-ENG,51.126,1.313,41709
+Norwich,city,,GB-ENG,52.628,1.298,213166
+Cromer,city,,GB-ENG,52.931,1.299,8801
+Southwold,city,,GB-ENG,52.327,1.68,3680
+Skegness,city,,GB-ENG,53.144,0.336,24876
+Great Yarmouth,city,,GB-ENG,52.608,1.731,63434
+Lyndhurst,city,,GB-ENG,50.873,-1.577,2347
+Lymington,city,,GB-ENG,50.758,-1.544,16446
+Burley,city,,GB-ENG,50.828,-1.7,1384
+Brockenhurst,city,,GB-ENG,50.819,-1.573,3552
+Bicester,city,,GB-ENG,51.9,-1.154,33846
+Windsor,city,,GB-ENG,51.483,-0.6,33348
+Bibury,city,,GB-ENG,51.759,-1.833,
+Castle Combe,city,,GB-ENG,51.493,-2.229,
+Kendal,city,,GB-ENG,54.327,-2.748,29147
+Haworth,city,,GB-ENG,53.829,-1.948,6213
+Bakewell,city,,GB-ENG,53.213,-1.675,3949
+Buxton,city,near High Peak,GB-ENG,53.257,-1.91,21300
+Matlock Bath,city,,GB-ENG,53.123,-1.562,
+Birmingham,city,,GB-ENG,52.481,-1.9,984333
+Nottingham,city,,GB-ENG,52.954,-1.15,729977
+Sheffield,city,,GB-ENG,53.383,-1.466,685368
+Leicester,city,,GB-ENG,52.639,-1.132,508916
+Lavenham,city,,GB-ENG,52.109,0.796,1413
+Polperro,city,,GB-ENG,50.331,-4.522,1206
+Yarmouth (Isle of Wight),city,,GB-ENG,50.705,-1.499,912
+Bamburgh,city,,GB-ENG,55.607,-1.717,279
+West Lulworth,city,,GB-ENG,50.627,-2.248,
+Port Isaac,city,,GB-ENG,50.593,-4.829,
+Mousehole,city,,GB-ENG,50.083,-5.538,
+Clovelly,city,,GB-ENG,50.999,-4.398,
+Beaulieu,city,,GB-ENG,50.819,-1.453,
+Robin Hood's Bay,city,,GB-ENG,54.434,-0.535,
+Staithes,city,,GB-ENG,54.558,-0.79,
+Grasmere,city,,GB-ENG,54.459,-3.024,
+Isle of Wight,island,,GB-ENG,50.6938,-1.3047,
+Hayling Island,island,,GB-ENG,50.795,-0.976,
+Isles of Scilly,island,,GB-ENG,49.9277,-6.327,
+Lundy,island,,GB-ENG,51.18,-4.67,
+Cornwall,region,,GB-ENG,50.4,-4.9,
+Lake District,region,,GB-ENG,54.4609,-3.0886,
+Devon,region,,GB-ENG,50.7156,-3.5309,
+New Forest,region,,GB-ENG,50.85,-1.6,
+Cotswolds,region,,GB-ENG,51.833,-1.843,
+Peak District,region,,GB-ENG,53.35,-1.8333,
+Yorkshire Dales,region,,GB-ENG,54.267,-2.1,
+North York Moors,region,,GB-ENG,54.372,-0.901,
+Norfolk Broads,region,,GB-ENG,52.725,1.64,
+Jurassic Coast,region,,GB-ENG,50.705,-2.9,
+Exmoor,region,,GB-ENG,51.14,-3.64,
+Dartmoor,region,,GB-ENG,50.571,-3.92,
+South Downs,region,,GB-ENG,50.95,-0.65,
+Northumberland Coast,region,,GB-ENG,55.5,-1.65,
+Tower of London,attraction,London,GB-ENG,51.5081,-0.0759,
+Buckingham Palace,attraction,London,GB-ENG,51.5014,-0.1419,
+Big Ben and Parliament,attraction,London,GB-ENG,51.5007,-0.1246,
+London Eye,attraction,London,GB-ENG,51.5033,-0.1196,
+Tower Bridge,attraction,London,GB-ENG,51.5055,-0.0754,
+Stonehenge,attraction,Amesbury,GB-ENG,51.1789,-1.8262,
+British Museum,attraction,London,GB-ENG,51.5194,-0.127,
+Natural History Museum,attraction,London,GB-ENG,51.4967,-0.1764,
+Science Museum,attraction,London,GB-ENG,51.4978,-0.1745,
+Victoria and Albert Museum,attraction,London,GB-ENG,51.4966,-0.1722,
+Westminster Abbey,attraction,London,GB-ENG,51.4993,-0.1273,
+St Paul's Cathedral,attraction,London,GB-ENG,51.5138,-0.0984,
+The Shard,attraction,London,GB-ENG,51.5045,-0.0865,
+Trafalgar Square,attraction,London,GB-ENG,51.508,-0.1281,
+National Gallery,attraction,London,GB-ENG,51.5089,-0.1283,
+Tate Modern,attraction,London,GB-ENG,51.5076,-0.0994,
+Covent Garden,attraction,London,GB-ENG,51.5117,-0.124,
+Camden Market,attraction,London,GB-ENG,51.5415,-0.1466,
+Borough Market,attraction,London,GB-ENG,51.5055,-0.091,
+Hyde Park,attraction,London,GB-ENG,51.5073,-0.1657,
+Piccadilly Circus,attraction,London,GB-ENG,51.5101,-0.134,
+Leicester Square,attraction,London,GB-ENG,51.5103,-0.1301,
+Oxford Street,attraction,London,GB-ENG,51.5154,-0.141,
+Portobello Road Market,attraction,London,GB-ENG,51.517,-0.206,
+Harrods,attraction,London,GB-ENG,51.4994,-0.1632,
+Kensington Palace,attraction,London,GB-ENG,51.5058,-0.1877,
+Royal Albert Hall,attraction,London,GB-ENG,51.5009,-0.1774,
+Churchill War Rooms,attraction,London,GB-ENG,51.5022,-0.1293,
+Imperial War Museum,attraction,London,GB-ENG,51.4958,-0.1086,
+HMS Belfast,attraction,London,GB-ENG,51.5066,-0.0814,
+Shakespeare's Globe,attraction,London,GB-ENG,51.5081,-0.0972,
+Sky Garden,attraction,London,GB-ENG,51.5112,-0.0836,
+Battersea Power Station,attraction,London,GB-ENG,51.482,-0.1446,
+Madame Tussauds,attraction,London,GB-ENG,51.5229,-0.1543,
+London Zoo,attraction,London,GB-ENG,51.5353,-0.1534,
+Abbey Road Crossing,attraction,London,GB-ENG,51.532,-0.1779,
+Cutty Sark,attraction,London,GB-ENG,51.4829,-0.0096,
+Royal Observatory Greenwich,attraction,London,GB-ENG,51.4769,-0.0005,
+The O2,attraction,London,GB-ENG,51.503,0.0032,
+Alexandra Palace,attraction,London,GB-ENG,51.5942,-0.13,
+Kew Gardens,attraction,London,GB-ENG,51.4787,-0.2956,
+Hampton Court Palace,attraction,London,GB-ENG,51.4036,-0.3378,
+Wembley Stadium,attraction,London,GB-ENG,51.556,-0.2796,
+Wimbledon (All England Club),attraction,London,GB-ENG,51.434,-0.214,
+Twickenham Stadium,attraction,London,GB-ENG,51.456,-0.3415,
+Emirates Stadium,attraction,London,GB-ENG,51.5549,-0.1084,
+Stamford Bridge,attraction,London,GB-ENG,51.4817,-0.191,
+Tottenham Hotspur Stadium,attraction,London,GB-ENG,51.6042,-0.0662,
+Lord's Cricket Ground,attraction,London,GB-ENG,51.5294,-0.1727,
+Harry Potter Studio Tour (Warner Bros.),attraction,Watford,GB-ENG,51.6903,-0.4181,
+Roman Baths,attraction,Bath,GB-ENG,51.3811,-2.359,
+Windsor Castle,attraction,Windsor,GB-ENG,51.4839,-0.6044,
+Legoland Windsor,attraction,Windsor,GB-ENG,51.4637,-0.651,
+Thorpe Park,attraction,Chertsey,GB-ENG,51.405,-0.511,
+Chessington World of Adventures,attraction,London,GB-ENG,51.3497,-0.319,
+Alton Towers,attraction,Staffordshire,GB-ENG,52.987,-1.888,
+Drayton Manor,attraction,Tamworth,GB-ENG,52.611,-1.713,
+Paultons Park (Peppa Pig World),attraction,Romsey,GB-ENG,50.948,-1.552,
+Flamingo Land,attraction,Malton,GB-ENG,54.209,-0.806,
+Blackpool Pleasure Beach,attraction,Blackpool,GB-ENG,53.79,-3.055,
+Blackpool Tower,attraction,Blackpool,GB-ENG,53.8159,-3.0553,
+Chester Zoo,attraction,Chester,GB-ENG,53.227,-2.884,
+Marwell Zoo,attraction,Winchester,GB-ENG,50.992,-1.282,
+Longleat Safari Park,attraction,Warminster,GB-ENG,51.1865,-2.275,
+Whipsnade Zoo,attraction,Dunstable,GB-ENG,51.849,-0.544,
+Twycross Zoo,attraction,Atherstone,GB-ENG,52.653,-1.53,
+Colchester Zoo,attraction,Colchester,GB-ENG,51.863,0.833,
+Monkey World,attraction,Wareham,GB-ENG,50.695,-2.217,
+Knowsley Safari,attraction,Liverpool,GB-ENG,53.434,-2.812,
+West Midland Safari Park,attraction,Kidderminster,GB-ENG,52.378,-2.287,
+Woburn Safari Park,attraction,Milton Keynes,GB-ENG,52.008,-0.595,
+Portsmouth Historic Dockyard,attraction,Portsmouth,GB-ENG,50.8015,-1.1095,
+Spinnaker Tower,attraction,Portsmouth,GB-ENG,50.7956,-1.1086,
+Winchester Cathedral,attraction,Winchester,GB-ENG,51.0606,-1.3131,
+"National Motor Museum, Beaulieu",attraction,Lyndhurst,GB-ENG,50.82,-1.456,
+Highclere Castle,attraction,Newbury,GB-ENG,51.3266,-1.3614,
+Osborne House,attraction,Isle of Wight,GB-ENG,50.7506,-1.2698,
+The Needles,attraction,Isle of Wight,GB-ENG,50.6623,-1.589,
+Carisbrooke Castle,attraction,"Newport, Isle of Wight",GB-ENG,50.687,-1.314,
+Blackgang Chine,attraction,Isle of Wight,GB-ENG,50.589,-1.311,
+Durdle Door,attraction,Lulworth,GB-ENG,50.6212,-2.2768,
+Lulworth Cove,attraction,Lulworth,GB-ENG,50.619,-2.247,
+Corfe Castle,attraction,Wareham,GB-ENG,50.6402,-2.0589,
+Bournemouth Beach,attraction,Bournemouth,GB-ENG,50.716,-1.875,
+Sandbanks,attraction,Poole,GB-ENG,50.687,-1.944,
+Brownsea Island,attraction,Poole,GB-ENG,50.69,-1.97,
+The Tank Museum,attraction,Wareham,GB-ENG,50.6955,-2.243,
+Chesil Beach,attraction,Weymouth,GB-ENG,50.612,-2.53,
+Salisbury Cathedral,attraction,Salisbury,GB-ENG,51.0649,-1.7978,
+Avebury,attraction,Marlborough,GB-ENG,51.4286,-1.8542,
+Glastonbury Tor,attraction,Glastonbury,GB-ENG,51.1444,-2.6986,
+Glastonbury Festival (Worthy Farm),attraction,Pilton,GB-ENG,51.155,-2.586,
+Cheddar Gorge,attraction,Cheddar,GB-ENG,51.284,-2.76,
+Wookey Hole Caves,attraction,Wells,GB-ENG,51.228,-2.671,
+Clifton Suspension Bridge,attraction,Bristol,GB-ENG,51.4549,-2.6278,
+SS Great Britain,attraction,Bristol,GB-ENG,51.4492,-2.6084,
+Eden Project,attraction,St Austell,GB-ENG,50.3601,-4.7447,
+Lost Gardens of Heligan,attraction,St Austell,GB-ENG,50.287,-4.811,
+St Michael's Mount,attraction,Penzance,GB-ENG,50.117,-5.478,
+Land's End,attraction,Penzance,GB-ENG,50.0657,-5.7148,
+Minack Theatre,attraction,Penzance,GB-ENG,50.0408,-5.6508,
+Tintagel Castle,attraction,Tintagel,GB-ENG,50.668,-4.759,
+Fistral Beach,attraction,Newquay,GB-ENG,50.417,-5.1,
+Lizard Point,attraction,Helston,GB-ENG,49.959,-5.206,
+Kents Cavern,attraction,Torquay,GB-ENG,50.468,-3.503,
+Paignton Zoo,attraction,Paignton,GB-ENG,50.428,-3.583,
+National Marine Aquarium,attraction,Plymouth,GB-ENG,50.367,-4.131,
+Brighton Palace Pier,attraction,Brighton,GB-ENG,50.817,-0.137,
+Royal Pavilion,attraction,Brighton,GB-ENG,50.8225,-0.1377,
+Seven Sisters Cliffs,attraction,Seaford,GB-ENG,50.756,0.15,
+Beachy Head,attraction,Eastbourne,GB-ENG,50.737,0.247,
+Arundel Castle,attraction,Arundel,GB-ENG,50.856,-0.553,
+Goodwood,attraction,Chichester,GB-ENG,50.86,-0.761,
+Bodiam Castle,attraction,Hastings,GB-ENG,51.0022,0.5435,
+Hever Castle,attraction,Edenbridge,GB-ENG,51.187,0.114,
+Leeds Castle,attraction,Maidstone,GB-ENG,51.2489,0.6303,
+Canterbury Cathedral,attraction,Canterbury,GB-ENG,51.2798,1.0828,
+White Cliffs of Dover,attraction,Dover,GB-ENG,51.134,1.357,
+Dover Castle,attraction,Dover,GB-ENG,51.1297,1.3214,
+Dreamland,attraction,Margate,GB-ENG,51.387,1.377,
+Chatham Historic Dockyard,attraction,Chatham,GB-ENG,51.396,0.527,
+Blenheim Palace,attraction,Woodstock,GB-ENG,51.8414,-1.361,
+Bodleian Library,attraction,Oxford,GB-ENG,51.754,-1.254,
+Cotswold Wildlife Park,attraction,Carterton,GB-ENG,51.774,-1.656,
+Bicester Village,attraction,Bicester,GB-ENG,51.892,-1.156,
+Silverstone Circuit,attraction,Towcester,GB-ENG,52.0786,-1.0169,
+Bletchley Park,attraction,Milton Keynes,GB-ENG,51.9977,-0.7407,
+Shakespeare's Birthplace,attraction,Stratford-upon-Avon,GB-ENG,52.1939,-1.7083,
+Warwick Castle,attraction,Warwick,GB-ENG,52.2796,-1.5847,
+Cadbury World,attraction,Birmingham,GB-ENG,52.43,-1.932,
+Black Country Living Museum,attraction,Dudley,GB-ENG,52.52,-2.076,
+Ironbridge,attraction,Telford,GB-ENG,52.6272,-2.4855,
+National Space Centre,attraction,Leicester,GB-ENG,52.6537,-1.1325,
+Sherwood Forest,attraction,Mansfield,GB-ENG,53.204,-1.073,
+Nottingham Castle,attraction,Nottingham,GB-ENG,52.9493,-1.1546,
+Chatsworth House,attraction,Bakewell,GB-ENG,53.227,-1.611,
+Mam Tor,attraction,Peak District,GB-ENG,53.3492,-1.8096,
+Heights of Abraham,attraction,Matlock,GB-ENG,53.123,-1.565,
+Lincoln Cathedral,attraction,Lincoln,GB-ENG,53.2344,-0.5361,
+King's College Chapel,attraction,Cambridge,GB-ENG,52.2048,0.1165,
+IWM Duxford,attraction,Cambridge,GB-ENG,52.096,0.131,
+Ely Cathedral,attraction,Ely,GB-ENG,52.3987,0.2638,
+Sandringham House,attraction,King's Lynn,GB-ENG,52.8297,0.5139,
+Sutton Hoo,attraction,Woodbridge,GB-ENG,52.089,1.338,
+Old Trafford,attraction,Manchester,GB-ENG,53.4631,-2.2913,
+Etihad Stadium,attraction,Manchester,GB-ENG,53.4831,-2.2004,
+Anfield,attraction,Liverpool,GB-ENG,53.4308,-2.9608,
+Royal Albert Dock,attraction,Liverpool,GB-ENG,53.4003,-2.993,
+The Beatles Story,attraction,Liverpool,GB-ENG,53.399,-2.992,
+Cavern Club,attraction,Liverpool,GB-ENG,53.4063,-2.987,
+Aintree Racecourse,attraction,Liverpool,GB-ENG,53.477,-2.941,
+Ascot Racecourse,attraction,Bracknell,GB-ENG,51.413,-0.678,
+Cheltenham Racecourse,attraction,Cheltenham,GB-ENG,51.92,-2.058,
+York Minster,attraction,York,GB-ENG,53.9619,-1.0819,
+The Shambles,attraction,York,GB-ENG,53.9592,-1.0801,
+Jorvik Viking Centre,attraction,York,GB-ENG,53.9571,-1.0802,
+National Railway Museum,attraction,York,GB-ENG,53.9606,-1.0968,
+Castle Howard,attraction,Malton,GB-ENG,54.1214,-0.9058,
+Whitby Abbey,attraction,Whitby,GB-ENG,54.4883,-0.6073,
+Scarborough Castle,attraction,Scarborough,GB-ENG,54.287,-0.388,
+Fountains Abbey,attraction,Ripon,GB-ENG,54.1096,-1.5812,
+Malham Cove,attraction,Yorkshire Dales,GB-ENG,54.073,-2.158,
+Bolton Abbey,attraction,Skipton,GB-ENG,53.984,-1.888,
+Royal Armouries,attraction,Leeds,GB-ENG,53.7918,-1.5322,
+Brontë Parsonage,attraction,Haworth,GB-ENG,53.831,-1.957,
+Scafell Pike,attraction,Lake District,GB-ENG,54.4542,-3.2116,
+Lake Windermere,attraction,Lake District,GB-ENG,54.357,-2.936,
+Hadrian's Wall (Housesteads),attraction,Hexham,GB-ENG,55.013,-2.331,
+Durham Cathedral,attraction,Durham,GB-ENG,54.7732,-1.5762,
+Beamish Museum,attraction,Stanley,GB-ENG,54.882,-1.66,
+Angel of the North,attraction,Gateshead,GB-ENG,54.9141,-1.5895,
+St James' Park,attraction,Newcastle upon Tyne,GB-ENG,54.9756,-1.6217,
+Alnwick Castle,attraction,Alnwick,GB-ENG,55.4156,-1.706,
+Bamburgh Castle,attraction,Alnwick,GB-ENG,55.609,-1.7099,
+Lindisfarne (Holy Island),attraction,Berwick-Upon-Tweed,GB-ENG,55.678,-1.799,
+Belfast,city,,GB-NIR,54.597,-5.925,274770
+Derry,city,,GB-NIR,54.998,-7.309,83652
+Portrush,city,,GB-NIR,55.196,-6.649,6684
+Giant's Causeway,attraction,Portrush,GB-NIR,55.2408,-6.5116,
+Titanic Belfast,attraction,Belfast,GB-NIR,54.6081,-5.9099,
+Carrick-a-Rede Rope Bridge,attraction,Ballycastle,GB-NIR,55.2398,-6.3326,
+The Dark Hedges,attraction,Ballymoney,GB-NIR,55.1347,-6.3811,
+Dunluce Castle,attraction,Portrush,GB-NIR,55.2109,-6.5793,
+Crumlin Road Gaol,attraction,Belfast,GB-NIR,54.6094,-5.9423,
+Derry City Walls,attraction,Derry,GB-NIR,54.9954,-7.322,
+Slieve Donard,attraction,Newcastle,GB-NIR,54.1802,-5.9209,
+Edinburgh,city,,GB-SCT,55.952,-3.196,464990
+Glasgow,city,,GB-SCT,55.865,-4.258,591620
+Inverness,city,,GB-SCT,57.479,-4.224,46870
+Fort William,city,,GB-SCT,56.816,-5.112,5830
+Aviemore,city,,GB-SCT,57.196,-3.826,3150
+Portree,city,,GB-SCT,57.413,-6.194,2410
+Oban,city,,GB-SCT,56.415,-5.472,8540
+Stirling,city,,GB-SCT,56.119,-3.937,36440
+St Andrews,city,,GB-SCT,56.339,-2.799,16800
+Tobermory,city,,GB-SCT,56.622,-6.072,1010
+Kirkwall,city,,GB-SCT,58.985,-2.959,7150
+Lerwick,city,,GB-SCT,60.153,-1.144,7040
+Stornoway,city,,GB-SCT,58.209,-6.386,7500
+Ullapool,city,,GB-SCT,57.899,-5.16,1510
+Pitlochry,city,,GB-SCT,56.705,-3.734,2860
+Glencoe,city,,GB-SCT,56.683,-5.102,
+John o' Groats,city,,GB-SCT,58.644,-3.069,
+Plockton,city,,GB-SCT,57.339,-5.651,
+Durness,city,,GB-SCT,58.568,-4.746,
+Isle of Skye,island,,GB-SCT,57.2736,-6.2155,
+Isle of Mull,island,,GB-SCT,56.439,-6.0009,
+Isle of Arran,island,,GB-SCT,55.58,-5.21,
+Islay,island,,GB-SCT,55.736,-6.177,
+Outer Hebrides,island,,GB-SCT,58.19,-6.65,
+Orkney,island,,GB-SCT,58.9809,-2.9605,
+Shetland,island,,GB-SCT,60.35,-1.2659,
+Loch Lomond,region,,GB-SCT,56.083,-4.566,
+Cairngorms,region,,GB-SCT,57.09,-3.67,
+Edinburgh Castle,attraction,Edinburgh,GB-SCT,55.9486,-3.1999,
+Arthur's Seat,attraction,Edinburgh,GB-SCT,55.9441,-3.1618,
+Royal Mile,attraction,Edinburgh,GB-SCT,55.9505,-3.185,
+Palace of Holyroodhouse,attraction,Edinburgh,GB-SCT,55.9527,-3.1723,
+Royal Yacht Britannia,attraction,Edinburgh,GB-SCT,55.9822,-3.1773,
+National Museum of Scotland,attraction,Edinburgh,GB-SCT,55.9469,-3.1906,
+Edinburgh Zoo,attraction,Edinburgh,GB-SCT,55.9423,-3.269,
+Forth Bridge,attraction,Edinburgh,GB-SCT,56.0005,-3.3886,
+Kelvingrove Art Gallery,attraction,Glasgow,GB-SCT,55.8686,-4.2906,
+Celtic Park,attraction,Glasgow,GB-SCT,55.8497,-4.2055,
+Ibrox Stadium,attraction,Glasgow,GB-SCT,55.8532,-4.3092,
+Hampden Park,attraction,Glasgow,GB-SCT,55.8258,-4.252,
+Stirling Castle,attraction,Stirling,GB-SCT,56.1238,-3.9478,
+Wallace Monument,attraction,Stirling,GB-SCT,56.1386,-3.918,
+The Kelpies,attraction,Falkirk,GB-SCT,56.019,-3.755,
+Falkirk Wheel,attraction,Falkirk,GB-SCT,56.0003,-3.8417,
+Ben Nevis,attraction,Fort William,GB-SCT,56.7969,-5.0036,
+Glenfinnan Viaduct,attraction,Fort William,GB-SCT,56.8763,-5.4319,
+Loch Ness,attraction,Inverness,GB-SCT,57.3229,-4.4244,
+Urquhart Castle,attraction,Inverness,GB-SCT,57.3241,-4.442,
+Eilean Donan Castle,attraction,Kyle of Lochalsh,GB-SCT,57.274,-5.5161,
+Old Man of Storr,attraction,Isle of Skye,GB-SCT,57.5072,-6.175,
+Fairy Pools,attraction,Isle of Skye,GB-SCT,57.25,-6.272,
+Quiraing,attraction,Isle of Skye,GB-SCT,57.644,-6.265,
+Neist Point Lighthouse,attraction,Isle of Skye,GB-SCT,57.4233,-6.788,
+St Andrews Old Course,attraction,St Andrews,GB-SCT,56.343,-2.803,
+Balmoral Castle,attraction,Ballater,GB-SCT,57.0407,-3.23,
+Cairngorm Mountain,attraction,Aviemore,GB-SCT,57.117,-3.644,
+Culloden Battlefield,attraction,Inverness,GB-SCT,57.477,-4.095,
+Dunnottar Castle,attraction,Stonehaven,GB-SCT,56.946,-2.197,
+Skara Brae,attraction,Orkney,GB-SCT,59.0487,-3.3417,
+Ring of Brodgar,attraction,Orkney,GB-SCT,59.0014,-3.2296,
+Callanish Stones,attraction,Isle of Lewis,GB-SCT,58.1976,-6.745,
+Luskentyre Beach,attraction,Isle of Harris,GB-SCT,57.89,-6.95,
+Fingal's Cave,attraction,Staffa,GB-SCT,56.4314,-6.3414,
+Cardiff,city,,GB-WLS,51.48,-3.18,447287
+Tenby,city,,GB-WLS,51.673,-4.704,4696
+Llandudno,city,,GB-WLS,53.325,-3.831,15371
+Conwy,city,,GB-WLS,53.281,-3.83,3873
+Betws-y-Coed,city,,GB-WLS,53.094,-3.807,1200
+Swansea,city,,GB-WLS,51.621,-3.943,300352
+Aberystwyth,city,,GB-WLS,52.415,-4.083,18749
+Newport,city,,GB-WLS,51.588,-2.998,306844
+Hay-on-Wye,city,,GB-WLS,52.07,-3.127,
+Porthmadog,city,,GB-WLS,52.929,-4.131,2981
+St Davids,city,,GB-WLS,51.881,-5.266,1800
+Abersoch,city,,GB-WLS,52.824,-4.506,
+Beddgelert,city,,GB-WLS,53.011,-4.103,
+Anglesey,island,,GB-WLS,53.265,-4.416,
+Snowdonia (Eryri),region,,GB-WLS,52.9,-3.89,
+Pembrokeshire,region,,GB-WLS,51.83,-4.9,
+Brecon Beacons,region,,GB-WLS,51.883,-3.436,
+Gower Peninsula,region,,GB-WLS,51.59,-4.15,
+Snowdon (Yr Wyddfa),attraction,Snowdonia,GB-WLS,53.0685,-4.0763,
+Caernarfon Castle,attraction,Caernarfon,GB-WLS,53.1393,-4.2769,
+Conwy Castle,attraction,Conwy,GB-WLS,53.28,-3.8257,
+Portmeirion,attraction,Porthmadog,GB-WLS,52.913,-4.099,
+Zip World Velocity,attraction,Bethesda,GB-WLS,53.17,-4.07,
+Cardiff Castle,attraction,Cardiff,GB-WLS,51.4823,-3.1811,
+Principality Stadium,attraction,Cardiff,GB-WLS,51.4782,-3.1826,
+Cardiff Bay,attraction,Cardiff,GB-WLS,51.463,-3.164,
+St Fagans Museum,attraction,Cardiff,GB-WLS,51.4869,-3.2725,
+Pen y Fan,attraction,Brecon Beacons,GB-WLS,51.884,-3.436,
+Rhossili Bay,attraction,Gower,GB-WLS,51.569,-4.289,
+Barry Island,attraction,Barry,GB-WLS,51.391,-3.274,
+Oakwood Theme Park,attraction,Narberth,GB-WLS,51.7717,-4.8023,
+Big Pit National Coal Museum,attraction,Blaenavon,GB-WLS,51.7724,-3.105,
+South Stack Lighthouse,attraction,Anglesey,GB-WLS,53.3068,-4.6992,
+Saint George's,capital,,GD,12.053,-61.752,7500
+Tbilisi,capital,,GE,41.694,44.834,1049498
+Batumi,city,,GE,41.642,41.634,121806
+Mestia,city,,GE,43.046,42.728,3187
+Gudauri,city,,GE,42.478,44.476,10000
+Stepantsminda (Kazbegi),city,,GE,42.657,44.643,2628
+Gergeti Trinity Church,attraction,Stepantsminda (Kazbegi),GE,42.6625,44.6203,
+Narikala Fortress,attraction,Tbilisi,GE,41.6878,44.8086,
+Cayenne,capital,,GF,4.933,-52.333,61550
+Guiana Space Centre,attraction,Kourou,GF,5.17,-52.69,
+St Peter Port,capital,,GG,49.46,-2.535,16488
+Castle Cornet,attraction,Saint Peter Port,GG,49.4536,-2.5263,
+Accra,capital,,GH,5.556,-0.197,1963264
+Kumasi,city,,GH,6.688,-1.624,1468609
+Cape Coast,city,,GH,5.105,-1.247,143015
+Cape Coast Castle,attraction,Cape Coast,GH,5.1036,-1.2411,
+Elmina Castle,attraction,Elmina,GH,5.0826,-1.348,
+Kakum National Park,attraction,Cape Coast,GH,5.35,-1.383,
+Gibraltar,capital,,GI,36.145,-5.353,26544
+Rock of Gibraltar,attraction,Gibraltar,GI,36.144,-5.342,
+Nuuk,capital,,GL,64.183,-51.722,14798
+Ilulissat,city,,GL,69.22,-51.099,4413
+Ilulissat Icefjord,attraction,Ilulissat,GL,69.133,-51,
+Banjul,capital,,GM,13.453,-16.578,34589
+Bakau,city,,GM,13.478,-16.682,43098
+Kololi,city,,GM,13.439,-16.716,
+Serekunda,city,,GM,13.438,-16.678,340000
+Kachikally Crocodile Pool,attraction,Bakau,GM,13.477,-16.672,
+Kunta Kinteh Island,attraction,Banjul,GM,13.318,-16.361,
+Camayenne,city,,GN,9.535,-13.688,1871242
+Conakry,capital,,GN,9.538,-13.677,1767200
+Basse-Terre,capital,,GP,15.997,-61.732,11472
+Malabo,capital,,GQ,3.756,8.782,155963
+Athens,capital,,GR,37.984,23.728,664046
+Thessaloniki,city,,GR,40.644,22.931,354290
+Heraklion,city,,GR,35.328,25.143,137154
+Chania,city,,GR,35.511,24.029,53910
+Rethymno,city,,GR,35.366,24.482,32468
+Rhodes Town,city,,GR,36.436,28.222,56128
+Lindos,city,,GR,36.092,28.088,
+Corfu Town,city,,GR,39.624,19.92,27003
+Kos,city,,GR,36.893,27.288,19244
+Mykonos,city,,GR,37.445,25.329,3783
+Fira,city,,GR,36.421,25.431,2376
+Oia,city,,GR,36.463,25.376,3376
+Zakynthos,city,,GR,37.78,20.896,11541
+Argostoli,city,,GR,38.181,20.489,9820
+Kavos,city,,GR,39.383,20.114,
+Malia,city,,GR,35.284,25.463,4343
+Hersonissos,city,,GR,35.323,25.393,2968
+Agios Nikolaos,city,,GR,35.191,25.715,11421
+Skiathos,city,,GR,39.162,23.491,5187
+Parikia,city,,GR,37.083,25.15,5289
+Naxos,city,,GR,37.106,25.376,7070
+Laganas,city,,GR,37.723,20.864,
+Faliraki,city,,GR,36.34,28.199,6000
+Nafplio,city,,GR,37.569,22.807,14582
+Kalamata,city,,GR,37.039,22.113,54100
+Parga,city,,GR,39.286,20.4,2379
+Elounda,city,,GR,35.265,25.721,2193
+Sidari,city,,GR,39.79,19.703,
+Pefkos,city,,GR,36.068,28.051,
+Santorini,island,,GR,36.3932,25.4615,
+Crete,island,,GR,35.2401,24.8093,
+Rhodes,island,,GR,36.2,28,
+Corfu,island,,GR,39.6,19.87,
+Kefalonia,island,,GR,38.1754,20.5692,
+Zante (Zakynthos),island,,GR,37.787,20.79,
+Paros,island,,GR,37.0857,25.1489,
+Milos,island,,GR,36.69,24.42,
+Ios,island,,GR,36.723,25.282,
+Skopelos,island,,GR,39.123,23.729,
+Lefkada,island,,GR,38.7066,20.6407,
+Thassos,island,,GR,40.689,24.653,
+Paxos,island,,GR,39.199,20.182,
+Hydra,island,,GR,37.35,23.466,
+Samos,island,,GR,37.757,26.977,
+Lesbos,island,,GR,39.21,26.28,
+Halkidiki,region,,GR,40.3,23.44,
+Acropolis of Athens,attraction,Athens,GR,37.9715,23.7257,
+Navagio (Shipwreck Beach),attraction,Zante,GR,37.8595,20.6249,
+Meteora,attraction,Kalabaka,GR,39.7217,21.6306,
+Palace of Knossos,attraction,Heraklion,GR,35.298,25.1631,
+Acropolis Museum,attraction,Athens,GR,37.9685,23.7285,
+Temple of Olympian Zeus,attraction,Athens,GR,37.9693,23.7331,
+"Temple of Poseidon, Sounion",attraction,Lavrio,GR,37.6503,24.0246,
+Delphi,attraction,Itea,GR,38.4824,22.501,
+Ancient Olympia,attraction,Pyrgos,GR,37.6379,21.63,
+Mycenae,attraction,Argos,GR,37.7308,22.7561,
+Epidaurus,attraction,Nafplio,GR,37.596,23.079,
+Corinth Canal,attraction,Corinth,GR,37.935,22.984,
+Mount Olympus,attraction,Litochoro,GR,40.0859,22.3583,
+White Tower,attraction,Thessaloniki,GR,40.6264,22.9484,
+Samariá Gorge,attraction,Crete,GR,35.28,23.96,
+Balos Beach,attraction,Crete,GR,35.581,23.589,
+Elafonissi Beach,attraction,Crete,GR,35.271,23.541,
+Spinalonga,attraction,Crete,GR,35.298,25.738,
+Melissani Cave,attraction,Kefalonia,GR,38.257,20.624,
+Myrtos Beach,attraction,Kefalonia,GR,38.343,20.536,
+Red Beach,attraction,Santorini,GR,36.348,25.394,
+Akrotiri,attraction,Santorini,GR,36.3517,25.4036,
+Palace of the Grand Master,attraction,Rhodes Town,GR,36.4456,28.2243,
+Acropolis of Lindos,attraction,Lindos,GR,36.0918,28.0881,
+Achilleion Palace,attraction,Corfu,GR,39.5627,19.9045,
+Paleokastritsa,attraction,Corfu,GR,39.672,19.705,
+Little Venice,attraction,Mykonos,GR,37.445,25.326,
+Delos,attraction,Mykonos,GR,37.396,25.268,
+Asklepieion,attraction,Kos,GR,36.876,27.257,
+Grytviken,capital,,GS,-54.281,-36.509,2
+Antigua Guatemala,city,,GT,14.561,-90.734,39368
+Guatemala City,capital,,GT,14.641,-90.513,994938
+Flores,city,,GT,16.923,-89.899,20464
+Panajachel,city,,GT,14.742,-91.157,12863
+Mixco,city,,GT,14.631,-90.607,473080
+Villa Nueva,city,,GT,14.525,-90.585,406830
+Tikal,attraction,Flores,GT,17.222,-89.6237,
+Lake Atitlán,attraction,Panajachel,GT,14.6907,-91.2025,
+Acatenango Volcano,attraction,Antigua Guatemala,GT,14.501,-90.876,
+Hagåtña,capital,,GU,13.476,144.749,1051
+Bissau,capital,,GW,11.864,-15.598,388028
+Georgetown,capital,,GY,6.804,-58.155,235017
+Kaieteur Falls,attraction,Mahdia,GY,5.1753,-59.4803,
+Hong Kong,capital,,HK,22.278,114.175,7012738
+Kowloon,city,,HK,22.317,114.183,2019533
+Victoria Peak,attraction,Hong Kong,HK,22.2759,114.1455,
+Hong Kong Disneyland,attraction,Hong Kong,HK,22.313,114.0413,
+Tian Tan Buddha,attraction,Hong Kong,HK,22.254,113.905,
+Star Ferry,attraction,Hong Kong,HK,22.2937,114.1686,
+Ocean Park,attraction,Hong Kong,HK,22.2467,114.1757,
+Temple Street Night Market,attraction,Hong Kong,HK,22.306,114.17,
+Happy Valley Racecourse,attraction,Hong Kong,HK,22.2728,114.182,
+Tegucigalpa,capital,,HN,14.082,-87.207,850848
+San Pedro Sula,city,,HN,15.504,-88.025,489466
+Roatán,island,,HN,16.35,-86.45,
+Copán Ruins,attraction,Copán,HN,14.84,-89.141,
+Dubrovnik,city,,HR,42.641,18.109,28428
+Split,city,,HR,43.509,16.439,176314
+Zagreb,capital,,HR,45.814,15.978,698966
+Zadar,city,,HR,44.116,15.225,71258
+Pula,city,,HR,44.868,13.848,59078
+Rovinj,city,,HR,45.083,13.635,13533
+Hvar,city,,HR,43.172,16.443,3690
+Korčula,city,,HR,42.96,17.135,3141
+Makarska,city,,HR,43.297,17.018,13446
+Trogir,city,,HR,43.513,16.252,10960
+Šibenik,city,,HR,43.734,15.894,37112
+Poreč,city,,HR,45.226,13.595,10499
+Cavtat,city,,HR,42.581,18.218,2025
+Istria,region,,HR,45.1286,13.9015,
+Dubrovnik City Walls,attraction,Dubrovnik,HR,42.6413,18.1083,
+Plitvice Lakes,attraction,Slunj,HR,44.8654,15.582,
+Diocletian's Palace,attraction,Split,HR,43.5081,16.4402,
+Krka National Park,attraction,Šibenik,HR,43.805,15.964,
+Pula Arena,attraction,Pula,HR,44.8732,13.8502,
+Zlatni Rat Beach,attraction,Bol,HR,43.256,16.634,
+Sea Organ,attraction,Zadar,HR,44.1173,15.2199,
+Lokrum Island,attraction,Dubrovnik,HR,42.626,18.123,
+Port-au-Prince,capital,,HT,18.543,-72.339,1234742
+Carrefour,city,,HT,18.541,-72.399,442156
+Citadelle Laferrière,attraction,Cap-Haïtien,HT,19.5736,-72.244,
+Budapest,capital,,HU,47.498,19.04,1741041
+Debrecen,city,,HU,47.532,21.624,204124
+Eger,city,,HU,47.903,20.373,56647
+Szentendre,city,,HU,47.669,19.076,23606
+Siófok,city,,HU,46.904,18.058,23028
+Hungarian Parliament,attraction,Budapest,HU,47.5071,19.0457,
+Széchenyi Baths,attraction,Budapest,HU,47.5186,19.0819,
+Fisherman's Bastion,attraction,Budapest,HU,47.5022,19.0348,
+Buda Castle,attraction,Budapest,HU,47.4962,19.0396,
+Chain Bridge,attraction,Budapest,HU,47.499,19.0437,
+Dohány Street Synagogue,attraction,Budapest,HU,47.4957,19.0607,
+Szimpla Kert,attraction,Budapest,HU,47.497,19.0633,
+Hungaroring,attraction,Gödöllő,HU,47.5789,19.2486,
+Lake Balaton,attraction,Siófok,HU,46.91,18.04,
+Jakarta,capital,,ID,-6.215,106.845,8540121
+Denpasar,city,,ID,-8.65,115.217,834881
+Ubud,city,,ID,-8.51,115.265,28373
+Kuta,city,,ID,-8.723,115.172,30012
+Seminyak,city,,ID,-8.691,115.168,
+Canggu,city,,ID,-8.648,115.138,
+Yogyakarta,city,,ID,-7.801,110.365,636660
+Surabaya,city,,ID,-7.249,112.751,2374658
+Bandung,city,,ID,-6.922,107.607,1699719
+Labuan Bajo,city,,ID,-8.496,119.888,188724
+Mataram,city,,ID,-8.583,116.117,318674
+Sanur,city,,ID,-8.693,115.261,
+Nusa Dua,city,,ID,-8.8,115.233,2500
+Uluwatu,city,,ID,-8.829,115.095,
+Medan,city,,ID,3.583,98.667,1750971
+Bekasi,city,,ID,-6.235,106.99,1520119
+Palembang,city,,ID,-2.917,104.746,1441500
+Tangerang,city,,ID,-6.178,106.63,1372124
+Makassar,city,,ID,-5.149,119.432,1321717
+South Tangerang,city,,ID,-6.289,106.718,1303569
+Semarang,city,,ID,-6.993,110.421,1288084
+Depok,city,,ID,-6.4,106.819,1198129
+Batam,city,,ID,1.149,104.025,1164352
+Padang,city,,ID,-0.949,100.354,840352
+Bandar Lampung,city,,ID,-5.429,105.261,800348
+Bogor,city,,ID,-6.594,106.789,800000
+Malang,city,,ID,-7.98,112.63,746716
+Pekanbaru,city,,ID,0.517,101.442,703956
+City of Balikpapan,city,,ID,-1.242,116.894,700000
+Situbondo,city,,ID,-7.706,114.01,600000
+Banjarmasin,city,,ID,-3.32,114.591,572837
+Surakarta,city,,ID,-7.556,110.832,555308
+Cimahi,city,,ID,-6.872,107.543,493698
+Pontianak,city,,ID,-0.032,109.325,455173
+Manado,city,,ID,1.482,124.849,451893
+Balikpapan,city,,ID,-1.268,116.829,433866
+Jambi City,city,,ID,-1.6,103.617,420323
+Gili Trawangan,city,,ID,-8.349,116.037,1500
+Bali,island,,ID,-8.4095,115.1889,
+Lombok,island,,ID,-8.651,116.3249,
+Gili Islands,island,,ID,-8.35,116.05,
+Nusa Penida,island,,ID,-8.7278,115.5444,
+Raja Ampat,island,,ID,-0.5,130.5167,
+Tanah Lot,attraction,Denpasar,ID,-8.6212,115.0868,
+Uluwatu Temple,attraction,Uluwatu,ID,-8.8291,115.0849,
+Borobudur,attraction,Yogyakarta,ID,-7.6079,110.2038,
+Sacred Monkey Forest,attraction,Ubud,ID,-8.5188,115.2585,
+Tegallalang Rice Terrace,attraction,Ubud,ID,-8.4312,115.2777,
+Kelingking Beach (Nusa Penida),attraction,Sanur,ID,-8.75,115.474,
+Mount Batur,attraction,Ubud,ID,-8.242,115.375,
+Tirta Empul,attraction,Ubud,ID,-8.4156,115.3153,
+Waterbom Bali,attraction,Kuta,ID,-8.7287,115.169,
+Prambanan,attraction,Yogyakarta,ID,-7.752,110.4915,
+Komodo National Park,attraction,Labuan Bajo,ID,-8.55,119.4833,
+Mount Bromo,attraction,Probolinggo,ID,-7.9425,112.953,
+Mount Ijen,attraction,Banyuwangi,ID,-8.058,114.242,
+Mount Rinjani,attraction,Mataram,ID,-8.411,116.457,
+Lake Toba,attraction,Pematangsiantar,ID,2.6845,98.8756,
+National Monument,attraction,Jakarta,ID,-6.1754,106.8272,
+Dublin,capital,,IE,53.333,-6.249,1024027
+Cork,city,,IE,51.898,-8.471,190384
+Galway,city,,IE,53.272,-9.051,70686
+Limerick,city,,IE,52.665,-8.623,90054
+Killarney,city,,IE,52.06,-9.509,7300
+Kilkenny,city,,IE,52.654,-7.252,21589
+Waterford,city,,IE,52.258,-7.112,47904
+Dingle,city,,IE,52.141,-10.269,1965
+Westport,city,,IE,53.8,-9.517,6200
+Doolin,city,,IE,53.016,-9.377,
+Aran Islands,island,,IE,53.124,-9.727,
+Ring of Kerry,region,,IE,51.89,-9.9,
+Connemara,region,,IE,53.5,-9.75,
+Cliffs of Moher,attraction,Ennis,IE,52.9719,-9.4265,
+Guinness Storehouse,attraction,Dublin,IE,53.3419,-6.2867,
+Trinity College and the Book of Kells,attraction,Dublin,IE,53.3438,-6.2546,
+Temple Bar,attraction,Dublin,IE,53.3455,-6.2643,
+Phoenix Park,attraction,Dublin,IE,53.3561,-6.3298,
+Croke Park,attraction,Dublin,IE,53.3607,-6.2511,
+Aviva Stadium,attraction,Dublin,IE,53.3352,-6.2285,
+Kilmainham Gaol,attraction,Dublin,IE,53.3419,-6.3097,
+Blarney Castle,attraction,Cork,IE,51.9291,-8.5709,
+Killarney National Park,attraction,Killarney,IE,52.005,-9.55,
+Skellig Michael,attraction,County Kerry,IE,51.771,-10.54,
+Newgrange,attraction,Drogheda,IE,53.6947,-6.4754,
+Glendalough,attraction,Wicklow,IE,53.01,-6.327,
+Rock of Cashel,attraction,Tipperary,IE,52.52,-7.89,
+Kylemore Abbey,attraction,Connemara,IE,53.5616,-9.889,
+Bunratty Castle,attraction,Limerick,IE,52.6997,-8.812,
+Emerald Park (Tayto Park),attraction,Ashbourne,IE,53.545,-6.46,
+Jerusalem,city,,IL,31.769,35.216,801000
+Tel Aviv,city,,IL,32.081,34.781,432892
+Haifa,city,,IL,32.818,34.989,267300
+Eilat,city,,IL,29.558,34.948,45588
+Nazareth,city,,IL,32.701,35.297,64800
+West Jerusalem,city,,IL,31.782,35.22,400000
+Western Wall,attraction,Jerusalem,IL,31.7767,35.2345,
+Dome of the Rock,attraction,Jerusalem,IL,31.778,35.2354,
+Church of the Holy Sepulchre,attraction,Jerusalem,IL,31.7785,35.2296,
+Yad Vashem,attraction,Jerusalem,IL,31.7742,35.1752,
+Masada,attraction,Arad,IL,31.3156,35.3535,
+Dead Sea (Ein Bokek),attraction,Arad,IL,31.2,35.363,
+Bahá'í Gardens,attraction,Haifa,IL,32.814,34.987,
+Douglas,capital,,IM,54.15,-4.483,26218
+Peel,city,,IM,54.222,-4.691,3781
+Ramsey,city,,IM,54.323,-4.385,7309
+Laxey Wheel,attraction,Douglas,IM,54.2385,-4.407,
+TT Grandstand,attraction,Douglas,IM,54.1672,-4.478,
+New Delhi,capital,,IN,28.636,77.224,317797
+Delhi,city,,IN,28.652,77.231,10927986
+Mumbai,city,,IN,19.073,72.883,12691836
+Agra,city,,IN,27.183,78.017,1430055
+Jaipur,city,,IN,26.92,75.788,2711758
+Kolkata,city,,IN,22.563,88.363,4631392
+Chennai,city,,IN,13.088,80.278,4328063
+Bengaluru,city,,IN,12.972,77.594,5104047
+Panaji,city,,IN,15.496,73.826,65586
+Kochi,city,,IN,9.94,76.26,604696
+Varanasi,city,,IN,25.317,83.01,1164404
+Udaipur,city,,IN,24.586,73.713,422784
+Jodhpur,city,,IN,26.268,73.006,921476
+Jaisalmer,city,,IN,26.918,70.904,67604
+Rishikesh,city,,IN,30.108,78.293,66390
+Amritsar,city,,IN,31.622,74.875,1092450
+Hyderabad,city,,IN,17.384,78.456,3597816
+Hampi,city,,IN,15.335,76.46,10000
+Alappuzha,city,,IN,9.49,76.326,176783
+Munnar,city,,IN,10.088,77.062,68000
+Shimla,city,,IN,31.104,77.167,173503
+Leh,city,,IN,34.165,77.584,37475
+Darjeeling,city,,IN,27.033,88.267,123797
+Calangute,city,,IN,15.544,73.755,17446
+Ahmedabad,city,,IN,23.026,72.587,3719710
+Pune,city,,IN,18.52,73.855,2935744
+Surat,city,,IN,21.196,72.83,2894504
+Kanpur,city,,IN,26.465,80.35,2823249
+Navi Mumbai,city,,IN,19.037,73.016,2600000
+Lucknow,city,,IN,26.839,80.923,2472011
+Nagpur,city,,IN,21.146,79.085,2228018
+Indore,city,,IN,22.718,75.833,1837041
+Patna,city,,IN,25.594,85.136,1599920
+Bhopal,city,,IN,23.255,77.403,1599914
+Ludhiana,city,,IN,30.912,75.854,1545368
+Tirunelveli,city,,IN,8.727,77.684,1435844
+Vadodara,city,,IN,22.299,73.208,1409476
+Najafgarh,city,,IN,28.609,76.98,1365000
+Gorakhpur,city,,IN,29.448,75.672,1324570
+Nashik,city,,IN,19.997,73.791,1289497
+Pimpri,city,,IN,18.623,73.807,1284606
+Kalyan,city,,IN,19.244,73.136,1262255
+Thane,city,,IN,19.197,72.964,1261517
+Meerut,city,,IN,28.98,77.706,1223184
+Nowrangapur,city,,IN,19.231,82.548,1220946
+Faridabad,city,,IN,28.411,77.313,1220229
+Ghaziabad,city,,IN,28.665,77.439,1199191
+Dombivli,city,,IN,19.217,73.083,1193000
+Rajkot,city,,IN,22.292,70.793,1177362
+Allahabad,city,,IN,25.445,81.843,1073438
+Visakhapatnam,city,,IN,17.68,83.202,1063178
+Teni,city,,IN,10.011,77.478,1034724
+Jabalpur,city,,IN,23.167,79.95,1030168
+Haora,city,,IN,22.577,88.319,1027672
+Aurangabad,city,,IN,19.878,75.342,1016441
+Shivaji Nagar,city,,IN,18.53,73.853,1000000
+Solapur,city,,IN,17.672,75.91,997281
+Srinagar,city,,IN,34.086,74.806,975857
+Chandigarh,city,,IN,30.736,76.788,960787
+Coimbatore,city,,IN,11.006,76.966,959823
+Madurai,city,,IN,9.919,78.12,909908
+Guwahati,city,,IN,26.184,91.746,899094
+Gwalior,city,,IN,26.23,78.173,882458
+Vijayawada,city,,IN,16.507,80.647,874587
+Mysore,city,,IN,12.298,76.639,868313
+Rohini,city,,IN,28.743,77.068,860000
+Ranchi,city,,IN,23.343,85.309,846454
+Hubli,city,,IN,15.348,75.134,840214
+Narela,city,,IN,28.853,77.093,800000
+Jalandhar,city,,IN,31.326,75.579,785178
+Thiruvananthapuram,city,,IN,8.486,76.949,784153
+Salem,city,,IN,11.654,78.155,778396
+Tiruchirappalli,city,,IN,10.816,78.697,775484
+Kota,city,,IN,25.183,75.839,763088
+Bhubaneshwar,city,,IN,20.272,85.834,762243
+Aligarh,city,,IN,27.881,78.075,753207
+Bareilly,city,,IN,28.367,79.432,745435
+Moradabad,city,,IN,28.839,78.777,721139
+Bhiwandi,city,,IN,19.3,73.059,707035
+Raipur,city,,IN,21.233,81.633,679995
+Gorakhpur,city,,IN,26.766,83.369,674246
+Bhilai,city,,IN,21.209,81.428,625138
+Jamshedpur,city,,IN,22.803,86.185,616338
+Borivli,city,,IN,19.235,72.86,609617
+Amravati,city,,IN,20.933,77.75,603837
+Sangli,city,,IN,16.854,74.564,601214
+Cuttack,city,,IN,20.465,85.879,580000
+Bikaner,city,,IN,28.018,73.315,576015
+Warangal,city,,IN,18,79.583,557802
+Bhavnagar,city,,IN,21.763,72.153,554978
+Nanded,city,,IN,19.16,77.315,550564
+Raurkela,city,,IN,22.225,84.864,536450
+Guntur,city,,IN,16.3,80.457,530577
+Dehra Dun,city,,IN,30.324,78.034,522081
+Bhayandar,city,,IN,19.302,72.851,520301
+Durgapur,city,,IN,23.516,87.308,518872
+Ajmer,city,,IN,26.452,74.639,517911
+Ulhasnagar,city,,IN,19.217,73.15,516584
+Kolhapur,city,,IN,16.696,74.232,516142
+Siliguri,city,,IN,26.71,88.429,515574
+Bilimora,city,,IN,20.77,72.961,510879
+Karol Bagh,city,,IN,28.651,77.191,505241
+Asansol,city,,IN,23.683,86.983,504271
+Jamnagar,city,,IN,22.473,70.067,492056
+Saharanpur,city,,IN,29.968,77.545,484873
+Gulbarga,city,,IN,17.336,76.838,483615
+Bhatpara,city,,IN,22.866,88.401,483129
+Jammu,city,,IN,32.736,74.869,465567
+Kurnool,city,,IN,15.829,78.036,460184
+Ujjain,city,,IN,23.182,75.776,457346
+Ramgundam,city,,IN,18.801,79.452,452261
+Shyamnagar,city,,IN,22.833,88.367,441956
+Nangi,city,,IN,22.508,88.215,440894
+Kozhikode,city,,IN,11.248,75.78,439922
+Malegaon,city,,IN,20.55,74.535,435362
+Davangere,city,,IN,14.467,75.927,435128
+Jalgaon,city,,IN,21.003,75.566,429298
+Akola,city,,IN,20.71,76.998,428857
+Belgaum,city,,IN,15.852,74.504,428720
+Gaya,city,,IN,24.797,85.004,423692
+Korba,city,,IN,22.346,82.696,419146
+Bokaro,city,,IN,23.787,85.956,418533
+Mangalore,city,,IN,12.917,74.856,417387
+Jhansi,city,,IN,25.459,78.58,412927
+Thoothukudi,city,,IN,8.767,78.134,410760
+Nellore,city,,IN,14.45,79.987,404158
+Baga,city,,IN,15.565,73.755,2000
+Palolem,city,,IN,15.01,74.023,
+Andaman Islands,island,,IN,11.9,92.8,
+Goa,region,,IN,15.2993,74.124,
+Kerala,region,,IN,10.35,76.5,
+Ladakh,region,,IN,34.1526,77.5771,
+Taj Mahal,attraction,Agra,IN,27.1751,78.0421,
+Gateway of India,attraction,Mumbai,IN,18.922,72.8347,
+Red Fort,attraction,Delhi,IN,28.6562,77.241,
+India Gate,attraction,New Delhi,IN,28.6129,77.2295,
+Qutb Minar,attraction,New Delhi,IN,28.5245,77.1855,
+Humayun's Tomb,attraction,New Delhi,IN,28.5933,77.2507,
+Lotus Temple,attraction,New Delhi,IN,28.5535,77.2588,
+Agra Fort,attraction,Agra,IN,27.1795,78.0211,
+Hawa Mahal,attraction,Jaipur,IN,26.9239,75.8267,
+Amber Fort,attraction,Jaipur,IN,26.9855,75.8513,
+Golden Temple,attraction,Amritsar,IN,31.62,74.8765,
+Mehrangarh Fort,attraction,Jodhpur,IN,26.2978,73.0185,
+City Palace,attraction,Udaipur,IN,24.576,73.6835,
+Jaisalmer Fort,attraction,Jaisalmer,IN,26.9127,70.9126,
+Varanasi Ghats,attraction,Varanasi,IN,25.307,83.01,
+Hampi Ruins,attraction,Hampi,IN,15.335,76.462,
+Ajanta Caves,attraction,Aurangabad,IN,20.5519,75.7033,
+Ellora Caves,attraction,Aurangabad,IN,20.0258,75.178,
+Mysore Palace,attraction,Mysore,IN,12.3052,76.6552,
+Meenakshi Temple,attraction,Madurai,IN,9.9195,78.1193,
+Kerala Backwaters,attraction,Alappuzha,IN,9.4981,76.3388,
+Ranthambore National Park,attraction,Sawai Madhopur,IN,26.0173,76.5026,
+Khajuraho Temples,attraction,Khajuraho,IN,24.8318,79.9199,
+Victoria Memorial,attraction,Kolkata,IN,22.5448,88.3426,
+Pangong Lake,attraction,Leh,IN,33.7595,78.6674,
+Statue of Unity,attraction,Vadodara,IN,21.838,73.7191,
+Narendra Modi Stadium,attraction,Ahmedabad,IN,23.0918,72.5977,
+Baghdad,capital,,IQ,33.341,44.401,7216000
+Basrah,city,,IQ,30.509,47.78,2600000
+Al Mawsil al Jadidah,city,,IQ,36.333,43.106,2065597
+Al Basrah al Qadimah,city,,IQ,30.503,47.815,2015483
+Mosul,city,,IQ,36.335,43.119,1739800
+Erbil,city,,IQ,36.183,44.012,932800
+Abu Ghurayb,city,,IQ,33.306,44.185,900000
+As Sulaymaniyah,city,,IQ,35.565,45.433,723170
+Kirkuk,city,,IQ,35.468,44.392,601433
+Najaf,city,,IQ,32.026,44.346,482576
+Karbala,city,,IQ,32.616,44.025,434450
+Nasiriyah,city,,IQ,31.058,46.257,400249
+Ziggurat of Ur,attraction,Nasiriyah,IQ,30.9626,46.1031,
+Babylon,attraction,Hillah,IQ,32.5364,44.4209,
+Tehran,capital,,IR,35.694,51.422,7153309
+Isfahan,city,,IR,32.652,51.675,1547164
+Shiraz,city,,IR,29.61,52.531,1249942
+Yazd,city,,IR,31.897,54.367,477905
+Mashhad,city,,IR,36.316,59.568,2307177
+Karaj,city,,IR,35.833,50.992,1448075
+Tabriz,city,,IR,38.08,46.292,1424641
+Qom,city,,IR,34.64,50.876,900000
+Ahvaz,city,,IR,31.319,48.684,841145
+Pasragad Branch,city,,IR,34.778,48.472,787878
+Kahriz,city,,IR,34.384,47.055,766706
+Kermanshah,city,,IR,34.314,47.065,621100
+Rasht,city,,IR,37.276,49.589,594590
+Kerman,city,,IR,30.283,57.079,577514
+Orumiyeh,city,,IR,37.553,45.076,577307
+Zahedan,city,,IR,29.496,60.863,551980
+Hamadan,city,,IR,34.799,48.515,528256
+Azadshahr,city,,IR,34.79,48.57,514102
+Arak,city,,IR,34.095,49.698,503647
+Ardabil,city,,IR,38.25,48.293,410753
+Persepolis,attraction,Marvdasht,IR,29.9354,52.8916,
+Naqsh-e Jahan Square,attraction,Isfahan,IR,32.6575,51.6776,
+Nasir al-Mulk Mosque,attraction,Shiraz,IR,29.6087,52.5484,
+Azadi Tower,attraction,Tehran,IR,35.6997,51.338,
+Reykjavík,capital,,IS,64.135,-21.895,118918
+Akureyri,city,,IS,65.684,-18.088,17693
+Vík í Mýrdal,city,,IS,63.419,-19.006,
+Keflavík,city,,IS,64.005,-22.562,
+Selfoss,city,,IS,63.933,-20.997,6510
+Húsavík,city,,IS,66.041,-17.338,2228
+Höfn,city,,IS,64.254,-15.212,1690
+Blue Lagoon,attraction,Grindavík,IS,63.8804,-22.4495,
+Gullfoss,attraction,,IS,64.3271,-20.1199,
+Geysir,attraction,,IS,64.3104,-20.3024,
+Þingvellir National Park,attraction,Reykjavík,IS,64.2559,-21.13,
+Hallgrímskirkja,attraction,Reykjavík,IS,64.142,-21.9266,
+Jökulsárlón Glacier Lagoon,attraction,Höfn,IS,64.0784,-16.2306,
+Diamond Beach,attraction,Höfn,IS,64.044,-16.178,
+Reynisfjara Beach,attraction,Vík í Mýrdal,IS,63.4057,-19.0447,
+Skógafoss,attraction,Vík í Mýrdal,IS,63.5321,-19.5114,
+Seljalandsfoss,attraction,Selfoss,IS,63.6156,-19.9886,
+Kirkjufell,attraction,Grundarfjörður,IS,64.941,-23.307,
+Sky Lagoon,attraction,Reykjavík,IS,64.116,-21.946,
+Harpa,attraction,Reykjavík,IS,64.1504,-21.9326,
+Goðafoss,attraction,Akureyri,IS,65.6828,-17.5502,
+Dettifoss,attraction,,IS,65.8147,-16.3846,
+Landmannalaugar,attraction,,IS,63.991,-19.06,
+Rome,capital,,IT,41.892,12.511,2318895
+Milan,city,,IT,45.464,9.19,1236837
+Venice,city,,IT,45.437,12.333,51298
+Florence,city,,IT,43.779,11.246,349296
+Naples,city,,IT,40.852,14.268,959470
+Turin,city,,IT,45.07,7.687,870456
+Genoa,city,,IT,44.405,8.944,580223
+Pisa,city,,IT,43.709,10.404,77007
+Siena,city,,IT,43.318,11.331,42867
+Bologna,city,,IT,44.494,11.339,366133
+Verona,city,,IT,45.43,10.984,219103
+Palermo,city,,IT,38.132,13.336,648260
+Catania,city,,IT,37.492,15.07,290927
+Sorrento,city,,IT,40.627,14.378,14724
+Positano,city,,IT,40.628,14.484,2334
+Amalfi,city,,IT,40.635,14.602,4933
+Ravello,city,,IT,40.649,14.612,1523
+Capri,city,,IT,40.551,14.243,6770
+Taormina,city,,IT,37.854,15.289,5790
+Bari,city,,IT,41.121,16.87,277387
+Lecce,city,,IT,40.355,18.172,80695
+Matera,city,,IT,40.666,16.605,54891
+Perugia,city,,IT,43.112,12.389,120137
+Assisi,city,,IT,43.067,12.621,3732
+Como,city,,IT,45.808,9.083,81975
+Bellagio,city,,IT,45.988,9.262,2823
+Rimini,city,,IT,44.058,12.565,118673
+Padua,city,,IT,45.408,11.886,203725
+Trieste,city,,IT,45.65,13.777,187056
+Cagliari,city,,IT,39.231,9.119,149257
+Olbia,city,,IT,40.923,9.498,42930
+Alghero,city,,IT,40.56,8.32,34261
+Syracuse,city,,IT,37.075,15.287,97472
+Sirmione,city,,IT,45.497,10.605,6818
+Garda,city,,IT,45.579,10.718,3611
+Riva del Garda,city,,IT,45.886,10.841,14727
+Lucca,city,,IT,43.844,10.504,81748
+San Gimignano,city,,IT,43.474,11.03,3261
+Cortina d'Ampezzo,city,,IT,46.537,12.139,5423
+Portofino,city,,IT,44.303,9.209,406
+Monterosso al Mare,city,,IT,44.147,9.655,1372
+Vernazza,city,,IT,44.135,9.683,506
+Riomaggiore,city,,IT,44.1,9.739,1067
+Manarola,city,,IT,44.107,9.728,
+Alberobello,city,,IT,40.784,17.236,9391
+Polignano a Mare,city,,IT,40.992,17.221,13356
+Murano,city,,IT,45.459,12.357,4506
+Malcesine,city,,IT,45.761,10.809,2929
+Burano,city,,IT,45.485,12.417,2658
+Limone sul Garda,city,,IT,45.815,10.793,1151
+Sicily,island,,IT,37.5999,14.0154,
+Sardinia,island,,IT,40.1209,9.0129,
+Ischia,island,,IT,40.73,13.9,
+Elba,island,,IT,42.77,10.27,
+Tuscany,region,,IT,43.45,11.1,
+Lake Garda,region,,IT,45.6049,10.6351,
+Lake Como,region,,IT,46.016,9.2572,
+Lake Maggiore,region,,IT,45.966,8.652,
+Cinque Terre,region,,IT,44.1279,9.7098,
+Amalfi Coast,region,,IT,40.6333,14.6029,
+Puglia,region,,IT,40.7928,17.1012,
+Dolomites,region,,IT,46.4102,11.844,
+Colosseum,attraction,Rome,IT,41.8902,12.4922,
+Leaning Tower of Pisa,attraction,Pisa,IT,43.723,10.3966,
+Trevi Fountain,attraction,Rome,IT,41.9009,12.4833,
+Pompeii,attraction,Pompei,IT,40.7497,14.4869,
+St Mark's Square,attraction,Venice,IT,45.4342,12.3385,
+Florence Cathedral (Duomo),attraction,Florence,IT,43.7731,11.256,
+Milan Cathedral (Duomo),attraction,Milan,IT,45.4641,9.1919,
+Pantheon,attraction,Rome,IT,41.8986,12.4769,
+Roman Forum,attraction,Rome,IT,41.8925,12.4853,
+Spanish Steps,attraction,Rome,IT,41.9058,12.4823,
+Castel Sant'Angelo,attraction,Rome,IT,41.9031,12.4663,
+Piazza Navona,attraction,Rome,IT,41.8992,12.4731,
+Borghese Gallery,attraction,Rome,IT,41.9142,12.4922,
+Stadio Olimpico,attraction,Rome,IT,41.9341,12.4547,
+St Mark's Basilica,attraction,Venice,IT,45.4345,12.3397,
+Doge's Palace,attraction,Venice,IT,45.4337,12.3404,
+Rialto Bridge,attraction,Venice,IT,45.438,12.3359,
+Uffizi Gallery,attraction,Florence,IT,43.7677,11.2553,
+Ponte Vecchio,attraction,Florence,IT,43.768,11.2531,
+Galleria dell'Accademia (David),attraction,Florence,IT,43.7768,11.2588,
+Piazzale Michelangelo,attraction,Florence,IT,43.7629,11.265,
+Piazza del Campo,attraction,Siena,IT,43.3184,11.3316,
+San Siro,attraction,Milan,IT,45.4781,9.124,
+Galleria Vittorio Emanuele II,attraction,Milan,IT,45.4656,9.19,
+The Last Supper,attraction,Milan,IT,45.4659,9.171,
+Monza Circuit,attraction,Monza,IT,45.6156,9.2811,
+Imola Circuit,attraction,Imola,IT,44.3439,11.7167,
+Ferrari Museum,attraction,Maranello,IT,44.5297,10.861,
+Juliet's House,attraction,Verona,IT,45.4419,10.9986,
+Verona Arena,attraction,Verona,IT,45.439,10.9944,
+Gardaland,attraction,Peschiera del Garda,IT,45.455,10.714,
+Mount Vesuvius,attraction,Naples,IT,40.821,14.426,
+Herculaneum,attraction,Ercolano,IT,40.806,14.348,
+Blue Grotto,attraction,Capri,IT,40.5608,14.205,
+Royal Palace of Caserta,attraction,Caserta,IT,41.0733,14.3264,
+Paestum,attraction,Agropoli,IT,40.42,15.005,
+Mount Etna,attraction,Catania,IT,37.751,14.9934,
+Ancient Theatre of Taormina,attraction,Taormina,IT,37.8523,15.2922,
+Valley of the Temples,attraction,Agrigento,IT,37.29,13.585,
+Trulli of Alberobello,attraction,Alberobello,IT,40.784,17.237,
+Sassi di Matera,attraction,Matera,IT,40.6664,16.611,
+Tre Cime di Lavaredo,attraction,Cortina d'Ampezzo,IT,46.6187,12.3028,
+Lago di Braies,attraction,Brunico,IT,46.694,12.085,
+Juventus Stadium,attraction,Turin,IT,45.1096,7.6413,
+Mole Antonelliana,attraction,Turin,IT,45.069,7.6933,
+La Pelosa Beach,attraction,Stintino,IT,40.967,8.209,
+St Helier,capital,,JE,49.188,-2.105,28000
+Mont Orgueil Castle,attraction,Saint Helier,JE,49.199,-2.019,
+Jersey Zoo,attraction,Saint Helier,JE,49.229,-2.073,
+Kingston,capital,,JM,17.997,-76.794,937700
+Montego Bay,city,,JM,18.471,-77.919,82867
+Negril,city,,JM,18.268,-78.348,3000
+Ocho Rios,city,,JM,18.408,-77.103,9450
+New Kingston,city,,JM,18.007,-76.783,583958
+Dunn's River Falls,attraction,Ocho Rios,JM,18.415,-77.137,
+Bob Marley Museum,attraction,Kingston,JM,18.0197,-76.78,
+Rick's Café,attraction,Negril,JM,18.248,-78.365,
+Amman,capital,,JO,31.955,35.945,1275857
+Aqaba,city,,JO,29.527,35.008,95048
+Wadi Musa,city,,JO,30.321,35.479,14000
+Madaba,city,,JO,31.716,35.794,82335
+Zarqa,city,,JO,32.073,36.088,792665
+Petra,attraction,Wadi Musa,JO,30.3285,35.4444,
+Wadi Rum,attraction,Aqaba,JO,29.5765,35.4199,
+Dead Sea (Jordan),attraction,Madaba,JO,31.719,35.595,
+Jerash,attraction,Jerash,JO,32.28,35.891,
+Amman Citadel,attraction,Amman,JO,31.9548,35.9344,
+Mount Nebo,attraction,Madaba,JO,31.768,35.725,
+Tokyo,capital,,JP,35.69,139.692,8336599
+Osaka,city,,JP,34.694,135.502,2592413
+Kyoto,city,,JP,35.021,135.754,1459640
+Hiroshima,city,,JP,34.4,132.45,1143841
+Nara,city,,JP,34.685,135.805,367353
+Sapporo,city,,JP,43.067,141.35,1883027
+Fukuoka,city,,JP,33.6,130.417,1392289
+Nagoya,city,,JP,35.181,136.906,2191279
+Yokohama,city,,JP,35.433,139.65,3574443
+Kobe,city,,JP,34.691,135.183,1528478
+Nagasaki,city,,JP,32.75,129.883,410204
+Kanazawa,city,,JP,36.6,136.617,458937
+Takayama,city,,JP,36.133,137.25,66636
+Nikko,city,,JP,36.75,139.617,16041
+Hakone,city,,JP,35.189,139.026,13339
+Niseko,city,,JP,42.779,140.669,4654
+Naha,city,,JP,26.217,127.683,300795
+Kamakura,city,,JP,35.309,139.55,166016
+Hakodate,city,,JP,41.776,140.737,275730
+Matsumoto,city,,JP,36.233,137.967,210667
+Nagano,city,,JP,36.65,138.183,360176
+Himeji,city,,JP,34.817,134.7,481493
+Miyajima,city,,JP,34.299,132.322,2018
+Kawasaki,city,,JP,35.521,139.717,1306785
+Saitama,city,,JP,35.908,139.657,1193350
+Yono,city,,JP,35.883,139.633,1077730
+Sendai,city,,JP,38.267,140.867,1063103
+Kitakyushu,city,,JP,33.852,130.85,997536
+Chiba,city,,JP,35.6,140.117,919729
+Sakai,city,,JP,34.583,135.467,782339
+Shizuoka,city,,JP,34.983,138.383,701561
+Kumamoto,city,,JP,32.806,130.692,680423
+Okayama,city,,JP,34.65,133.933,639652
+Hamamatsu,city,,JP,34.7,137.733,605098
+Hachioji,city,,JP,35.656,139.324,579399
+Honcho,city,,JP,35.701,139.986,560743
+Kagoshima,city,,JP,31.567,130.55,555352
+Niigata,city,,JP,37.886,139.006,505272
+Matsudo,city,,JP,35.78,139.901,470277
+Nishinomiya-hama,city,,JP,34.716,135.332,468925
+Kawaguchi,city,,JP,35.805,139.711,468565
+Utsunomiya,city,,JP,36.567,139.883,449865
+Oita,city,,JP,33.233,131.6,448907
+Matsuyama,city,,JP,33.839,132.766,443322
+Amagasaki,city,,JP,34.717,135.417,442173
+Kurashiki,city,,JP,34.583,133.767,437581
+Yokosuka,city,,JP,35.284,139.667,428992
+Hirakata,city,,JP,34.814,135.649,406331
+Hakuba,city,,JP,36.698,137.862,9246
+Shirakawa-go,city,,JP,36.258,136.906,
+Okinawa,island,,JP,26.5013,127.9454,
+Hokkaido,island,,JP,43.2203,142.8635,
+Mount Fuji,attraction,Fujinomiya,JP,35.3606,138.7274,
+Shibuya Crossing,attraction,Tokyo,JP,35.6595,139.7005,
+Fushimi Inari Shrine,attraction,Kyoto,JP,34.9671,135.7727,
+Sensō-ji,attraction,Tokyo,JP,35.7148,139.7967,
+Tokyo Tower,attraction,Tokyo,JP,35.6586,139.7454,
+Tokyo Skytree,attraction,Tokyo,JP,35.7101,139.8107,
+Tokyo Disneyland,attraction,Tokyo,JP,35.6329,139.8804,
+Tokyo DisneySea,attraction,Tokyo,JP,35.6267,139.885,
+Meiji Shrine,attraction,Tokyo,JP,35.6764,139.6993,
+Imperial Palace,attraction,Tokyo,JP,35.6852,139.7528,
+Akihabara,attraction,Tokyo,JP,35.6984,139.7731,
+teamLab Planets,attraction,Tokyo,JP,35.649,139.7898,
+Shinjuku Gyoen,attraction,Tokyo,JP,35.6852,139.71,
+Ghibli Museum,attraction,Tokyo,JP,35.6962,139.5704,
+Ghibli Park,attraction,Nagoya,JP,35.173,137.09,
+Fuji-Q Highland,attraction,Fujiyoshida,JP,35.487,138.78,
+Chureito Pagoda,attraction,Fujiyoshida,JP,35.501,138.801,
+Hakone Open-Air Museum,attraction,Odawara,JP,35.2448,139.0517,
+Nikkō Tōshō-gū,attraction,Nikkō,JP,36.7581,139.5989,
+Kinkaku-ji (Golden Pavilion),attraction,Kyoto,JP,35.0394,135.7292,
+Arashiyama Bamboo Grove,attraction,Kyoto,JP,35.017,135.6713,
+Kiyomizu-dera,attraction,Kyoto,JP,34.9949,135.785,
+Nijō Castle,attraction,Kyoto,JP,35.0142,135.748,
+Gion,attraction,Kyoto,JP,35.0037,135.7751,
+Nara Park,attraction,Nara,JP,34.6851,135.843,
+Tōdai-ji,attraction,Nara,JP,34.689,135.8398,
+Osaka Castle,attraction,Osaka,JP,34.6873,135.5262,
+Dōtonbori,attraction,Osaka,JP,34.6687,135.5013,
+Universal Studios Japan,attraction,Osaka,JP,34.6654,135.4323,
+Himeji Castle,attraction,Himeji,JP,34.8394,134.6939,
+Hiroshima Peace Memorial,attraction,Hiroshima,JP,34.3955,132.4536,
+Itsukushima Shrine,attraction,Hatsukaichi,JP,34.296,132.3198,
+Nagasaki Peace Park,attraction,Nagasaki,JP,32.7763,129.8637,
+Jigokudani Snow Monkey Park,attraction,Nakano,JP,36.7327,138.4621,
+Suzuka Circuit,attraction,Suzuka,JP,34.8431,136.541,
+Kenroku-en,attraction,Kanazawa,JP,36.5621,136.6626,
+Okinawa Churaumi Aquarium,attraction,Nago,JP,26.6943,127.8779,
+Nairobi,capital,,KE,-1.283,36.817,2750547
+Mombasa,city,,KE,-4.055,39.664,799668
+Diani Beach,city,,KE,-4.28,39.595,
+Malindi,city,,KE,-3.218,40.117,118265
+Lamu,city,,KE,-2.272,40.902,24525
+Watamu,city,,KE,-3.354,40.024,
+Maasai Mara,attraction,,KE,-1.4931,35.1439,
+Amboseli National Park,attraction,Loitokitok,KE,-2.6527,37.2606,
+Giraffe Centre,attraction,Nairobi,KE,-1.3766,36.7445,
+Sheldrick Elephant Orphanage,attraction,Nairobi,KE,-1.376,36.774,
+Nairobi National Park,attraction,Nairobi,KE,-1.3733,36.8589,
+Fort Jesus,attraction,Mombasa,KE,-4.0627,39.6796,
+Lake Nakuru,attraction,Nakuru,KE,-0.3667,36.0833,
+Tsavo East National Park,attraction,,KE,-2.779,38.771,
+Mount Kenya,attraction,Nanyuki,KE,-0.1521,37.3084,
+Bishkek,capital,,KG,42.87,74.59,900000
+Issyk-Kul,attraction,Cholpon-Ata,KG,42.42,77.25,
+Phnom Penh,capital,,KH,11.562,104.916,1573544
+Siem Reap,city,,KH,13.362,103.861,139458
+Sihanoukville,city,,KH,10.609,103.53,156691
+Kampot,city,near Sihanoukville,KH,10.61,104.181,22691
+Battambang,city,,KH,13.103,103.198,150444
+Takeo,city,,KH,10.991,104.785,843931
+Angkor Wat,attraction,Siem Reap,KH,13.4125,103.867,
+Bayon Temple,attraction,Siem Reap,KH,13.4412,103.8589,
+Ta Prohm,attraction,Siem Reap,KH,13.435,103.889,
+Killing Fields (Choeung Ek),attraction,Phnom Penh,KH,11.4844,104.902,
+Tuol Sleng Genocide Museum,attraction,Phnom Penh,KH,11.5494,104.9175,
+Royal Palace,attraction,Phnom Penh,KH,11.5639,104.9311,
+Tarawa,capital,,KI,1.328,172.977,40311
+Moroni,capital,,KM,-11.702,43.255,42872
+Basseterre,capital,,KN,17.296,-62.725,12920
+Pyongyang,capital,,KP,39.034,125.754,3222000
+Hamhŭng,city,,KP,39.918,127.536,559056
+Namp’o,city,,KP,38.737,125.408,455000
+Sunch’ŏn,city,,KP,39.432,125.933,437000
+Juche Tower,attraction,Pyongyang,KP,39.0176,125.7637,
+Seoul,capital,,KR,37.566,126.978,10349312
+Busan,city,,KR,35.102,129.03,3678555
+Jeju City,city,,KR,33.51,126.522,408364
+Incheon,city,,KR,37.456,126.705,2628000
+Gyeongju,city,,KR,35.843,129.212,155237
+Daegu,city,,KR,35.87,128.591,2566540
+Daejeon,city,,KR,36.349,127.385,1475221
+Gwangju,city,,KR,35.155,126.916,1416938
+Suwon,city,,KR,37.291,127.009,1242724
+Goyang-si,city,,KR,37.656,126.835,1073069
+Seongnam-si,city,,KR,37.439,127.138,1031935
+Ulsan,city,,KR,35.537,129.317,962865
+Bucheon-si,city,,KR,37.499,126.783,850731
+Jeonju,city,,KR,35.822,127.149,711424
+Ansan-si,city,,KR,37.324,126.822,650728
+Cheongju-si,city,,KR,36.637,127.49,634596
+Anyang-si,city,,KR,37.392,126.927,634367
+Changwon,city,,KR,35.228,128.681,550000
+Pohang,city,,KR,36.029,129.365,500000
+Uijeongbu-si,city,,KR,37.742,127.047,479141
+Hwaseong-si,city,,KR,37.207,126.817,476297
+Masan,city,,KR,35.127,126.831,434371
+Jeju Island,island,,KR,33.38,126.55,
+Gyeongbokgung Palace,attraction,Seoul,KR,37.5796,126.977,
+N Seoul Tower,attraction,Seoul,KR,37.5512,126.9882,
+Bukchon Hanok Village,attraction,Seoul,KR,37.5826,126.983,
+Lotte World,attraction,Seoul,KR,37.5111,127.098,
+DMZ (Panmunjom),attraction,Munsan,KR,37.95,126.68,
+Everland,attraction,Yongin,KR,37.294,127.202,
+Haeundae Beach,attraction,Busan,KR,35.1587,129.1604,
+Gamcheon Culture Village,attraction,Busan,KR,35.0974,129.0106,
+Seongsan Ilchulbong,attraction,Jeju City,KR,33.458,126.942,
+Bulguksa Temple,attraction,Gyeongju,KR,35.79,129.332,
+Al Ahmadi,city,,KW,29.077,48.084,637411
+Kuwait City,capital,,KW,29.37,47.978,60064
+Kuwait Towers,attraction,Kuwait City,KW,29.3897,48.0031,
+George Town,capital,,KY,19.287,-81.374,29370
+Seven Mile Beach,attraction,George Town,KY,19.338,-81.381,
+Stingray City,attraction,George Town,KY,19.376,-81.305,
+Almaty,city,,KZ,43.257,76.929,2000900
+Astana,capital,,KZ,51.18,71.446,345604
+Karagandy,city,,KZ,49.802,73.102,451800
+Shymkent,city,,KZ,42.3,69.6,414032
+Baikonur Cosmodrome,attraction,Baikonur,KZ,45.965,63.305,
+Charyn Canyon,attraction,,KZ,43.35,79.08,
+Bayterek Tower,attraction,Astana,KZ,51.1283,71.4305,
+Vientiane,capital,,LA,17.967,102.6,196731
+Luang Prabang,city,,LA,19.886,102.135,47378
+Vang Vieng,city,,LA,18.924,102.448,25000
+Pakse,city,,LA,15.12,105.799,88332
+Kuang Si Falls,attraction,Luang Prabang,LA,19.749,101.993,
+Pha That Luang,attraction,Vientiane,LA,17.9763,102.6365,
+Plain of Jars,attraction,Phonsavan,LA,19.431,103.152,
+Beirut,capital,,LB,33.893,35.502,1916100
+Byblos,city,,LB,34.121,35.648,20784
+Ra's Bayrut,city,,LB,33.9,35.483,1251739
+Baalbek,attraction,Baalbek,LB,34.0069,36.2039,
+Jeita Grotto,attraction,Beirut,LB,33.943,35.641,
+Castries,capital,,LC,13.996,-61.006,20000
+Rodney Bay,city,,LC,14.078,-60.953,
+The Pitons,attraction,Soufrière,LC,13.8075,-61.064,
+Sulphur Springs,attraction,Soufrière,LC,13.838,-61.046,
+Vaduz,capital,,LI,47.142,9.522,5197
+Vaduz Castle,attraction,Vaduz,LI,47.1394,9.5243,
+Colombo,capital,,LK,6.935,79.849,648034
+Kandy,city,,LK,7.291,80.634,111701
+Galle,city,,LK,6.046,80.21,93118
+Ella,city,,LK,6.876,81.046,5000
+Sigiriya,city,,LK,7.949,80.75,1001
+Mirissa,city,,LK,5.947,80.458,4695
+Nuwara Eliya,city,,LK,6.971,80.783,25775
+Negombo,city,,LK,7.208,79.836,137223
+Trincomalee,city,,LK,8.578,81.229,108420
+Anuradhapura,city,,LK,8.312,80.413,60943
+Unawatuna,city,,LK,6.021,80.25,2000
+Arugam Bay,city,,LK,6.84,81.836,
+Hill Country,region,,LK,6.95,80.78,
+Sigiriya Rock Fortress,attraction,Sigiriya,LK,7.957,80.7603,
+Nine Arch Bridge,attraction,Ella,LK,6.8768,81.0608,
+Temple of the Tooth,attraction,Kandy,LK,7.2936,80.6413,
+Galle Fort,attraction,Galle,LK,6.0267,80.217,
+Yala National Park,attraction,,LK,6.3728,81.5169,
+Dambulla Cave Temple,attraction,Dambulla,LK,7.8567,80.649,
+Adam's Peak,attraction,Hatton,LK,6.8096,80.4994,
+Pinnawala Elephant Orphanage,attraction,Kegalle,LK,7.301,80.387,
+Horton Plains,attraction,Nuwara Eliya,LK,6.802,80.808,
+Monrovia,capital,,LR,6.301,-10.797,939524
+Maseru,capital,,LS,-29.317,27.483,118355
+Vilnius,capital,,LT,54.689,25.28,542366
+Kaunas,city,,LT,54.903,23.91,374643
+Trakai,city,,LT,54.638,24.934,5530
+Hill of Crosses,attraction,Šiauliai,LT,56.0153,23.4168,
+Trakai Island Castle,attraction,Trakai,LT,54.6525,24.9337,
+Gediminas' Tower,attraction,Vilnius,LT,54.6867,25.2908,
+Luxembourg,capital,,LU,49.612,6.13,76684
+Bock Casemates,attraction,Luxembourg,LU,49.6117,6.1367,
+Vianden Castle,attraction,Diekirch,LU,49.935,6.202,
+Riga,capital,,LV,56.946,24.106,742572
+Jūrmala,city,,LV,56.968,23.77,54088
+House of the Blackheads,attraction,Riga,LV,56.9472,24.1068,
+Riga Central Market,attraction,Riga,LV,56.944,24.114,
+Tripoli,capital,,LY,32.887,13.187,1150989
+Benghazi,city,,LY,32.115,20.069,650629
+Leptis Magna,attraction,Al Khums,LY,32.6383,14.2903,
+Marrakesh,city,,MA,31.634,-8,839296
+Casablanca,city,,MA,33.588,-7.611,3144909
+Fès,city,,MA,34.033,-5,964891
+Tangier,city,,MA,35.767,-5.8,688356
+Agadir,city,,MA,30.42,-9.598,698310
+Essaouira,city,,MA,31.512,-9.77,70634
+Chefchaouen,city,,MA,35.169,-5.264,36280
+Rabat,capital,,MA,34.013,-6.833,1655753
+Ouarzazate,city,,MA,30.919,-6.893,57245
+Meknès,city,,MA,33.894,-5.547,545705
+Sale,city,,MA,34.053,-6.798,903485
+Oujda-Angad,city,,MA,34.681,-1.909,405253
+Taghazout,city,,MA,30.543,-9.711,5233
+Merzouga,city,,MA,31.099,-4.012,
+Imlil,city,,MA,31.136,-7.919,
+Jemaa el-Fnaa,attraction,Marrakesh,MA,31.6258,-7.9892,
+Jardin Majorelle,attraction,Marrakesh,MA,31.6415,-8.0029,
+Bahia Palace,attraction,Marrakesh,MA,31.6215,-7.9822,
+Hassan II Mosque,attraction,Casablanca,MA,33.6085,-7.6329,
+Aït Benhaddou,attraction,Ouarzazate,MA,31.047,-7.1319,
+Erg Chebbi Dunes,attraction,Merzouga,MA,31.15,-3.97,
+Chouara Tannery,attraction,Fes,MA,34.0664,-4.971,
+Volubilis,attraction,Meknes,MA,34.073,-5.555,
+Todgha Gorge,attraction,Tinghir,MA,31.588,-5.592,
+Ouzoud Falls,attraction,Azilal,MA,32.015,-6.719,
+Mount Toubkal,attraction,Imlil,MA,31.0597,-7.915,
+Monaco,capital,,MC,43.733,7.417,32965
+Monte-Carlo,city,,MC,43.74,7.427,16012
+Monte Carlo Casino,attraction,Monaco,MC,43.7393,7.4276,
+Circuit de Monaco,attraction,Monaco,MC,43.7347,7.4206,
+Prince's Palace of Monaco,attraction,Monaco,MC,43.7314,7.4202,
+Chisinau,capital,,MD,47.006,28.858,635994
+Cricova Winery,attraction,Chişinău,MD,47.138,28.86,
+Kotor,city,,ME,42.421,18.768,5345
+Budva,city,,ME,42.286,18.84,18000
+Podgorica,capital,,ME,42.441,19.264,136473
+Tivat,city,,ME,42.436,18.694,6280
+Herceg Novi,city,,ME,42.453,18.538,19536
+Perast,city,,ME,42.486,18.699,
+Sveti Stefan,city,,ME,42.256,18.896,
+Kotor Old Town,attraction,Kotor,ME,42.4247,18.7712,
+Our Lady of the Rocks,attraction,Kotor,ME,42.4869,18.6892,
+Durmitor National Park,attraction,Žabljak,ME,43.155,19.03,
+Marigot,capital,,MF,18.068,-63.083,5700
+Antananarivo,capital,,MG,-18.914,47.536,1391433
+Avenue of the Baobabs,attraction,Morondava,MG,-20.2508,44.4183,
+Majuro,capital,,MH,7.09,171.38,25400
+Skopje,capital,,MK,41.996,21.431,474889
+Ohrid,city,,MK,41.117,20.802,54908
+Church of St John at Kaneo,attraction,Ohrid,MK,41.1112,20.7887,
+Bamako,capital,,ML,12.65,-8,1297281
+Great Mosque of Djenné,attraction,Djénné,ML,13.9053,-4.5555,
+Yangon,city,,MM,16.805,96.156,4477638
+Mandalay,city,,MM,21.975,96.084,1208099
+Bagan,city,,MM,21.172,94.859,
+Naypyidaw,city,,MM,19.763,96.079,
+Nyaungshwe,city,,MM,20.661,96.934,1300
+Nay Pyi Taw,capital,,MM,19.745,96.13,925000
+Mawlamyine,city,,MM,16.491,97.628,438861
+Shwedagon Pagoda,attraction,Yangon,MM,16.7984,96.1497,
+Temples of Bagan,attraction,Bagan,MM,21.1717,94.8585,
+Inle Lake,attraction,Nyaungshwe,MM,20.55,96.916,
+Ulan Bator,capital,,MN,47.908,106.883,844818
+Genghis Khan Equestrian Statue,attraction,Nalaikh,MN,47.808,107.53,
+Macau,capital,,MO,22.201,113.546,520400
+Ruins of St Paul's,attraction,Macau,MO,22.1976,113.5408,
+The Venetian Macao,attraction,Macau,MO,22.1483,113.56,
+Saipan,capital,,MP,15.212,145.755,48220
+Fort-de-France,capital,,MQ,14.604,-61.074,89995
+Nouakchott,capital,,MR,18.086,-15.979,661400
+Plymouth,capital,,MS,16.706,-62.213,
+Valletta,capital,,MT,35.9,14.515,6794
+Sliema,city,,MT,35.913,14.502,11318
+St Julian's,city,,MT,35.918,14.49,6799
+Mdina,city,,MT,35.887,14.402,360
+Mellieħa,city,,MT,35.956,14.362,5976
+Victoria,city,,MT,36.044,14.24,6596
+Buġibba,city,,MT,35.95,14.413,
+St Paul's Bay (Buġibba),city,,MT,35.951,14.416,14057
+Marsaxlokk,city,,MT,35.842,14.543,3026
+Gozo,island,,MT,36.0443,14.2512,
+"Blue Lagoon, Comino",attraction,Mellieħa,MT,36.014,14.324,
+St John's Co-Cathedral,attraction,Valletta,MT,35.8977,14.5125,
+Upper Barrakka Gardens,attraction,Valletta,MT,35.895,14.512,
+Azure Window site (Dwejra),attraction,Victoria,MT,36.0535,14.1883,
+Blue Grotto,attraction,Żurrieq,MT,35.821,14.457,
+Ħaġar Qim,attraction,Żurrieq,MT,35.8277,14.4421,
+Popeye Village,attraction,Mellieħa,MT,35.9609,14.3411,
+Golden Bay,attraction,Mellieħa,MT,35.934,14.345,
+Port Louis,capital,,MU,-20.162,57.499,155226
+Grand Baie,city,,MU,-20.018,57.58,11512
+Flic en Flac,city,,MU,-20.274,57.363,2010
+Le Morne Brabant,attraction,Souillac,MU,-20.456,57.323,
+Seven Coloured Earths,attraction,Chamarel,MU,-20.44,57.373,
+Île aux Cerfs,attraction,Centre de Flacq,MU,-20.272,57.804,
+Male,capital,,MV,4.175,73.509,103693
+Maafushi,city,,MV,3.942,73.491,3000
+Lilongwe,capital,,MW,-13.967,33.787,646750
+Blantyre,city,,MW,-15.785,35.009,584877
+Mexico City,capital,,MX,19.428,-99.128,12294193
+Cancún,city,,MX,21.174,-86.847,628306
+Tulum,city,,MX,20.212,-87.463,18233
+Playa del Carmen,city,,MX,20.627,-87.08,149923
+Guadalajara,city,,MX,20.667,-103.392,1495182
+Puerto Vallarta,city,,MX,20.617,-105.23,203342
+Cabo San Lucas,city,,MX,22.891,-109.912,68463
+Oaxaca,city,,MX,17.065,-96.724,255029
+Mérida,city,,MX,20.975,-89.617,777615
+Valladolid,city,,MX,20.688,-88.199,48973
+Cozumel,city,,MX,20.5,-86.943,77236
+San Cristóbal de las Casas,city,,MX,16.732,-92.641,158027
+Puebla,city,,MX,19.038,-98.203,1434062
+Tijuana,city,,MX,32.503,-117.004,1300983
+Isla Mujeres,city,,MX,21.231,-86.731,12642
+Puerto Morelos,city,,MX,20.848,-86.876,
+Akumal,city,,MX,20.397,-87.314,1310
+Iztapalapa,city,,MX,19.355,-99.062,1815786
+Ecatepec de Morelos,city,,MX,19.605,-99.061,1655015
+Juárez,city,,MX,31.72,-106.461,1321004
+León de los Aldama,city,,MX,21.129,-101.674,1238962
+Gustavo Adolfo Madero,city,,MX,19.494,-99.111,1185772
+Zapopan,city,,MX,20.724,-103.385,1142483
+Monterrey,city,,MX,25.675,-100.318,1135512
+Ciudad Nezahualcoyotl,city,,MX,19.401,-99.015,1104585
+Chihuahua,city,,MX,28.635,-106.089,809232
+Naucalpan de Juárez,city,,MX,19.479,-99.24,792211
+Álvaro Obregón,city,,MX,19.359,-99.203,726664
+San Luis Potosí,city,,MX,22.15,-100.979,722772
+Aguascalientes,city,,MX,21.882,-102.283,722250
+Hermosillo,city,,MX,29.103,-110.977,715061
+Saltillo,city,,MX,25.423,-101.005,709671
+Mexicali,city,,MX,32.628,-115.454,689775
+Culiacán,city,,MX,24.79,-107.388,675773
+Guadalupe,city,,MX,25.677,-100.256,673616
+Acapulco de Juárez,city,,MX,16.849,-99.909,673479
+Tlalnepantla,city,,MX,19.54,-99.195,653410
+Santiago de Querétaro,city,,MX,20.588,-100.388,626495
+Coyoacán,city,,MX,19.347,-99.162,620416
+Santa María Chimalhuacán,city,,MX,19.422,-98.95,612383
+Torreón,city,,MX,25.544,-103.419,608836
+Morelia,city,,MX,19.701,-101.184,597511
+Reynosa,city,,MX,26.081,-98.288,589466
+Tlaquepaque,city,,MX,20.641,-103.293,575942
+Tlalpan,city,,MX,19.295,-99.162,574577
+Tuxtla,city,,MX,16.76,-93.113,537102
+Cuauhtémoc,city,,MX,19.445,-99.146,531831
+Victoria de Durango,city,,MX,24.02,-104.658,518709
+Toluca,city,,MX,19.288,-99.653,489333
+Ciudad López Mateos,city,,MX,19.558,-99.257,489160
+Cuautitlán Izcalli,city,,MX,19.644,-99.216,484573
+Ciudad Apodaca,city,,MX,25.782,-100.188,467157
+Heroica Matamoros,city,,MX,25.88,-97.504,449815
+San Nicolás de los Garza,city,,MX,25.742,-100.302,443273
+Venustiano Carranza,city,,MX,19.444,-99.105,430978
+Veracruz,city,,MX,19.181,-96.143,428323
+Xalapa de Enríquez,city,,MX,19.531,-96.916,424755
+Azcapotzalco,city,,MX,19.487,-99.186,414711
+Tonalá,city,,MX,20.624,-103.234,408759
+Xochimilco,city,,MX,19.255,-99.104,407885
+Holbox,city,,MX,21.524,-87.378,1486
+Isla Holbox,island,,MX,21.53,-87.3,
+Riviera Maya,region,,MX,20.6,-87.15,
+Chichén Itzá,attraction,Valladolid,MX,20.6843,-88.5678,
+Tulum Ruins,attraction,Tulum,MX,20.2148,-87.429,
+Teotihuacan,attraction,Mexico City,MX,19.6925,-98.8438,
+Xcaret,attraction,Playa del Carmen,MX,20.5807,-87.1197,
+Xel-Há,attraction,Tulum,MX,20.317,-87.358,
+Cobá,attraction,Tulum,MX,20.4947,-87.7361,
+Cenote Ik Kil,attraction,Valladolid,MX,20.661,-88.5504,
+Frida Kahlo Museum,attraction,Mexico City,MX,19.3551,-99.1625,
+Zócalo,attraction,Mexico City,MX,19.4326,-99.1332,
+Chapultepec Castle,attraction,Mexico City,MX,19.4204,-99.1817,
+Estadio Azteca,attraction,Mexico City,MX,19.3029,-99.1505,
+Palacio de Bellas Artes,attraction,Mexico City,MX,19.4352,-99.1412,
+Arch of Cabo San Lucas,attraction,Cabo San Lucas,MX,22.8752,-109.8955,
+Palenque,attraction,Palenque,MX,17.4838,-92.046,
+Monte Albán,attraction,Oaxaca,MX,17.0439,-96.7679,
+Kuala Lumpur,capital,,MY,3.141,101.687,1453975
+George Town,city,,MY,5.411,100.335,300000
+Kota Kinabalu,city,,MY,5.975,116.072,457326
+Malacca,city,,MY,2.196,102.24,180671
+Johor Bahru,city,,MY,1.466,103.758,802489
+Kuching,city,,MY,1.55,110.333,570407
+Ipoh,city,,MY,4.584,101.083,673318
+Kuah,city,,MY,6.326,99.843,30212
+Sandakan,city,,MY,5.84,118.118,392288
+Kota Bharu,city,,MY,6.124,102.243,1459994
+Klang,city,,MY,3.037,101.443,879867
+Kampung Baru Subang,city,,MY,3.15,101.533,833571
+Subang Jaya,city,,MY,3.044,101.581,708296
+Petaling Jaya,city,,MY,3.107,101.607,520698
+Shah Alam,city,,MY,3.085,101.533,481654
+Pantai Cenang,city,,MY,6.294,99.728,15000
+Langkawi,island,,MY,6.35,99.8,
+Perhentian Islands,island,,MY,5.9167,102.7333,
+Borneo (Sabah),region,,MY,5.4204,116.7968,
+Petronas Towers,attraction,Kuala Lumpur,MY,3.1579,101.7116,
+Batu Caves,attraction,Kuala Lumpur,MY,3.2379,101.684,
+Langkawi Sky Bridge,attraction,Kuah,MY,6.3865,99.6625,
+Penang Hill,attraction,George Town,MY,5.424,100.269,
+Kek Lok Si Temple,attraction,George Town,MY,5.3995,100.2737,
+Mount Kinabalu,attraction,Ranau,MY,6.075,116.5583,
+Sepilok Orangutan Centre,attraction,Sandakan,MY,5.865,117.949,
+Sipadan Island,attraction,Semporna,MY,4.1147,118.6288,
+Legoland Malaysia,attraction,Johor Bahru,MY,1.4274,103.63,
+Sepang Circuit,attraction,Kuala Lumpur,MY,2.7606,101.7372,
+Maputo,capital,,MZ,-25.966,32.583,1191613
+Matola,city,,MZ,-25.962,32.459,675422
+Beira,city,,MZ,-19.844,34.839,530604
+Bazaruto Archipelago,attraction,Vilankulo,MZ,-21.654,35.473,
+Windhoek,capital,,NA,-22.559,17.083,268132
+Swakopmund,city,,NA,-22.678,14.527,25047
+Sossusvlei,attraction,Sesriem,NA,-24.7274,15.288,
+Deadvlei,attraction,Sesriem,NA,-24.759,15.292,
+Etosha National Park,attraction,,NA,-18.8556,16.3293,
+Fish River Canyon,attraction,,NA,-27.587,17.614,
+Nouméa,capital,,NC,-22.274,166.449,93060
+Niamey,capital,,NE,13.514,2.11,774235
+Kingston,capital,,NF,-29.055,167.966,880
+Lagos,city,,NG,6.454,3.395,9000000
+Abuja,capital,,NG,9.058,7.495,590400
+Kano,city,,NG,12,8.517,3626068
+Ibadan,city,,NG,7.378,3.906,3565108
+Kaduna,city,,NG,10.526,7.439,1582102
+Port Harcourt,city,,NG,4.777,7.013,1148665
+Benin City,city,,NG,6.338,5.626,1125058
+Maiduguri,city,,NG,11.847,13.157,1112449
+Zaria,city,,NG,11.111,7.723,975153
+Aba,city,,NG,5.107,7.367,897560
+Jos,city,,NG,9.928,8.892,816824
+Ilorin,city,,NG,8.497,4.542,814192
+Oyo,city,,NG,7.853,3.931,736072
+Enugu,city,,NG,6.441,7.499,688862
+Abeokuta,city,,NG,7.156,3.345,593100
+Sokoto,city,,NG,13.063,5.243,563861
+Onitsha,city,,NG,6.15,6.786,561066
+Warri,city,,NG,5.517,5.75,536023
+Ebute Ikorodu,city,,NG,6.601,3.488,535619
+Okene,city,,NG,7.551,6.236,479178
+Calabar,city,,NG,4.959,8.327,461796
+Uyo,city,,NG,5.051,7.934,436606
+Katsina,city,,NG,12.991,7.602,432149
+Ado-Ekiti,city,,NG,7.623,5.221,424340
+Akure,city,,NG,7.253,5.193,420594
+Lekki,city,,NG,6.409,4.092,401272
+Zuma Rock,attraction,Abuja,NG,9.13,7.233,
+Managua,capital,,NI,12.133,-86.25,973087
+Cerro Negro,attraction,León,NI,12.506,-86.702,
+Masaya Volcano,attraction,Masaya,NI,11.984,-86.161,
+Amsterdam,capital,,NL,52.374,4.89,741636
+Rotterdam,city,,NL,51.922,4.479,598199
+The Hague,city,,NL,52.077,4.299,474292
+Utrecht,city,,NL,52.091,5.122,290529
+Eindhoven,city,,NL,51.441,5.478,209620
+Maastricht,city,,NL,50.848,5.689,122378
+Delft,city,,NL,52.007,4.356,95060
+Haarlem,city,,NL,52.381,4.637,147590
+Leiden,city,,NL,52.158,4.493,119713
+Gouda,city,,NL,52.017,4.708,71952
+Groningen,city,,NL,53.219,6.567,181194
+Giethoorn,city,,NL,52.74,6.079,2130
+Texel,island,,NL,53.07,4.82,
+Anne Frank House,attraction,Amsterdam,NL,52.3752,4.884,
+Rijksmuseum,attraction,Amsterdam,NL,52.36,4.8852,
+Van Gogh Museum,attraction,Amsterdam,NL,52.3584,4.8811,
+Keukenhof,attraction,Lisse,NL,52.2698,4.5464,
+Efteling,attraction,Kaatsheuvel,NL,51.6499,5.0434,
+Dam Square,attraction,Amsterdam,NL,52.3731,4.8926,
+Heineken Experience,attraction,Amsterdam,NL,52.3578,4.8919,
+Vondelpark,attraction,Amsterdam,NL,52.358,4.8686,
+Johan Cruyff Arena,attraction,Amsterdam,NL,52.3142,4.9419,
+Zaanse Schans,attraction,Zaandam,NL,52.4738,4.8169,
+Kinderdijk Windmills,attraction,Rotterdam,NL,51.883,4.649,
+Zandvoort Circuit,attraction,Zandvoort,NL,52.3888,4.5409,
+Cube Houses,attraction,Rotterdam,NL,51.92,4.4905,
+Madurodam,attraction,The Hague,NL,52.0994,4.2972,
+Mauritshuis,attraction,The Hague,NL,52.0804,4.3143,
+Walibi Holland,attraction,Harderwijk,NL,52.441,5.765,
+Oslo,capital,,NO,59.913,10.746,580000
+Bergen,city,,NO,60.393,5.324,213585
+Tromsø,city,,NO,69.649,18.955,52436
+Trondheim,city,,NO,63.43,10.395,147139
+Stavanger,city,,NO,58.97,5.733,121610
+Ålesund,city,,NO,62.472,6.155,44096
+Geiranger,city,,NO,62.101,7.206,
+Flåm,city,,NO,60.863,7.114,
+Lillehammer,city,,NO,61.115,10.466,19096
+Reine,city,,NO,67.932,13.09,342
+Lofoten Islands,island,,NO,68.2,13.9,
+Geirangerfjord,attraction,Geiranger,NO,62.101,7.094,
+Preikestolen (Pulpit Rock),attraction,Stavanger,NO,58.9864,6.1904,
+Trolltunga,attraction,Odda,NO,60.1242,6.74,
+Bryggen,attraction,Bergen,NO,60.3975,5.3242,
+Flåm Railway,attraction,Flåm,NO,60.863,7.114,
+North Cape (Nordkapp),attraction,,NO,71.1725,25.7836,
+Vigeland Park,attraction,Oslo,NO,59.927,10.701,
+Oslo Opera House,attraction,Oslo,NO,59.9075,10.7531,
+Holmenkollen,attraction,Oslo,NO,59.964,10.667,
+Arctic Cathedral,attraction,Tromsø,NO,69.648,18.987,
+Nidaros Cathedral,attraction,Trondheim,NO,63.4269,10.3969,
+Kjeragbolten,attraction,Stavanger,NO,59.0347,6.593,
+Atlantic Road,attraction,Kristiansund,NO,63.017,7.355,
+Kathmandu,capital,,NP,27.702,85.321,1442271
+Pokhara,city,,NP,28.267,83.969,200000
+Lukla,city,,NP,27.687,86.731,
+Bhaktapur,city,,NP,27.673,85.43,
+Namche Bazaar,city,,NP,27.805,86.711,2324
+Mount Everest,attraction,Himalayas,NP,27.985,86.923,
+Everest Base Camp,attraction,Himalayas,NP,28.0026,86.8528,
+Boudhanath,attraction,Kathmandu,NP,27.7215,85.362,
+Swayambhunath,attraction,Kathmandu,NP,27.7149,85.2904,
+Pashupatinath Temple,attraction,Kathmandu,NP,27.7105,85.3488,
+Annapurna Base Camp,attraction,Pokhara,NP,28.53,83.878,
+Chitwan National Park,attraction,Bharatpur,NP,27.5,84.3333,
+Yaren,capital,,NR,-0.551,166.925,1100
+Alofi,capital,,NU,-19.055,-169.918,624
+Auckland,city,,NZ,-36.849,174.763,417910
+Wellington,capital,,NZ,-41.287,174.776,381900
+Christchurch,city,,NZ,-43.533,172.633,363926
+Queenstown,city,,NZ,-45.03,168.663,10442
+Rotorua,city,,NZ,-38.139,176.245,65901
+Dunedin,city,,NZ,-45.874,170.504,114347
+Taupo,city,,NZ,-38.683,176.083,22469
+Wanaka,city,,NZ,-44.7,169.15,4428
+Napier,city,,NZ,-39.493,176.912,56787
+Nelson,city,,NZ,-41.271,173.284,59200
+Kaikōura,city,,NZ,-42.401,173.681,
+Paihia,city,,NZ,-35.281,174.091,1944
+Franz Josef,city,,NZ,-43.388,170.183,
+Te Anau,city,,NZ,-45.417,167.717,2074
+Fox Glacier,city,,NZ,-43.464,170.017,
+Lake Tekapo,city,,NZ,-44.004,170.477,
+Waitomo,city,,NZ,-38.261,175.111,
+Waiheke Island,island,,NZ,-36.8,175.1,
+Coromandel,region,,NZ,-36.85,175.65,
+Fiordland,region,,NZ,-45.4,167.25,
+Milford Sound,attraction,Fiordland,NZ,-44.6716,167.9256,
+Hobbiton Movie Set,attraction,Matamata,NZ,-37.8721,175.6829,
+Sky Tower,attraction,Auckland,NZ,-36.8485,174.7622,
+Tongariro Alpine Crossing,attraction,Taupo,NZ,-39.133,175.652,
+Aoraki / Mount Cook,attraction,Lake Tekapo,NZ,-43.595,170.1418,
+Franz Josef Glacier,attraction,Franz Josef,NZ,-43.467,170.192,
+Waitomo Glowworm Caves,attraction,Waitomo,NZ,-38.2609,175.1036,
+Wai-O-Tapu,attraction,Rotorua,NZ,-38.359,176.369,
+Te Puia,attraction,Rotorua,NZ,-38.1632,176.253,
+Huka Falls,attraction,Taupo,NZ,-38.6487,176.09,
+Skyline Queenstown,attraction,Queenstown,NZ,-45.028,168.648,
+Kawarau Bridge Bungy,attraction,Queenstown,NZ,-45.009,168.899,
+Te Papa,attraction,Wellington,NZ,-41.2905,174.7821,
+Cathedral Cove,attraction,Whitianga,NZ,-36.828,175.79,
+Bay of Islands,attraction,Paihia,NZ,-35.22,174.12,
+Cape Reinga,attraction,Kaitaia,NZ,-34.4267,172.678,
+Abel Tasman National Park,attraction,Nelson,NZ,-40.9,172.97,
+Moeraki Boulders,attraction,Oamaru,NZ,-45.345,170.826,
+Church of the Good Shepherd,attraction,Lake Tekapo,NZ,-44.003,170.482,
+Eden Park,attraction,Auckland,NZ,-36.875,174.7448,
+Muscat,capital,,OM,23.584,58.408,797000
+Salalah,city,,OM,17.015,54.092,163140
+Nizwa,city,,OM,22.933,57.533,72076
+Sur,city,,OM,22.567,59.529,71152
+Sultan Qaboos Grand Mosque,attraction,Muscat,OM,23.5839,58.3893,
+Wadi Shab,attraction,Sur,OM,22.839,59.236,
+Bimmah Sinkhole,attraction,Sur,OM,23.036,59.072,
+Jebel Shams,attraction,Nizwa,OM,23.237,57.264,
+Nizwa Fort,attraction,Nizwa,OM,22.933,57.53,
+Panama City,capital,,PA,8.994,-79.52,408168
+Bocas del Toro,city,,PA,9.34,-82.242,5380
+Panama Canal (Miraflores Locks),attraction,Panama City,PA,8.9965,-79.591,
+Casco Viejo,attraction,Panama City,PA,8.9525,-79.535,
+Lima,capital,,PE,-12.043,-77.028,7737002
+Cusco,city,,PE,-13.523,-71.967,312140
+Arequipa,city,,PE,-16.399,-71.535,841130
+Puno,city,,PE,-15.842,-70.02,116552
+Iquitos,city,,PE,-3.749,-73.254,437620
+Huacachina,city,,PE,-14.088,-75.763,
+Ica,city,,PE,-14.068,-75.729,246844
+Nazca,city,,PE,-14.831,-74.939,23556
+Aguas Calientes,city,,PE,-13.155,-72.525,
+Paracas,city,,PE,-13.867,-76.267,1196
+Callao,city,,PE,-12.057,-77.118,813264
+Trujillo,city,,PE,-8.116,-79.03,747450
+Chiclayo,city,,PE,-6.771,-79.841,577375
+Machu Picchu,attraction,Aguas Calientes,PE,-13.1631,-72.545,
+Rainbow Mountain,attraction,Cusco,PE,-13.87,-71.303,
+Sacsayhuamán,attraction,Cusco,PE,-13.5098,-71.9817,
+Nazca Lines,attraction,Nazca,PE,-14.739,-75.13,
+Lake Titicaca (Uros Islands),attraction,Puno,PE,-15.8185,-69.969,
+Colca Canyon,attraction,Arequipa,PE,-15.61,-72.089,
+Ballestas Islands,attraction,Paracas,PE,-13.735,-76.396,
+Chan Chan,attraction,Trujillo,PE,-8.106,-79.075,
+Papeete,capital,,PF,-17.537,-149.566,26357
+Bora Bora,island,,PF,-16.5004,-151.7415,
+Tahiti,island,,PF,-17.6509,-149.426,
+Moorea,island,,PF,-17.5388,-149.8295,
+Mount Otemanu,attraction,Vaitape,PF,-16.504,-151.738,
+Port Moresby,capital,,PG,-9.477,147.151,283733
+Manila,capital,,PH,14.604,120.982,1600000
+Cebu City,city,,PH,10.317,123.891,798634
+El Nido,city,,PH,11.186,119.396,7801
+Coron,city,,PH,11.999,120.204,8723
+Boracay,city,near Roxas City,PH,11.97,121.919,4692
+Puerto Princesa,city,,PH,9.739,118.735,222673
+Davao,city,,PH,7.073,125.613,1212504
+Makati City,city,,PH,14.55,121.033,510383
+Tagbilaran City,city,,PH,9.656,123.852,86411
+Quezon City,city,,PH,14.649,121.051,2761720
+Caloocan City,city,,PH,14.65,120.968,1500000
+Budta,city,,PH,7.204,124.44,1273715
+Malingao,city,,PH,7.161,124.475,1121974
+General Santos,city,,PH,6.113,125.172,679588
+Taguig,city,,PH,14.524,121.079,644473
+Pasig City,city,,PH,14.587,121.061,617301
+Las Piñas,city,,PH,14.451,120.983,590000
+Antipolo,city,,PH,14.626,121.123,549543
+Zamboanga,city,,PH,6.91,122.074,457623
+Bacolod City,city,,PH,10.667,122.95,454898
+Mansilingan,city,,PH,10.631,122.979,454150
+Cagayan de Oro,city,,PH,8.482,124.647,445103
+Dasmariñas,city,,PH,14.329,120.937,441876
+Pasay,city,,PH,14.537,121.001,416522
+Boracay,city,near Iloilo,PH,10.763,122.493,3027
+General Luna (Siargao),city,,PH,9.784,126.159,
+Palawan,island,,PH,9.8349,118.7384,
+Siargao,island,,PH,9.86,126.05,
+White Beach,attraction,Boracay,PH,11.961,121.926,
+Chocolate Hills,attraction,Tagbilaran City,PH,9.8297,124.1397,
+Puerto Princesa Underground River,attraction,Puerto Princesa,PH,10.1926,118.9266,
+Intramuros,attraction,Manila,PH,14.5896,120.9747,
+Mayon Volcano,attraction,Legazpi,PH,13.2548,123.6861,
+Kawasan Falls,attraction,Moalboal,PH,9.8016,123.374,
+Banaue Rice Terraces,attraction,Banaue,PH,16.91,121.056,
+Karachi,city,,PK,24.861,67.01,11624219
+Lahore,city,,PK,31.558,74.351,6310888
+Faisalabad,city,,PK,31.416,73.09,2506595
+Rawalpindi,city,,PK,33.597,73.048,1743101
+Multan,city,,PK,30.197,71.478,1437230
+Hyderabad,city,,PK,25.392,68.374,1386330
+Gujranwala,city,,PK,32.156,74.187,1384471
+Peshawar,city,,PK,34.008,71.578,1218773
+Rahim Yar Khan,city,,PK,28.42,70.303,788915
+Quetta,city,,PK,30.184,67.001,733675
+Muzaffarabad,city,,PK,34.37,73.471,725000
+Battagram,city,,PK,34.677,73.023,700000
+Kotli,city,,PK,33.518,73.902,640000
+Islamabad,capital,,PK,33.721,73.043,601600
+Bahawalpur,city,,PK,29.398,71.675,552607
+Sargodha,city,,PK,32.086,72.674,542603
+Sialkot,city,,PK,32.493,74.531,477396
+Sukkur,city,,PK,27.703,68.859,417767
+Badshahi Mosque,attraction,Lahore,PK,31.5881,74.3107,
+Faisal Mosque,attraction,Islamabad,PK,33.7295,73.0379,
+Hunza Valley,attraction,Gilgit,PK,36.3167,74.65,
+Mohenjo-daro,attraction,Larkana,PK,27.3243,68.1378,
+Warsaw,capital,,PL,52.23,21.012,1702139
+Kraków,city,,PL,50.061,19.937,755050
+Gdańsk,city,,PL,54.352,18.649,461865
+Wrocław,city,,PL,51.1,17.033,634893
+Poznań,city,,PL,52.407,16.93,570352
+Zakopane,city,,PL,49.299,19.949,27580
+Łódź,city,,PL,51.771,19.474,768755
+Oświęcim,city,,PL,50.034,19.21,41143
+Sopot,city,,PL,54.442,18.56,40142
+Toruń,city,,PL,53.014,18.598,208717
+Szczecin,city,,PL,53.429,14.553,407811
+Auschwitz-Birkenau,attraction,Oświęcim,PL,50.027,19.203,
+Wieliczka Salt Mine,attraction,Kraków,PL,49.9832,20.0537,
+Wawel Castle,attraction,Kraków,PL,50.054,19.9354,
+Main Market Square,attraction,Kraków,PL,50.0617,19.9373,
+Schindler's Factory,attraction,Kraków,PL,50.0474,19.9618,
+Warsaw Old Town,attraction,Warsaw,PL,52.2497,21.0122,
+Palace of Culture and Science,attraction,Warsaw,PL,52.2318,21.006,
+Warsaw Uprising Museum,attraction,Warsaw,PL,52.2328,20.981,
+Malbork Castle,attraction,Malbork,PL,54.0397,19.028,
+Energylandia,attraction,Zator,PL,49.999,19.408,
+Morskie Oko,attraction,Zakopane,PL,49.201,20.07,
+Saint-Pierre,capital,,PM,46.779,-56.177,6200
+Adamstown,capital,,PN,-25.066,-130.101,46
+San Juan,capital,,PR,18.466,-66.106,418140
+Old San Juan (El Morro),attraction,San Juan,PR,18.4709,-66.1242,
+El Yunque,attraction,Fajardo,PR,18.31,-65.783,
+East Jerusalem,city,,PS,31.783,35.234,428304
+Gaza,city,,PS,31.502,34.467,410000
+Church of the Nativity,attraction,Bethlehem,PS,31.7043,35.2075,
+Lisbon,capital,,PT,38.717,-9.133,517802
+Porto,city,,PT,41.15,-8.611,249633
+Faro,city,,PT,37.019,-7.927,41355
+Lagos,city,,PT,37.102,-8.674,18831
+Albufeira,city,,PT,37.088,-8.25,15851
+Funchal,city,,PT,32.666,-16.925,100847
+Sintra,city,,PT,38.801,-9.378,26193
+Cascais,city,,PT,38.697,-9.421,36436
+Coimbra,city,,PT,40.206,-8.42,106582
+Évora,city,,PT,38.567,-7.9,55620
+Braga,city,,PT,41.55,-8.42,121394
+Vilamoura,city,,PT,37.087,-8.117,1900
+Tavira,city,,PT,37.127,-7.649,15133
+Ponta Delgada,city,,PT,37.74,-25.669,20056
+Portimão,city,,PT,37.139,-8.538,38487
+Carvoeiro,city,,PT,37.097,-8.468,2784
+Madeira,island,,PT,32.7607,-16.9595,
+Azores (São Miguel),island,,PT,37.7804,-25.497,
+Porto Santo,island,,PT,33.074,-16.341,
+Algarve,region,,PT,37.2454,-8.15,
+Douro Valley,region,,PT,41.16,-7.79,
+Belém Tower,attraction,Lisbon,PT,38.6916,-9.216,
+Pena Palace,attraction,Sintra,PT,38.7876,-9.3906,
+Jerónimos Monastery,attraction,Lisbon,PT,38.6979,-9.2068,
+Benagil Cave,attraction,Lagoa,PT,37.087,-8.424,
+Dom Luís I Bridge,attraction,Porto,PT,41.1399,-8.6094,
+São Jorge Castle,attraction,Lisbon,PT,38.7139,-9.1335,
+Praça do Comércio,attraction,Lisbon,PT,38.7075,-9.1364,
+Lisbon Oceanarium,attraction,Lisbon,PT,38.7635,-9.0937,
+Quinta da Regaleira,attraction,Sintra,PT,38.7963,-9.396,
+Cabo da Roca,attraction,Sintra,PT,38.7804,-9.4989,
+Livraria Lello,attraction,Porto,PT,41.1469,-8.6148,
+Ribeira,attraction,Porto,PT,41.1405,-8.613,
+Ponta da Piedade,attraction,Lagos,PT,37.0807,-8.669,
+Praia da Marinha,attraction,Lagoa,PT,37.09,-8.412,
+Zoomarine,attraction,Albufeira,PT,37.127,-8.313,
+Cape St. Vincent,attraction,Sagres,PT,37.023,-8.995,
+Sanctuary of Fátima,attraction,Fátima,PT,39.632,-8.672,
+University of Coimbra,attraction,Coimbra,PT,40.2075,-8.4265,
+Pico do Arieiro,attraction,Madeira,PT,32.7356,-16.9289,
+Monte Toboggan Ride,attraction,Funchal,PT,32.676,-16.902,
+Sete Cidades,attraction,"São Miguel, Azores",PT,37.862,-25.795,
+Ngerulmud,capital,,PW,7.501,134.624,
+Jellyfish Lake,attraction,Koror,PW,7.161,134.376,
+Asunción,capital,,PY,-25.286,-57.647,1482200
+Jesuit Missions of Trinidad,attraction,Encarnación,PY,-27.132,-55.703,
+Doha,capital,,QA,25.285,51.531,344939
+Museum of Islamic Art,attraction,Doha,QA,25.2951,51.539,
+Souq Waqif,attraction,Doha,QA,25.2875,51.5333,
+Lusail Stadium,attraction,Doha,QA,25.4209,51.4904,
+Saint-Denis,capital,,RE,-20.882,55.45,137195
+Piton de la Fournaise,attraction,Saint-Philippe,RE,-21.244,55.708,
+Bucharest,capital,,RO,44.432,26.106,1877155
+Braşov,city,,RO,45.649,25.606,276088
+Sibiu,city,,RO,45.8,24.15,151894
+Cluj-Napoca,city,,RO,46.767,23.6,316748
+Timişoara,city,,RO,45.754,21.226,315053
+Bran,city,,RO,45.517,25.35,5177
+Sinaia,city,,RO,45.35,25.55,11918
+Transylvania,region,,RO,46.77,24.1,
+Bran Castle,attraction,Bran,RO,45.5149,25.3672,
+Peleș Castle,attraction,Sinaia,RO,45.36,25.5426,
+Palace of the Parliament,attraction,Bucharest,RO,44.4275,26.0873,
+Transfăgărășan Highway,attraction,,RO,45.604,24.617,
+Turda Salt Mine,attraction,Turda,RO,46.587,23.787,
+Corvin Castle,attraction,Hunedoara,RO,45.7492,22.8883,
+Belgrade,capital,,RS,44.804,20.465,1273651
+Novi Sad,city,,RS,45.252,19.837,215400
+Belgrade Fortress,attraction,Belgrade,RS,44.8231,20.4502,
+Church of Saint Sava,attraction,Belgrade,RS,44.7981,20.4691,
+Petrovaradin Fortress,attraction,Novi Sad,RS,45.2528,19.8628,
+Moscow,capital,,RU,55.752,37.616,10381222
+Saint Petersburg,city,,RU,59.939,30.314,5028000
+Kazan,city,,RU,55.789,49.122,1104738
+Vladivostok,city,,RU,43.106,131.874,587022
+Sochi,city,,RU,43.599,39.726,327608
+Novosibirsk,city,,RU,55.041,82.935,1419007
+Yekaterinburg,city,,RU,56.852,60.612,1349772
+Nizhniy Novgorod,city,,RU,56.329,44.002,1284164
+Samara,city,,RU,53.2,50.15,1134730
+Omsk,city,,RU,54.992,73.369,1129281
+Rostov-na-Donu,city,,RU,47.231,39.723,1074482
+Chelyabinsk,city,,RU,55.154,61.429,1062919
+Ufa,city,,RU,54.743,55.968,1033338
+Volgograd,city,,RU,48.719,44.502,1011417
+Perm,city,,RU,58.01,56.25,982419
+Krasnoyarsk,city,,RU,56.018,92.867,927200
+Saratov,city,,RU,51.541,46.009,863725
+Voronezh,city,,RU,51.672,39.184,848752
+Tol’yatti,city,,RU,53.53,49.346,702879
+Krasnodar,city,,RU,45.045,38.976,649851
+Ulyanovsk,city,,RU,54.328,48.387,640680
+Izhevsk,city,,RU,56.85,53.204,631038
+Yaroslavl,city,,RU,57.63,39.874,606730
+Barnaul,city,,RU,53.361,83.764,599579
+Irkutsk,city,,RU,52.298,104.296,586695
+Khabarovsk,city,,RU,48.483,135.084,579000
+Khabarovsk Vtoroy,city,,RU,48.438,135.133,578303
+Orenburg,city,,RU,51.773,55.099,550204
+Novokuznetsk,city,,RU,53.756,87.11,539616
+Ryazan’,city,,RU,54.627,39.692,520173
+Tyumen,city,,RU,57.152,65.527,519119
+Lipetsk,city,,RU,52.603,39.571,515655
+Penza,city,,RU,53.201,45.005,512602
+Naberezhnyye Chelny,city,,RU,55.725,52.411,509870
+Kalininskiy,city,,RU,59.997,30.39,504641
+Astrakhan,city,,RU,46.35,48.041,502533
+Makhachkala,city,,RU,42.976,47.502,497959
+Tomsk,city,,RU,56.498,84.974,485519
+Kemerovo,city,,RU,55.333,86.083,477090
+Tula,city,,RU,54.196,37.618,468825
+Kirov,city,,RU,58.597,49.66,457383
+Cheboksary,city,,RU,56.132,47.252,446781
+Kaliningrad,city,,RU,54.706,20.511,434954
+Bryansk,city,,RU,53.252,34.372,427236
+Ivanovo,city,,RU,56.997,40.971,420839
+Magnitogorsk,city,,RU,53.419,59.047,413351
+Kursk,city,,RU,51.737,36.187,409431
+Tver,city,,RU,56.858,35.901,400212
+Red Square,attraction,Moscow,RU,55.7539,37.6208,
+St Basil's Cathedral,attraction,Moscow,RU,55.7525,37.6231,
+The Kremlin,attraction,Moscow,RU,55.752,37.6175,
+Hermitage Museum,attraction,Saint Petersburg,RU,59.9398,30.3146,
+Church of the Savior on Blood,attraction,Saint Petersburg,RU,59.9401,30.3289,
+Peterhof Palace,attraction,Saint Petersburg,RU,59.8847,29.9087,
+Lake Baikal,attraction,Irkutsk,RU,51.87,104.85,
+Kigali,capital,,RW,-1.95,30.059,745261
+Volcanoes National Park,attraction,Musanze,RW,-1.475,29.495,
+Kigali Genocide Memorial,attraction,Kigali,RW,-1.9309,30.0605,
+Riyadh,capital,,SA,24.688,46.722,4205961
+Jeddah,city,,SA,21.49,39.186,2867446
+Mecca,city,,SA,21.427,39.826,1323624
+Medina,city,,SA,24.469,39.614,1300000
+Al Ula,city,,SA,26.609,37.923,32413
+Sultanah,city,,SA,24.493,39.586,946697
+Dammam,city,,SA,26.434,50.103,768602
+Ta'if,city,,SA,21.27,40.416,530848
+Tabuk,city,,SA,28.4,36.572,455450
+Al Kharj,city,,SA,24.155,47.335,425300
+Hegra (Mada'in Salih),attraction,Al Ula,SA,26.7917,37.9547,
+Masjid al-Haram,attraction,Mecca,SA,21.4225,39.8262,
+Al-Masjid an-Nabawi,attraction,Medina,SA,24.4672,39.6111,
+Kingdom Centre,attraction,Riyadh,SA,24.7113,46.6744,
+Jeddah Corniche Circuit,attraction,Jeddah,SA,21.6319,39.1044,
+Honiara,capital,,SB,-9.433,159.95,56298
+Victoria,capital,,SC,-4.62,55.455,22881
+Anse Source d'Argent,attraction,Victoria,SC,-4.372,55.827,
+Vallée de Mai,attraction,Victoria,SC,-4.331,55.739,
+Anse Lazio,attraction,Victoria,SC,-4.293,55.701,
+Khartoum,capital,,SD,15.552,32.532,1974647
+Omdurman,city,,SD,15.645,32.478,1200000
+Nyala,city,,SD,12.049,24.881,565734
+Port Sudan,city,,SD,19.617,37.216,489725
+Kassala,city,,SD,15.451,36.4,401477
+Pyramids of Meroë,attraction,Shendi,SD,16.938,33.749,
+Stockholm,capital,,SE,59.329,18.069,1515017
+Gothenburg,city,,SE,57.707,11.967,572799
+Malmö,city,,SE,55.606,13.001,301706
+Uppsala,city,,SE,59.859,17.639,149245
+Kiruna,city,,SE,67.856,20.225,17037
+Visby,city,,SE,57.641,18.296,23402
+Jukkasjärvi,city,,SE,67.851,20.614,
+Abisko,city,,SE,68.349,18.831,
+Gotland,island,,SE,57.4684,18.4867,
+Vasa Museum,attraction,Stockholm,SE,59.328,18.0914,
+Gamla Stan,attraction,Stockholm,SE,59.325,18.0708,
+ABBA The Museum,attraction,Stockholm,SE,59.3249,18.0966,
+Liseberg,attraction,Gothenburg,SE,57.695,11.992,
+Icehotel,attraction,Kiruna,SE,67.851,20.5945,
+Skansen,attraction,Stockholm,SE,59.327,18.103,
+Gröna Lund,attraction,Stockholm,SE,59.3233,18.0963,
+Drottningholm Palace,attraction,Stockholm,SE,59.3217,17.8864,
+Turning Torso,attraction,Malmö,SE,55.6133,12.9764,
+Singapore,capital,,SG,1.29,103.85,3547809
+Sentosa,island,,SG,1.2494,103.8303,
+Marina Bay Sands,attraction,Singapore,SG,1.2834,103.8607,
+Gardens by the Bay,attraction,Singapore,SG,1.2816,103.8636,
+Merlion Park,attraction,Singapore,SG,1.2868,103.8545,
+Universal Studios Singapore,attraction,Singapore,SG,1.254,103.8238,
+Singapore Zoo,attraction,Singapore,SG,1.4043,103.793,
+Jewel Changi Airport,attraction,Singapore,SG,1.3603,103.9894,
+Raffles Hotel,attraction,Singapore,SG,1.2949,103.8545,
+Marina Bay Street Circuit,attraction,Singapore,SG,1.2914,103.864,
+Singapore Botanic Gardens,attraction,Singapore,SG,1.3138,103.8159,
+Jamestown,capital,,SH,-15.939,-5.717,637
+Ljubljana,capital,,SI,46.051,14.505,272220
+Bled,city,,SI,46.369,14.114,5181
+Piran,city,,SI,45.528,13.571,4192
+Maribor,city,,SI,46.555,15.647,95171
+Lake Bled,attraction,Bled,SI,46.3636,14.0938,
+Postojna Cave,attraction,Postojna,SI,45.7827,14.2037,
+Predjama Castle,attraction,Postojna,SI,45.8157,14.1269,
+Ljubljana Castle,attraction,Ljubljana,SI,46.0489,14.5086,
+Škocjan Caves,attraction,Sežana,SI,45.663,13.989,
+Mount Triglav,attraction,,SI,46.3783,13.8367,
+Longyearbyen,capital,,SJ,78.223,15.647,2060
+Bratislava,capital,,SK,48.148,17.107,423737
+Košice,city,,SK,48.714,21.258,236563
+Bratislava Castle,attraction,Bratislava,SK,48.1421,17.1001,
+Spiš Castle,attraction,Levoča,SK,49,20.768,
+High Tatras (Štrbské Pleso),attraction,Poprad,SK,49.12,20.06,
+Freetown,capital,,SL,8.487,-13.236,802639
+San Marino,capital,,SM,43.937,12.446,4500
+Guaita Tower,attraction,San Marino,SM,43.9355,12.4494,
+Dakar,capital,,SN,14.694,-17.444,2476400
+Pikine,city,,SN,14.765,-17.391,874062
+Touba,city,,SN,14.85,-15.883,529176
+Gorée Island,attraction,Dakar,SN,14.667,-17.398,
+Lac Rose,attraction,Dakar,SN,14.839,-17.234,
+Mogadishu,capital,,SO,2.037,45.344,2587183
+Hargeysa,city,,SO,9.56,44.065,477876
+Paramaribo,capital,,SR,5.866,-55.167,223757
+Juba,capital,,SS,4.852,31.582,450000
+São Tomé,capital,,ST,0.337,6.727,53300
+San Salvador,capital,,SV,13.689,-89.187,525990
+Santa Ana Volcano,attraction,Santa Ana,SV,13.853,-89.63,
+Philipsburg,capital,,SX,18.026,-63.046,1400
+Maho Beach,attraction,Philipsburg,SX,18.039,-63.12,
+Aleppo,city,,SY,36.201,37.161,1602264
+Damascus,capital,,SY,33.51,36.291,1569394
+Homs,city,,SY,34.727,36.723,775404
+Hamah,city,,SY,35.132,36.758,460602
+Palmyra,attraction,Tadmur,SY,34.55,38.267,
+Krak des Chevaliers,attraction,Homs,SY,34.757,36.295,
+Umayyad Mosque,attraction,Damascus,SY,33.5116,36.3067,
+Mbabane,capital,,SZ,-26.317,31.133,76218
+Cockburn Town,capital,,TC,21.461,-71.142,3720
+Grace Bay,attraction,Providenciales,TC,21.796,-72.172,
+N'Djamena,capital,,TD,12.107,15.044,721081
+Port-aux-Français,capital,,TF,-49.349,70.219,45
+Lomé,capital,,TG,6.129,1.222,749700
+Bangkok,capital,,TH,13.754,100.501,5104476
+Chiang Mai,city,,TH,18.79,98.985,200952
+Phuket,city,,TH,7.891,98.398,89072
+Pattaya,city,,TH,12.933,100.883,97296
+Krabi,city,,TH,8.073,98.911,31219
+Ao Nang,city,,TH,8.046,98.81,8000
+Hua Hin,city,,TH,12.571,99.959,50456
+Ko Samui,city,,TH,9.536,99.936,50000
+Ayutthaya,city,,TH,14.352,100.577,81962
+Chiang Rai,city,,TH,19.909,99.832,78756
+Pai,city,,TH,19.362,98.44,2284
+Kanchanaburi,city,,TH,14.004,99.548,63699
+Patong,city,,TH,7.896,98.297,14797
+Sukhothai,city,,TH,17.008,99.823,37000
+Karon,city,,TH,7.848,98.299,7094
+Kata,city,,TH,7.821,98.307,5000
+Khao Lak,city,,TH,8.615,98.24,1700
+Chaweng,city,,TH,9.529,100.062,
+Phuket Island,island,,TH,7.9519,98.3381,
+Koh Samui,island,,TH,9.512,100.0136,
+Koh Phangan,island,,TH,9.7319,100.0136,
+Koh Tao,island,,TH,10.0956,99.8404,
+Koh Phi Phi,island,,TH,7.7407,98.7784,
+Koh Lanta,island,,TH,7.624,99.079,
+Koh Chang,island,,TH,12.05,102.34,
+Krabi Province,region,,TH,8.0863,98.9063,
+Grand Palace,attraction,Bangkok,TH,13.75,100.4913,
+Wat Arun,attraction,Bangkok,TH,13.7437,100.4889,
+Wat Pho,attraction,Bangkok,TH,13.7465,100.493,
+Maya Bay,attraction,Koh Phi Phi,TH,7.6783,98.7658,
+Khao San Road,attraction,Bangkok,TH,13.7589,100.4974,
+Chatuchak Market,attraction,Bangkok,TH,13.7999,100.5503,
+Railay Beach,attraction,Ao Nang,TH,8.0113,98.839,
+James Bond Island,attraction,Phuket,TH,8.2745,98.501,
+Big Buddha,attraction,Phuket,TH,7.8277,98.3128,
+White Temple (Wat Rong Khun),attraction,Chiang Rai,TH,19.8242,99.7631,
+Wat Phra That Doi Suthep,attraction,Chiang Mai,TH,18.805,98.9217,
+Bridge over the River Kwai,attraction,Kanchanaburi,TH,14.0408,99.5037,
+Ayutthaya Historical Park,attraction,Ayutthaya,TH,14.357,100.562,
+Sanctuary of Truth,attraction,Pattaya,TH,12.9728,100.889,
+Full Moon Party (Haad Rin),attraction,Koh Phangan,TH,9.676,100.068,
+Khao Sok National Park,attraction,Khao Lak,TH,8.937,98.53,
+Doi Inthanon,attraction,Chiang Mai,TH,18.5885,98.4866,
+Dushanbe,capital,,TJ,38.536,68.779,679400
+Dili,capital,,TL,-8.559,125.574,150000
+Ashgabat,capital,,TM,37.95,58.383,727700
+Darvaza Gas Crater,attraction,Karakum Desert,TM,40.2526,58.4396,
+Tunis,capital,,TN,36.819,10.166,693210
+Sousse,city,,TN,35.825,10.637,164123
+Hammamet,city,,TN,36.4,10.617,53733
+Monastir,city,,TN,35.778,10.826,71546
+Houmt Souk (Djerba),city,,TN,33.876,10.857,62583
+Port El Kantaoui,city,,TN,35.892,10.594,6000
+Djerba,island,,TN,33.8076,10.8451,
+Carthage,attraction,Tunis,TN,36.8528,10.3233,
+Sidi Bou Said,attraction,Tunis,TN,36.87,10.341,
+Amphitheatre of El Jem,attraction,El Jem,TN,35.2964,10.7069,
+Medina of Tunis,attraction,Tunis,TN,36.799,10.171,
+Nuku‘alofa,capital,,TO,-21.139,-175.202,22400
+Istanbul,city,,TR,41.014,28.95,14804116
+Ankara,capital,,TR,39.92,32.854,3517182
+İzmir,city,,TR,38.413,27.138,2500603
+Antalya,city,,TR,36.908,30.696,758188
+Bodrum,city,,TR,37.038,27.429,39317
+Marmaris,city,,TR,36.855,28.274,33731
+Fethiye,city,,TR,36.64,29.128,60437
+Ölüdeniz,city,,TR,36.567,29.145,2748
+Dalaman,city,,TR,36.766,28.803,19292
+Göreme,city,,TR,38.644,34.835,6350
+Kuşadası,city,,TR,37.86,27.257,63177
+Side,city,,TR,36.767,31.389,10505
+Alanya,city,,TR,36.544,32,112969
+Kaş,city,,TR,36.202,29.638,7800
+Kalkan,city,,TR,36.265,29.414,3000
+Selçuk,city,,TR,37.951,27.368,29101
+Trabzon,city,,TR,41.005,39.727,244083
+Belek,city,,TR,36.863,31.056,73260
+İçmeler,city,,TR,36.799,28.226,9604
+Bursa,city,,TR,40.196,29.06,1412701
+Adana,city,,TR,36.986,35.325,1248988
+Gaziantep,city,,TR,37.059,37.383,1065975
+Konya,city,,TR,37.871,32.485,875530
+Çankaya,city,,TR,39.918,32.863,792189
+Bağcılar,city,,TR,41.039,28.857,724270
+Diyarbakır,city,,TR,37.914,40.217,644763
+Kayseri,city,,TR,38.732,35.485,592840
+Üsküdar,city,,TR,41.023,29.014,582666
+Bahçelievler,city,,TR,41.002,28.86,576799
+Umraniye,city,,TR,41.016,29.125,573265
+Mersin,city,,TR,36.812,34.639,537842
+Esenler,city,,TR,41.044,28.876,520235
+Eskişehir,city,,TR,39.777,30.521,514869
+Karabağlar,city,,TR,38.374,27.135,458000
+Muratpaşa,city,,TR,36.892,30.765,450000
+Şanlıurfa,city,,TR,37.167,38.794,449549
+Malatya,city,,TR,38.35,38.317,441805
+Sultangazi,city,,TR,41.107,28.868,436935
+Maltepe,city,,TR,40.936,29.155,427040
+Erzurum,city,,TR,39.909,41.277,420691
+Hisarönü,city,,TR,36.571,29.14,
+Gümbet,city,,TR,37.034,27.406,
+Cappadocia,region,,TR,38.6431,34.8289,
+Hagia Sophia,attraction,Istanbul,TR,41.0086,28.9802,
+Blue Mosque,attraction,Istanbul,TR,41.0054,28.9768,
+Grand Bazaar,attraction,Istanbul,TR,41.0107,28.9681,
+Topkapı Palace,attraction,Istanbul,TR,41.0115,28.9833,
+Ephesus,attraction,Selçuk,TR,37.9396,27.3417,
+Pamukkale,attraction,Denizli,TR,37.9204,29.1212,
+Göreme Open-Air Museum,attraction,Nevşehir,TR,38.64,34.845,
+Ölüdeniz Blue Lagoon,attraction,Fethiye,TR,36.55,29.115,
+Basilica Cistern,attraction,Istanbul,TR,41.0084,28.9779,
+Galata Tower,attraction,Istanbul,TR,41.0256,28.9741,
+Dolmabahçe Palace,attraction,Istanbul,TR,41.0391,29.0005,
+Butterfly Valley,attraction,Fethiye,TR,36.497,29.127,
+Bodrum Castle,attraction,Bodrum,TR,37.0317,27.4294,
+Dalyan Rock Tombs,attraction,Ortaca,TR,36.829,28.632,
+Patara Beach,attraction,Kaş,TR,36.256,29.313,
+Aspendos,attraction,Serik,TR,36.939,31.172,
+The Land of Legends,attraction,Serik,TR,36.88,31.02,
+Düden Waterfalls,attraction,Antalya,TR,36.851,30.783,
+Troy,attraction,Çanakkale,TR,39.9575,26.2389,
+Gallipoli (Anzac Cove),attraction,Çanakkale,TR,40.246,26.278,
+Mount Nemrut,attraction,Kahta,TR,37.9809,38.7408,
+Göbekli Tepe,attraction,Şanlıurfa,TR,37.2231,38.9225,
+Port of Spain,capital,,TT,10.667,-61.519,49031
+Tobago,island,,TT,11.2387,-60.7004,
+Funafuti,capital,,TV,-8.524,179.194,4492
+Taipei,capital,,TW,25.048,121.532,7871900
+Kaohsiung,city,,TW,22.616,120.313,1519711
+Taichung,city,,TW,24.147,120.684,1040725
+Tainan,city,,TW,22.991,120.213,771235
+Hualien,city,,TW,23.977,121.604,350468
+Banqiao,city,,TW,25.014,121.467,543342
+Hsinchu,city,,TW,24.804,120.969,404109
+Taoyuan City,city,,TW,24.994,121.297,402014
+Taipei 101,attraction,Taipei,TW,25.034,121.5645,
+Chiang Kai-shek Memorial Hall,attraction,Taipei,TW,25.0346,121.5218,
+National Palace Museum,attraction,Taipei,TW,25.1024,121.5485,
+Jiufen Old Street,attraction,Keelung,TW,25.109,121.844,
+Sun Moon Lake,attraction,Puli,TW,23.865,120.916,
+Taroko Gorge,attraction,Hualien,TW,24.173,121.49,
+Dar es Salaam,city,,TZ,-6.823,39.27,2698652
+Zanzibar,city,,TZ,-6.164,39.198,403658
+Arusha,city,,TZ,-3.367,36.683,341136
+Moshi,city,,TZ,-3.35,37.333,156959
+Dodoma,capital,,TZ,-6.172,35.739,180541
+Nungwi,city,,TZ,-5.727,39.299,8000
+Mwanza,city,,TZ,-2.517,32.9,436801
+Zanzibar Island,island,,TZ,-6.02,39.33,
+Mount Kilimanjaro,attraction,Moshi,TZ,-3.0674,37.3556,
+Serengeti National Park,attraction,Mugumu,TZ,-2.3333,34.8333,
+Ngorongoro Crater,attraction,Karatu,TZ,-3.174,35.564,
+Tarangire National Park,attraction,Babati,TZ,-3.833,36,
+Stone Town,attraction,Zanzibar,TZ,-6.162,39.188,
+Prison Island,attraction,Zanzibar,TZ,-6.119,39.166,
+Kyiv,capital,,UA,50.455,30.524,2797553
+Lviv,city,,UA,49.838,24.023,717803
+Odesa,city,,UA,46.477,30.733,1001558
+Kharkiv,city,,UA,49.981,36.253,1430885
+Dnipro,city,,UA,48.459,35.039,1032822
+Donetsk,city,,UA,48.023,37.802,1024700
+Zaporizhia,city,,UA,47.823,35.19,796217
+Kryvyi Rih,city,,UA,47.91,33.38,652380
+Mykolayiv,city,,UA,46.966,31.997,510840
+Mariupol,city,,UA,47.095,37.541,481626
+Luhansk,city,,UA,48.567,39.317,452000
+Sevastopol,city,,UA,44.608,33.521,416263
+Saint Sophia Cathedral,attraction,Kyiv,UA,50.4529,30.5143,
+Kyiv Pechersk Lavra,attraction,Kyiv,UA,50.4347,30.5594,
+Chernobyl,attraction,Chornobyl,UA,51.389,30.099,
+Lviv Opera House,attraction,Lviv,UA,49.844,24.0263,
+Kampala,capital,,UG,0.316,32.582,1353189
+Entebbe,city,,UG,0.056,32.479,62969
+Jinja,city,,UG,0.439,33.203,93061
+Bwindi (gorilla trekking),attraction,,UG,-1.0333,29.6667,
+Murchison Falls,attraction,Masindi,UG,2.278,31.684,
+Source of the Nile,attraction,Jinja,UG,0.419,33.194,
+New York City,city,New York,US,40.714,-74.006,8175133
+Los Angeles,city,California,US,34.052,-118.244,3971883
+San Francisco,city,California,US,37.775,-122.419,864816
+Las Vegas,city,Nevada,US,36.175,-115.137,623747
+Miami,city,Florida,US,25.774,-80.194,441003
+Orlando,city,Florida,US,28.538,-81.379,270934
+Chicago,city,Illinois,US,41.85,-87.65,2720546
+Boston,city,Massachusetts,US,42.358,-71.06,667137
+Washington DC,capital,DC,US,38.895,-77.036,601723
+Seattle,city,Washington,US,47.606,-122.332,684451
+San Diego,city,California,US,32.716,-117.165,1394928
+New Orleans,city,Louisiana,US,29.955,-90.075,389617
+Nashville,city,Tennessee,US,36.166,-86.784,530852
+Memphis,city,Tennessee,US,35.15,-90.049,655770
+Austin,city,Texas,US,30.267,-97.743,931830
+Dallas,city,Texas,US,32.783,-96.807,1300092
+Houston,city,Texas,US,29.763,-95.363,2296224
+Denver,city,Colorado,US,39.739,-104.985,682545
+Philadelphia,city,Pennsylvania,US,39.952,-75.164,1567442
+Honolulu,city,Hawaii,US,21.307,-157.858,371657
+Anchorage,city,Alaska,US,61.218,-149.9,298695
+Key West,city,Florida,US,24.555,-81.782,25755
+Kissimmee,city,Florida,US,28.305,-81.417,69152
+Tampa,city,Florida,US,27.948,-82.458,369075
+Clearwater,city,Florida,US,27.966,-82.8,113003
+Fort Lauderdale,city,Florida,US,26.122,-80.143,178590
+Savannah,city,Georgia,US,32.084,-81.1,145674
+Charleston,city,South Carolina,US,32.777,-79.931,132609
+Atlanta,city,Georgia,US,33.749,-84.388,463878
+Portland,city,Oregon,US,45.523,-122.676,632309
+Salt Lake City,city,Utah,US,40.761,-111.891,192672
+Phoenix,city,Arizona,US,33.448,-112.074,1563025
+Santa Fe,city,New Mexico,US,35.687,-105.938,84099
+Santa Barbara,city,California,US,34.421,-119.698,91842
+Monterey,city,California,US,36.6,-121.895,28338
+Palm Springs,city,California,US,33.83,-116.545,47371
+Niagara Falls,city,New York,US,43.094,-79.057,48916
+Cocoa Beach,city,Florida,US,28.321,-80.609,11595
+Naples,city,Florida,US,26.142,-81.796,21512
+Sarasota,city,Florida,US,27.336,-82.531,55118
+Anaheim,city,California,US,33.835,-117.915,350742
+Santa Monica,city,California,US,34.019,-118.491,93220
+Lahaina,city,Hawaii,US,20.874,-156.677,11704
+Aspen,city,Colorado,US,39.191,-106.818,6882
+Jackson,city,Mississippi,US,32.299,-90.185,170674
+Moab,city,Utah,US,38.573,-109.55,5235
+Page,city,Arizona,US,36.915,-111.456,7490
+Flagstaff,city,Arizona,US,35.198,-111.651,70320
+Sedona,city,Arizona,US,34.87,-111.761,10388
+Fairbanks,city,Alaska,US,64.838,-147.716,32325
+Juneau,city,Alaska,US,58.302,-134.42,32756
+Brooklyn,city,New York,US,40.65,-73.95,2300664
+Queens,city,New York,US,40.681,-73.837,2272771
+Manhattan,city,New York,US,40.783,-73.966,1487536
+San Antonio,city,Texas,US,29.424,-98.494,1469845
+The Bronx,city,New York,US,40.85,-73.866,1385108
+San Jose,city,California,US,37.339,-121.895,1026908
+Jacksonville,city,Florida,US,30.332,-81.656,868031
+Columbus,city,Ohio,US,39.961,-82.999,850106
+Fort Worth,city,Texas,US,32.725,-97.321,833319
+Indianapolis,city,Indiana,US,39.768,-86.158,829718
+Charlotte,city,North Carolina,US,35.227,-80.843,827097
+El Paso,city,Texas,US,31.759,-106.487,681124
+Detroit,city,Michigan,US,42.331,-83.046,677116
+New South Memphis,city,Tennessee,US,35.087,-90.057,641608
+Oklahoma City,city,Oklahoma,US,35.468,-97.516,631346
+Baltimore,city,Maryland,US,39.29,-76.612,621849
+Milwaukee,city,Wisconsin,US,43.039,-87.906,600155
+South Boston,city,Massachusetts,US,42.333,-71.049,571281
+Albuquerque,city,New Mexico,US,35.084,-106.651,559121
+Tucson,city,Arizona,US,32.222,-110.926,531641
+Fresno,city,California,US,36.748,-119.772,520052
+Sacramento,city,California,US,38.582,-121.494,490712
+Kansas City,city,Missouri,US,39.1,-94.579,475378
+Long Beach,city,California,US,33.767,-118.189,474140
+Mesa,city,Arizona,US,33.422,-111.823,471825
+Staten Island,city,New York,US,40.562,-74.14,468730
+Colorado Springs,city,Colorado,US,38.834,-104.821,456568
+Virginia Beach,city,Virginia,US,36.853,-75.978,452745
+Raleigh,city,North Carolina,US,35.772,-78.639,451066
+Omaha,city,Nebraska,US,41.256,-95.94,443885
+Oakland,city,California,US,37.804,-122.271,419267
+Minneapolis,city,Minnesota,US,44.98,-93.264,410939
+Tulsa,city,Oklahoma,US,36.154,-95.993,403505
+Grand Canyon Village,city,Arizona,US,36.046,-112.154,1550
+Waikiki,city,Hawaii,US,21.281,-157.837,
+Lake Buena Vista,city,Florida,US,28.392,-81.524,
+Big Sur,city,California,US,36.27,-121.808,
+Florida Keys,island,,US,24.73,-81.05,
+Hawaii (Big Island),island,,US,19.5429,-155.6659,
+Maui,island,,US,20.7984,-156.3319,
+Oahu,island,,US,21.4389,-158.0001,
+Kauai,island,,US,22.0964,-159.5261,
+Florida,region,,US,28.1,-81.6,
+California,region,,US,36.7783,-119.4179,
+Napa Valley,region,,US,38.5025,-122.2654,
+Cape Cod,region,,US,41.6688,-70.2962,
+Outer Banks,region,,US,35.9,-75.62,
+Statue of Liberty,attraction,New York City,US,40.6892,-74.0445,
+Magic Kingdom,attraction,Orlando,US,28.4177,-81.5812,
+Grand Canyon (South Rim),attraction,Grand Canyon Village,US,36.059,-112.109,
+Times Square,attraction,New York City,US,40.758,-73.9855,
+Golden Gate Bridge,attraction,San Francisco,US,37.8199,-122.4783,
+Las Vegas Strip,attraction,Las Vegas,US,36.1147,-115.1728,
+Empire State Building,attraction,New York City,US,40.7484,-73.9857,
+Central Park,attraction,New York City,US,40.7829,-73.9654,
+Universal Studios Florida,attraction,Orlando,US,28.475,-81.468,
+Universal Islands of Adventure,attraction,Orlando,US,28.4716,-81.4714,
+Universal Epic Universe,attraction,Orlando,US,28.44,-81.449,
+EPCOT,attraction,Orlando,US,28.3747,-81.5494,
+Disney's Hollywood Studios,attraction,Orlando,US,28.3575,-81.5583,
+Disney's Animal Kingdom,attraction,Orlando,US,28.3553,-81.5901,
+SeaWorld Orlando,attraction,Orlando,US,28.4112,-81.4613,
+Discovery Cove,attraction,Orlando,US,28.405,-81.462,
+Volcano Bay,attraction,Orlando,US,28.4622,-81.471,
+Typhoon Lagoon,attraction,Orlando,US,28.365,-81.529,
+Disney Springs,attraction,Orlando,US,28.3702,-81.519,
+ICON Park,attraction,Orlando,US,28.4435,-81.4685,
+Gatorland,attraction,Orlando,US,28.3556,-81.404,
+Kennedy Space Center,attraction,Cocoa Beach,US,28.524,-80.682,
+Busch Gardens Tampa Bay,attraction,Tampa,US,28.0372,-82.4195,
+Legoland Florida,attraction,Winter Haven,US,27.989,-81.69,
+Clearwater Beach,attraction,Clearwater,US,27.978,-82.827,
+South Beach,attraction,Miami Beach,US,25.78,-80.131,
+Everglades National Park,attraction,Homestead,US,25.2866,-80.8987,
+Southernmost Point,attraction,Key West,US,24.5465,-81.7975,
+Miami International Autodrome,attraction,Miami Gardens,US,25.9581,-80.2389,
+Daytona International Speedway,attraction,Daytona Beach,US,29.1852,-81.0705,
+Brooklyn Bridge,attraction,New York City,US,40.7061,-73.9969,
+9/11 Memorial,attraction,New York City,US,40.7115,-74.0134,
+One World Trade Center,attraction,New York City,US,40.7127,-74.0134,
+Rockefeller Center,attraction,New York City,US,40.7587,-73.9787,
+Grand Central Terminal,attraction,New York City,US,40.7527,-73.9772,
+The High Line,attraction,New York City,US,40.748,-74.0048,
+Metropolitan Museum of Art,attraction,New York City,US,40.7794,-73.9632,
+MoMA,attraction,New York City,US,40.7614,-73.9776,
+American Museum of Natural History,attraction,New York City,US,40.7813,-73.974,
+Madison Square Garden,attraction,New York City,US,40.7505,-73.9934,
+Yankee Stadium,attraction,New York City,US,40.8296,-73.9262,
+Ellis Island,attraction,New York City,US,40.6995,-74.0396,
+Coney Island,attraction,New York City,US,40.5749,-73.9859,
+MetLife Stadium,attraction,East Rutherford,US,40.8135,-74.0745,
+Niagara Falls (American side),attraction,Niagara Falls,US,43.0828,-79.0742,
+White House,attraction,Washington DC,US,38.8977,-77.0365,
+Lincoln Memorial,attraction,Washington DC,US,38.8893,-77.0502,
+US Capitol,attraction,Washington DC,US,38.8899,-77.0091,
+Washington Monument,attraction,Washington DC,US,38.8895,-77.0353,
+National Air and Space Museum,attraction,Washington DC,US,38.8882,-77.0199,
+Arlington National Cemetery,attraction,Arlington,US,38.8783,-77.0687,
+Alcatraz Island,attraction,San Francisco,US,37.827,-122.423,
+Fisherman's Wharf and Pier 39,attraction,San Francisco,US,37.8087,-122.4098,
+Lombard Street,attraction,San Francisco,US,37.8021,-122.4187,
+Hollywood Sign,attraction,Los Angeles,US,34.1341,-118.3215,
+Hollywood Walk of Fame,attraction,Los Angeles,US,34.1016,-118.3267,
+Universal Studios Hollywood,attraction,Los Angeles,US,34.1381,-118.3534,
+Griffith Observatory,attraction,Los Angeles,US,34.1184,-118.3004,
+Santa Monica Pier,attraction,Santa Monica,US,34.0094,-118.4973,
+Venice Beach,attraction,Los Angeles,US,33.985,-118.4695,
+Disneyland Park,attraction,Anaheim,US,33.8121,-117.919,
+Disney California Adventure,attraction,Anaheim,US,33.8061,-117.92,
+Knott's Berry Farm,attraction,Buena Park,US,33.8443,-118.0003,
+Six Flags Magic Mountain,attraction,Santa Clarita,US,34.4253,-118.5972,
+San Diego Zoo,attraction,San Diego,US,32.7353,-117.149,
+SeaWorld San Diego,attraction,San Diego,US,32.764,-117.226,
+USS Midway Museum,attraction,San Diego,US,32.7137,-117.1751,
+Legoland California,attraction,Carlsbad,US,33.126,-117.311,
+Yosemite National Park,attraction,Mariposa,US,37.7459,-119.5932,
+Death Valley (Badwater Basin),attraction,California,US,36.23,-116.768,
+Joshua Tree National Park,attraction,Twentynine Palms,US,33.8734,-115.901,
+Sequoia National Park,attraction,Visalia,US,36.5819,-118.7514,
+Lake Tahoe,attraction,South Lake Tahoe,US,39.0968,-120.0324,
+"Bixby Bridge, Big Sur",attraction,Monterey,US,36.3715,-121.9018,
+Monterey Bay Aquarium,attraction,Monterey,US,36.6182,-121.9019,
+Hearst Castle,attraction,Paso Robles,US,35.6852,-121.1682,
+Muir Woods,attraction,Mill Valley,US,37.897,-122.5811,
+Redwood National Park,attraction,Crescent City,US,41.2132,-124.0046,
+Crypto.com Arena,attraction,Los Angeles,US,34.043,-118.2673,
+Dodger Stadium,attraction,Los Angeles,US,34.0739,-118.24,
+SoFi Stadium,attraction,Inglewood,US,33.9535,-118.3392,
+Bellagio Fountains,attraction,Las Vegas,US,36.1127,-115.1745,
+Fremont Street,attraction,Las Vegas,US,36.1707,-115.144,
+Sphere,attraction,Las Vegas,US,36.1208,-115.162,
+Hoover Dam,attraction,Boulder City,US,36.0161,-114.7377,
+Grand Canyon Skywalk (West Rim),attraction,Arizona,US,36.012,-113.811,
+Horseshoe Bend,attraction,Page,US,36.8791,-111.5104,
+Antelope Canyon,attraction,Page,US,36.8619,-111.3743,
+Monument Valley,attraction,Kayenta,US,36.998,-110.0985,
+Meteor Crater,attraction,Winslow,US,35.0279,-111.0222,
+Zion National Park,attraction,Hurricane,US,37.2982,-113.0263,
+Bryce Canyon,attraction,Cedar City,US,37.593,-112.1871,
+Arches National Park,attraction,Moab,US,38.7331,-109.5925,
+Canyonlands National Park,attraction,Moab,US,38.3269,-109.8783,
+Yellowstone (Old Faithful),attraction,West Yellowstone,US,44.4605,-110.8281,
+Grand Teton National Park,attraction,Jackson,US,43.7904,-110.6818,
+Mount Rushmore,attraction,Rapid City,US,43.8791,-103.4591,
+Badlands National Park,attraction,Rapid City,US,43.8554,-102.3397,
+Devils Tower,attraction,Gillette,US,44.5902,-104.7146,
+Glacier National Park,attraction,Whitefish,US,48.7596,-113.787,
+Red Rocks Amphitheatre,attraction,Denver,US,39.6654,-105.2057,
+Rocky Mountain National Park,attraction,Estes Park,US,40.3428,-105.6836,
+Pikes Peak,attraction,Colorado Springs,US,38.8409,-105.0423,
+White Sands,attraction,Alamogordo,US,32.7872,-106.3257,
+Carlsbad Caverns,attraction,Carlsbad,US,32.1479,-104.5567,
+The Alamo,attraction,San Antonio,US,29.426,-98.4861,
+San Antonio River Walk,attraction,San Antonio,US,29.423,-98.485,
+Space Center Houston,attraction,Houston,US,29.5519,-95.0981,
+Dealey Plaza,attraction,Dallas,US,32.7788,-96.8083,
+AT&T Stadium,attraction,Arlington,US,32.7473,-97.0945,
+Circuit of the Americas,attraction,Austin,US,30.1328,-97.6411,
+Fort Worth Stockyards,attraction,Fort Worth,US,32.789,-97.347,
+Big Bend National Park,attraction,Texas,US,29.25,-103.25,
+French Quarter,attraction,New Orleans,US,29.9584,-90.0644,
+Graceland,attraction,Memphis,US,35.0477,-90.026,
+Beale Street,attraction,Memphis,US,35.139,-90.052,
+Country Music Hall of Fame,attraction,Nashville,US,36.1582,-86.7761,
+Grand Ole Opry,attraction,Nashville,US,36.2068,-86.6921,
+Dollywood,attraction,Pigeon Forge,US,35.7953,-83.531,
+Great Smoky Mountains,attraction,Gatlinburg,US,35.6118,-83.4895,
+Georgia Aquarium,attraction,Atlanta,US,33.7634,-84.3951,
+World of Coca-Cola,attraction,Atlanta,US,33.7626,-84.3927,
+Augusta National,attraction,Augusta,US,33.503,-82.022,
+Cloud Gate (The Bean),attraction,Chicago,US,41.8827,-87.6233,
+Willis Tower,attraction,Chicago,US,41.8789,-87.6359,
+Navy Pier,attraction,Chicago,US,41.8917,-87.6086,
+Wrigley Field,attraction,Chicago,US,41.9484,-87.6553,
+Gateway Arch,attraction,St. Louis,US,38.6247,-90.1848,
+Mall of America,attraction,Bloomington,US,44.8549,-93.2422,
+Indianapolis Motor Speedway,attraction,Indianapolis,US,39.795,-86.2347,
+Cedar Point,attraction,Sandusky,US,41.4822,-82.6835,
+Rock & Roll Hall of Fame,attraction,Cleveland,US,41.5085,-81.6954,
+Henry Ford Museum,attraction,Detroit,US,42.3034,-83.234,
+Liberty Bell,attraction,Philadelphia,US,39.9496,-75.1503,
+Rocky Steps,attraction,Philadelphia,US,39.9656,-75.181,
+Gettysburg Battlefield,attraction,Gettysburg,US,39.816,-77.232,
+Hersheypark,attraction,Hershey,US,40.2872,-76.657,
+Atlantic City Boardwalk,attraction,Atlantic City,US,39.355,-74.428,
+Six Flags Great Adventure,attraction,New Jersey,US,40.137,-74.4405,
+Fenway Park,attraction,Boston,US,42.3467,-71.0972,
+Boston Common,attraction,Boston,US,42.355,-71.0656,
+Harvard University,attraction,Cambridge,US,42.377,-71.1167,
+Salem Witch Museum,attraction,Salem,US,42.5237,-70.891,
+Acadia National Park,attraction,Bar Harbor,US,44.3386,-68.2733,
+Mount Washington,attraction,North Conway,US,44.2706,-71.3033,
+Colonial Williamsburg,attraction,Williamsburg,US,37.271,-76.699,
+Mount Vernon,attraction,Alexandria,US,38.7081,-77.0861,
+Biltmore Estate,attraction,Asheville,US,35.5405,-82.5524,
+Fort Sumter,attraction,Charleston,US,32.7523,-79.8747,
+US Space & Rocket Center,attraction,Huntsville,US,34.7114,-86.6544,
+Mammoth Cave,attraction,Bowling Green,US,37.1862,-86.1,
+Churchill Downs,attraction,Louisville,US,38.202,-85.77,
+Space Needle,attraction,Seattle,US,47.6205,-122.3493,
+Pike Place Market,attraction,Seattle,US,47.6097,-122.3425,
+Mount Rainier,attraction,Tacoma,US,46.8523,-121.7603,
+Olympic National Park,attraction,Port Angeles,US,47.8021,-123.6044,
+Mount St. Helens,attraction,Longview,US,46.1914,-122.1956,
+Crater Lake,attraction,Klamath Falls,US,42.9446,-122.109,
+Multnomah Falls,attraction,Portland,US,45.5762,-122.1158,
+Haystack Rock,attraction,Seaside,US,45.8841,-123.9686,
+Denali,attraction,Alaska,US,63.0692,-151.007,
+Glacier Bay National Park,attraction,Alaska,US,58.6658,-136.9002,
+Mendenhall Glacier,attraction,Juneau,US,58.4417,-134.5461,
+Pearl Harbor,attraction,Honolulu,US,21.3649,-157.95,
+Waikiki Beach,attraction,Honolulu,US,21.276,-157.827,
+Diamond Head,attraction,Honolulu,US,21.262,-157.806,
+Hawaii Volcanoes National Park,attraction,Hilo,US,19.4069,-155.2834,
+Haleakalā,attraction,Kahului,US,20.7097,-156.2533,
+Nā Pali Coast,attraction,Kapaa,US,22.175,-159.643,
+Montevideo,capital,,UY,-34.903,-56.188,1270737
+Punta del Este,city,,UY,-34.947,-54.934,7234
+Colonia del Sacramento,city,,UY,-34.463,-57.84,21714
+Casapueblo,attraction,Punta del Este,UY,-34.908,-55.044,
+Tashkent,capital,,UZ,41.265,69.216,1978028
+Samarkand,city,,UZ,39.654,66.96,319366
+Bukhara,city,,UZ,39.775,64.429,247644
+Khiva,city,,UZ,41.378,60.364,55567
+Namangan,city,,UZ,40.998,71.673,432456
+Registan,attraction,Samarkand,UZ,39.6548,66.9757,
+Po-i-Kalyan,attraction,Bukhara,UZ,39.7758,64.4147,
+Itchan Kala,attraction,Khiva,UZ,41.3783,60.359,
+Vatican City,capital,,VA,41.903,12.454,829
+St Peter's Basilica,attraction,Rome,VA,41.9022,12.4539,
+Sistine Chapel,attraction,Rome,VA,41.9029,12.4545,
+Vatican Museums,attraction,Rome,VA,41.9065,12.4536,
+Kingstown,capital,,VC,13.155,-61.227,24518
+Caracas,capital,,VE,10.488,-66.879,3000000
+Maracaibo,city,,VE,10.667,-71.612,2225000
+Maracay,city,,VE,10.235,-67.591,1754256
+Valencia,city,,VE,10.162,-68.008,1385083
+Barquisimeto,city,,VE,10.065,-69.357,809490
+Ciudad Guayana,city,,VE,8.351,-62.641,746535
+Barcelona,city,,VE,10.136,-64.686,424795
+Maturín,city,,VE,9.746,-63.183,410972
+Angel Falls,attraction,Canaima,VE,5.9675,-62.5356,
+Mount Roraima,attraction,Santa Elena de Uairén,VE,5.1433,-60.7625,
+Road Town,capital,,VG,18.427,-64.621,8449
+The Baths,attraction,Road Town,VG,18.429,-64.445,
+Charlotte Amalie,capital,,VI,18.342,-64.931,20000
+Hanoi,capital,,VN,21.024,105.841,1431270
+Ho Chi Minh City,city,,VN,10.823,106.63,3467331
+Da Nang,city,,VN,16.068,108.221,752493
+Hoi An,city,,VN,15.879,108.335,32757
+Hue,city,,VN,16.462,107.595,287217
+Nha Trang,city,,VN,12.245,109.194,283441
+Ha Long,city,,VN,20.95,107.073,148066
+Sa Pa,city,,VN,22.34,103.844,10554
+Da Lat,city,,VN,11.946,108.442,197000
+Ninh Binh,city,,VN,20.258,105.98,36864
+Phong Nha,city,,VN,17.59,106.283,
+Can Tho,city,,VN,10.037,105.788,259598
+Mui Ne,city,,VN,10.933,108.287,
+Duong Dong,city,,VN,10.217,103.959,15000
+Haiphong,city,,VN,20.865,106.683,602695
+Biên Hòa,city,,VN,10.945,106.824,407208
+Tam Coc,city,,VN,20.215,105.937,
+Phu Quoc,island,,VN,10.2899,103.984,
+Mekong Delta,region,,VN,10.03,105.79,
+Ha Long Bay,attraction,Ha Long,VN,20.9101,107.1839,
+Hoi An Ancient Town,attraction,Hoi An,VN,15.877,108.328,
+Golden Bridge (Ba Na Hills),attraction,Da Nang,VN,15.995,107.996,
+Cu Chi Tunnels,attraction,Ho Chi Minh City,VN,11.141,106.462,
+War Remnants Museum,attraction,Ho Chi Minh City,VN,10.7795,106.6922,
+Imperial City of Huế,attraction,Huế,VN,16.4698,107.5786,
+Hoàn Kiếm Lake,attraction,Hanoi,VN,21.0287,105.8523,
+Ho Chi Minh Mausoleum,attraction,Hanoi,VN,21.0368,105.8346,
+Dragon Bridge,attraction,Da Nang,VN,16.0611,108.2274,
+Tràng An,attraction,Ninh Bình,VN,20.25,105.916,
+Mỹ Sơn,attraction,Hoi An,VN,15.764,108.124,
+Sơn Đoòng Cave,attraction,Phong Nha,VN,17.457,106.287,
+Fansipan,attraction,Sa Pa,VN,22.3033,103.775,
+Port-Vila,capital,,VU,-17.736,168.314,35901
+Mount Yasur,attraction,Isangel,VU,-19.532,169.447,
+Mata-Utu,capital,,WF,-13.282,-176.175,1200
+Apia,capital,,WS,-13.833,-171.767,40407
+Pristina,capital,,XK,42.673,21.167,550000
+Prizren,city,,XK,42.214,20.74,171464
+Newborn Monument,attraction,Pristina,XK,42.6609,21.158,
+Prizren Fortress,attraction,Prizren,XK,42.209,20.746,
+Sanaa,capital,,YE,15.355,44.207,1937451
+Al Hudaydah,city,,YE,14.798,42.955,617871
+Ta'izz,city,,YE,13.58,44.021,615222
+Aden,city,,YE,12.779,45.037,550602
+Mamoudzou,capital,,YT,-12.782,45.229,54831
+Cape Town,city,,ZA,-33.926,18.423,3433441
+Johannesburg,city,,ZA,-26.202,28.044,2026469
+Durban,city,,ZA,-29.858,31.029,3120282
+Pretoria,capital,,ZA,-25.745,28.188,1619438
+Stellenbosch,city,,ZA,-33.935,18.867,94263
+Port Elizabeth,city,,ZA,-33.961,25.615,967677
+Knysna,city,,ZA,-34.036,23.047,68659
+Hermanus,city,,ZA,-34.419,19.234,25153
+Franschhoek,city,,ZA,-33.913,19.117,
+Soweto,city,,ZA,-26.268,27.858,1695047
+Pietermaritzburg,city,,ZA,-29.617,30.393,750845
+Benoni,city,,ZA,-26.188,28.321,605344
+Tembisa,city,,ZA,-25.996,28.227,511655
+East London,city,,ZA,-33.015,27.912,478676
+Vereeniging,city,,ZA,-26.673,27.926,474681
+Bloemfontein,city,,ZA,-29.121,26.214,463064
+Boksburg,city,,ZA,-26.212,28.26,445168
+Welkom,city,,ZA,-27.977,26.735,431944
+Newcastle,city,,ZA,-27.758,29.932,404838
+Table Mountain,attraction,Cape Town,ZA,-33.9628,18.4098,
+Kruger National Park,attraction,Phalaborwa,ZA,-23.9884,31.5547,
+Robben Island,attraction,Cape Town,ZA,-33.8067,18.3664,
+V&A Waterfront,attraction,Cape Town,ZA,-33.9036,18.4205,
+Boulders Beach Penguins,attraction,Cape Town,ZA,-34.197,18.451,
+Cape of Good Hope,attraction,Cape Town,ZA,-34.3568,18.474,
+Lion's Head,attraction,Cape Town,ZA,-33.935,18.389,
+Bo-Kaap,attraction,Cape Town,ZA,-33.9208,18.415,
+Kirstenbosch,attraction,Cape Town,ZA,-33.9881,18.4326,
+Apartheid Museum,attraction,Johannesburg,ZA,-26.2376,28.0091,
+Sun City,attraction,Rustenburg,ZA,-25.335,27.093,
+Blyde River Canyon,attraction,Graskop,ZA,-24.575,30.8,
+Drakensberg Amphitheatre,attraction,Harrismith,ZA,-28.76,28.89,
+Addo Elephant National Park,attraction,Port Elizabeth,ZA,-33.4834,25.7504,
+Cape Agulhas,attraction,Bredasdorp,ZA,-34.833,20,
+Livingstone,city,,ZM,-17.842,25.854,109203
+Lusaka,capital,,ZM,-15.407,28.287,1267440
+Kitwe,city,,ZM,-12.802,28.213,400914
+Victoria Falls (Zambia side),attraction,Livingstone,ZM,-17.923,25.86,
+South Luangwa National Park,attraction,,ZM,-13.1,31.78,
+Victoria Falls,city,,ZW,-17.933,25.831,35761
+Harare,capital,,ZW,-17.828,31.053,1542813
+Bulawayo,city,,ZW,-20.15,28.583,699385
+Victoria Falls (Zimbabwe side),attraction,Victoria Falls,ZW,-17.9257,25.855,
+Great Zimbabwe,attraction,Masvingo,ZW,-20.2675,30.9333,
+Hwange National Park,attraction,,ZW,-18.735,26.955,

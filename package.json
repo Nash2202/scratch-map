@@ -1,0 +1,9 @@
+{
+  "name": "scratch-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A scratch-off world map of where you've been, where you want to go and what you have planned.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
